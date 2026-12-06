@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/ui/navbar';
 import { Footer } from './components/ui/footer';
 import { Home } from './pages/Home';
@@ -21,28 +21,25 @@ import { Programs } from './pages/Programs';
 
 function App() {
   return (
-    <Router>
-      {/* <GoogleAnalytics trackingId={GA_TRACKING_ID} /> */}
-      <div className="flex flex-col min-h-screen">
-        <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/programs" element={<Programs />} />
-          <Route path="/elite-program" element={<EliteProgram />} />
-          <Route path="/general-fitness" element={<GeneralFitness />} />
-          <Route path="/custom-workout-plan" element={<CustomWorkoutPlan />} />
-          <Route path="/diet-guide" element={<DietGuide />} />
-          <Route path="/blog" element={<Blog />} />
-          <Route path="/blog/:slug" element={<BlogPost />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/terms-of-service" element={<TermsOfService />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/testimonials" element={<Testimonials />} />
-          <Route path="/free-plan" element={<FreePlan />} />
-        </Routes>
-        <Footer />
-      </div>
-    </Router>
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/programs" element={<Programs />} />
+        <Route path="/elite-program" element={<EliteProgram />} />
+        <Route path="/general-fitness" element={<GeneralFitness />} />
+        <Route path="/custom-workout-plan" element={<CustomWorkoutPlan />} />
+        <Route path="/diet-guide" element={<DietGuide />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-of-service" element={<TermsOfService />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/testimonials" element={<Testimonials />} />
+        <Route path="/free-plan" element={<FreePlan />} />
+      </Routes>
+      <Footer />
+    </div>
   );
 }
 

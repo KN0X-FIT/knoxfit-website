@@ -13,7 +13,7 @@ export function StructuredData({ type, data }: StructuredDataProps) {
           "name": "KN0X-FIT",
           "url": "https://kn0x.fit",
           "logo": "https://kn0x.fit/final_logo-removebg-preview.png",
-          "description": "Affordable custom workout plans and sustainable diet guides for beginners. Expert fitness coaching without supplements.",
+          "description": "Affordable custom workout plans and sustainable diet guides for every fitness level. Expert fitness coaching without supplements.",
           "contactPoint": {
             "@type": "ContactPoint",
             "telephone": "+919380422603",
@@ -35,7 +35,7 @@ export function StructuredData({ type, data }: StructuredDataProps) {
           "@type": "WebSite",
           "name": "KN0X-FIT",
           "url": "https://kn0x.fit",
-          "description": "Get affordable custom workout plans for beginners and sustainable diet guides without supplements.",
+          "description": "Get affordable custom workout plans for every fitness level and sustainable diet guides without supplements.",
           "potentialAction": {
             "@type": "SearchAction",
             "target": "https://kn0x.fit/blog?search={search_term_string}",

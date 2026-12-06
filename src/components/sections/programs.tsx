@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Button } from '../ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '../ui/card';
 import { LazyImage } from '../LazyImage';
 
 interface Program {
   id: string;
+  href: string;
   title: string;
   description: string;
   /** The actual price the customer pays. Always shown. */
@@ -47,6 +47,7 @@ const discountPercent = (referencePrice: string, price: string) =>
 const programs: Program[] = [
   {
     id: 'diet-plan',
+    href: '/diet-guide',
     title: 'Diet Plan',
     description: 'Effective diet plan focused on sustainable weight loss. Includes FFMI and BMI report.',
     price: '7999',
@@ -66,6 +67,7 @@ const programs: Program[] = [
   },
   {
     id: 'workout-plan',
+    href: '/custom-workout-plan',
     title: 'Workout Plan',
     description: 'Comprehensive workout plan designed for building muscle with professional guidance.',
     price: '7999',
@@ -86,6 +88,7 @@ const programs: Program[] = [
   },
   {
     id: 'total-recomposition',
+    href: '/elite-program',
     title: 'Complete Transformation',
     description: 'Complete diet and workout plan with weekly trainer consultation and daily follow-ups.',
     price: '18999',
@@ -109,6 +112,7 @@ const programs: Program[] = [
   },
   {
     id: 'general-fitness',
+    href: '/general-fitness',
     title: 'General Fitness',
     description: 'Balanced diet and workout plan with one trainer session to kickstart your fitness journey.',
     price: '9999',
@@ -130,36 +134,13 @@ const programs: Program[] = [
 ];
 
 export function Programs() {
-  const navigate = useNavigate();
+
   
   // Scroll to top when component mounts
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
   
-  const handleChoosePlan = (programId: string) => {
-    switch(programId) {
-      case 'diet-plan':
-        navigate('/diet-guide');
-        window.scrollTo(0, 0);
-        break;
-      case 'workout-plan':
-        navigate('/custom-workout-plan');
-        window.scrollTo(0, 0);
-        break;
-      case 'total-recomposition':
-        navigate('/elite-program');
-        window.scrollTo(0, 0);
-        break;
-      case 'general-fitness':
-        navigate('/general-fitness');
-        window.scrollTo(0, 0);
-        break;
-      default:
-        // Default to WhatsApp for any other program
-        window.open("https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20your%20fitness%20programs.%20Can%20you%20help%20me%20choose%20the%20best%20one%20for%20my%20goals%3F", "_blank");
-    }
-  };
   
   return (
     <section className="bg-white py-24" id="programs">
@@ -173,7 +154,7 @@ export function Programs() {
           <h2 className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Our Result-Oriented Fitness Programs</h2>
           <p className="text-gray-600 text-lg">
             Choose from our range of affordable fitness programs designed to help you achieve
-            your specific goals with guaranteed results. Custom workout plans for beginners and sustainable diet guides.
+            your specific goals with guaranteed results. Custom workout plans for every fitness level and sustainable diet guides.
             Every price below is a one-time payment covering the complete 3-month program.
           </p>
         </div>
@@ -249,8 +230,8 @@ export function Programs() {
                     Total for {program.duration.toLowerCase()} &middot; one-time payment
                   </div>
                 </div>
-                <Button onClick={() => handleChoosePlan(program.id)} className={`w-full ${program.recommended ? 'btn-primary' : 'btn-secondary'} text-sm sm:text-base py-2 sm:py-3`}>
-                  {program.ctaLabel}
+                <Button asChild className={`w-full ${program.recommended ? 'btn-primary' : 'btn-secondary'} text-sm sm:text-base py-2 sm:py-3`}>
+                  <a href={program.href}>{program.ctaLabel}</a>
                 </Button>
               </CardFooter>
             </Card>
@@ -295,7 +276,7 @@ export function Programs() {
                 <span className="text-knox-red text-3xl sm:text-5xl font-bold font-knockout">1 MONTH</span>
                 <div className="text-xl sm:text-2xl mt-1 sm:mt-2 font-bold">FREE</div>
                 <p className="mt-3 sm:mt-4 text-gray-300 text-sm sm:text-base">Complete daily check-ins for 30 days</p>
-                <Button onClick={()=> {navigate('/elite-program'); window.scrollTo(0, 0);}} className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3">Learn More About Elite Program</Button>
+                <Button asChild className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3"><a href="/elite-program">Learn More About Elite Program</a></Button>
               </div>
             </div>
           </div>

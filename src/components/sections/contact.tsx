@@ -19,7 +19,7 @@ export function Contact() {
           
           <h2 className="h2 mb-4">Start Your Fitness Transformation Today</h2>
           <p className="text-gray-600 text-lg">
-            Have questions about our custom workout plans for beginners or sustainable diet guides?
+            Have questions about our custom workout plans for every fitness level or sustainable diet guides?
             Reach out to us and we'll help you find the right program for your fitness goals.
           </p>
         </div>
@@ -29,7 +29,7 @@ export function Contact() {
             <h3 className="text-3xl font-bold">Connect With KN0X-FIT</h3>
             <p className="text-gray-600">
               Join KN0X-FIT today and start your transformation journey with our Expert Trainers
-              and proven programs. Custom workout plans for beginners and sustainable diet plans without supplements.
+              and proven programs. Custom workout plans for every fitness level and sustainable diet plans without supplements.
             </p>
           </div>
 

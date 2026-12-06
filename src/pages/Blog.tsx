@@ -125,7 +125,7 @@ export function Blog() {
                     <div className="flex items-center gap-4 text-sm text-gray-500 mb-2">
                       <span>{post.author}</span>
                       <span>•</span>
-                      <span>{new Date(post.date).toLocaleDateString()}</span>
+                      <span>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</span>
                       <span>•</span>
                       <span>{post.readTime}</span>
                     </div>
@@ -136,11 +136,11 @@ export function Blog() {
                   <CardContent>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
                     <Button 
-                      onClick={() => window.location.href = `/blog/${post.slug}`}
+                      asChild
                       variant="outline" 
                       className="w-full"
                     >
-                      Read Full Article
+                      <a href={`/blog/${post.slug}`}>Read Full Article</a>
                     </Button>
                   </CardContent>
                 </Card>

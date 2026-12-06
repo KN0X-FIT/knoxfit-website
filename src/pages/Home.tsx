@@ -26,7 +26,7 @@ export function Home() {
     },
     {
       question: "Are your programs suitable for beginners?",
-      answer: "Absolutely! Our custom workout plans are specifically designed for beginners. We start with basic movements and gradually progress based on your fitness level. Each program includes detailed instructions and modifications for different fitness levels."
+      answer: "Absolutely! If you’re new to training, your plan starts with basic movements. If you already train, your coach builds on your current routine. Each program includes detailed instructions and modifications for different fitness levels."
     },
     {
       question: "Do I need supplements?",
@@ -37,8 +37,8 @@ export function Home() {
   return (
     <>
       <SEOHead
-        title="KN0X-FIT | Custom Workout & Diet Plans for Beginners | Sustainable Fitness"
-        description="KN0X-FIT delivers affordable custom workout and diet plans for beginners. No supplements. Just sustainable fitness. Start your transformation with our free 5-day plan."
+        title="Online Fitness Coaching | KN0X-FIT"
+        description="Get online fitness coaching for every experience level. Explore personalized workout and diet plans, compare three-month programs, or try the free five-day starter plan."
         keywords="custom workout plan for beginners, sustainable diet without supplements, affordable fitness coaching, personal trainer online, home workout for beginners with no equipment, best workout plan for desk job people, diet plan weight loss, workout routine home, fitness transformation, body recomposition plan"
         canonical="https://kn0x.fit/"
         ogImage="https://kn0x.fit/hero-image.webp"
@@ -66,15 +66,15 @@ export function Home() {
           "offers": {
             "@type": "Offer",
             "name": "Custom Workout & Diet Plans",
-            "description": "Personalized fitness programs designed for beginners with sustainable diet plans and custom workout routines without supplements. Each plan covers a 3-month duration for a one-time payment.",
+            "description": "Personalized fitness programs for all experience levels with sustainable diet plans and custom workout routines without supplements. Each plan covers a 3-month duration for a one-time payment.",
             "price": "7999",
             "priceCurrency": "INR"
           }
         }}
       />
       {/* FAQ Structured Data */}
-      <script type="application/ld+json" data-faq="structured-data">
-        {JSON.stringify({
+      <script type="application/ld+json" data-faq="structured-data" dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "FAQPage",
           "mainEntity": faqData.map(faq => ({
@@ -85,8 +85,8 @@ export function Home() {
               "text": faq.answer
             }
           }))
-        })}
-      </script>
+        }).replace(/</g, '\\u003c')
+      }} />
       <main className="flex-grow">
         <Hero />
         <HowItWorks />

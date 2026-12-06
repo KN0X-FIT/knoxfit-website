@@ -52,7 +52,7 @@ export function BlogPost() {
               </span>
               <span>{post.author}</span>
               <span>•</span>
-              <span>{new Date(post.date).toLocaleDateString()}</span>
+              <span>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</span>
               <span>•</span>
               <span>{post.readTime}</span>
             </div>

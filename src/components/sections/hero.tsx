@@ -24,13 +24,13 @@ export function Hero() {
                 Personalised Transformation Programs – No Supplements. Sustainable Fitness.
               </h1>
               <h2 className="text-lg sm:text-xl text-gray-300 mt-6 max-w-lg font-normal">
-                Affordable fitness coaching. Custom workouts + diet plans, ₹7,999 for a complete 3-month program. Get your free 5-day plan today
+                Online coaching for every fitness level. Three-month workout or diet plans start at ₹7,999. Get your free 5-day plan today
               </h2>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
-              <Button onClick={()=>{window.location.href = "/free-plan"}} className="btn-primary text-base sm:text-lg py-5 px-6 sm:px-8" size="lg">Get My Free 5-Day Starter Plan</Button>
-              <Button onClick={()=>{window.location.href = "#programs"}} variant="outline" className="btn-outline text-base sm:text-lg py-5 px-6 sm:px-8" size="lg">View Our Programs</Button>
+              <Button asChild className="btn-primary text-base sm:text-lg py-5 px-6 sm:px-8" size="lg"><a href="/free-plan">Get My Free 5-Day Starter Plan</a></Button>
+              <Button asChild variant="outline" className="btn-outline text-base sm:text-lg py-5 px-6 sm:px-8" size="lg"><a href="#programs">View Our Programs</a></Button>
             </div>
 
             <div className="flex flex-wrap items-center gap-8 pt-6">

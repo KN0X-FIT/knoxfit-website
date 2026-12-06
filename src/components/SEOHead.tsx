@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { createContext, useContext, useEffect } from 'react';
 
 interface SEOHeadProps {
   title: string;
@@ -21,6 +21,8 @@ interface SEOHeadProps {
   breadcrumb?: { name: string; url: string }[];
 }
 
+export const PrerenderHead = createContext<((head: SEOHeadProps) => void) | null>(null);
+
 export function SEOHead({
   title,
   description,
@@ -41,6 +43,8 @@ export function SEOHead({
   alternateLanguages = [],
   breadcrumb = []
 }: SEOHeadProps) {
+  const collect = useContext(PrerenderHead);
+  collect?.({ title, description, canonical, keywords, ogImage, ogType, robots, structuredData, breadcrumb });
   useEffect(() => {
     // Update title
     document.title = title;

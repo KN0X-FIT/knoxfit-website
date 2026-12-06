@@ -5,8 +5,8 @@ export function Programs() {
   return (
     <>
       <SEOHead
-        title="Fitness Programs – Custom Workout & Diet Plans | KN0X-FIT"
-        description="Explore our range of fitness programs including Elite Program, Custom Workout Plans, General Fitness, and Diet Guides. Personalized coaching for all fitness levels."
+        title="Online Fitness Coaching Plans & Prices | KN0X-FIT"
+        description="Compare three-month online coaching plans for all fitness levels. Explore workout, diet and Complete Transformation options, with prices in Indian rupees (INR)."
         keywords="fitness programs, workout plans, diet guides, personalized fitness, custom workout plans, elite fitness program, general fitness plan"
         canonical="https://kn0x.fit/programs"
       />
@@ -42,7 +42,7 @@ export function Programs() {
                 <h2 className="text-4xl font-bold text-knox-black mb-4">Find Your Perfect Fit</h2>
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                   Explore our range of programs designed for different fitness goals and experience levels.
-                  Each price is a one-time payment covering the complete 3-month program.
+                  Each price is in Indian rupees (INR) and is a one-time payment covering the complete 3-month program.
                 </p>
               </div>
 

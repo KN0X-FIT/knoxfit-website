@@ -35,7 +35,7 @@ export function Contact() {
           <div className="container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-16">
-                <h2 className="text-4xl font-bold text-knox-black mb-6">Let's Connect</h2>
+                <h1 className="text-4xl font-bold text-knox-black mb-6">Let's Connect</h1>
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                   Choose your preferred way to reach out. Our team is ready to help you achieve your fitness goals.
                 </p>

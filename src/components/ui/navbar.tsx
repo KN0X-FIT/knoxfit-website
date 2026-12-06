@@ -30,12 +30,12 @@ export function Navbar() {
           
           {/* Programs Dropdown */}
           <div className="relative group">
-            <button className="header-nav-link header-nav-link-programs flex items-center gap-1 text-sm lg:text-base">
+            <a href="/programs" className="header-nav-link header-nav-link-programs flex items-center gap-1 text-sm lg:text-base">
               Programs
               <svg className="w-3 h-3 lg:w-4 lg:h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
               </svg>
-            </button>
+            </a>
             
             {/* Desktop Dropdown Menu */}
             <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">

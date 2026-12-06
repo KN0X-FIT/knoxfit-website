@@ -9,7 +9,7 @@ interface FAQItem {
 const faqData: FAQItem[] = [
   {
     question: "What makes KN0X-FIT different from other fitness programs?",
-    answer: "KN0X-FIT focuses on sustainable, no-supplement fitness solutions designed specifically for beginners. Our Expert Trainers create affordable custom workout plans and diet guides that deliver guaranteed results without expensive supplements or complicated routines."
+    answer: "KN0X-FIT focuses on sustainable, no-supplement fitness solutions tailored to your experience level. Our Expert Trainers create affordable custom workout plans and diet guides that deliver guaranteed results without expensive supplements or complicated routines."
   },
   {
     question: "Do I need supplements to see results with your programs?",
@@ -21,7 +21,7 @@ const faqData: FAQItem[] = [
   },
   {
     question: "Are your programs suitable for complete beginners?",
-    answer: "Absolutely! Our custom workout plans are specifically designed for beginners. We start with basic movements and gradually progress based on your fitness level. Each program includes detailed instructions and modifications for different fitness levels."
+    answer: "Absolutely! If you’re new to training, your plan starts with basic movements. If you already train, your coach builds on your current routine. Each program includes detailed instructions and modifications for different fitness levels."
   },
   {
     question: "What's included in the ₹7,999 3-month program packages?",
