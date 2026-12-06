@@ -11,8 +11,8 @@ export function StructuredData({ type, data }: StructuredDataProps) {
           "@context": "https://schema.org",
           "@type": "Organization",
           "name": "KN0X-FIT",
-          "url": "https://knoxfit.com",
-          "logo": "https://knoxfit.com/final_logo-removebg-preview.png",
+          "url": "https://kn0x.fit",
+          "logo": "https://kn0x.fit/final_logo-removebg-preview.png",
           "description": "Affordable custom workout plans and sustainable diet guides for beginners. Expert fitness coaching without supplements.",
           "contactPoint": {
             "@type": "ContactPoint",
@@ -34,11 +34,11 @@ export function StructuredData({ type, data }: StructuredDataProps) {
           "@context": "https://schema.org",
           "@type": "WebSite",
           "name": "KN0X-FIT",
-          "url": "https://knoxfit.com",
+          "url": "https://kn0x.fit",
           "description": "Get affordable custom workout plans for beginners and sustainable diet guides without supplements.",
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://knoxfit.com/blog?search={search_term_string}",
+            "target": "https://kn0x.fit/blog?search={search_term_string}",
             "query-input": "required name=search_term_string"
           },
           ...data
@@ -101,7 +101,7 @@ export function StructuredData({ type, data }: StructuredDataProps) {
             "name": "KN0X-FIT",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://knoxfit.com/final_logo-removebg-preview.png"
+              "url": "https://kn0x.fit/final_logo-removebg-preview.png"
             }
           },
           "datePublished": data.datePublished,

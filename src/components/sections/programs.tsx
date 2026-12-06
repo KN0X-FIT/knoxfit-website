@@ -140,19 +140,19 @@ export function Programs() {
   const handleChoosePlan = (programId: string) => {
     switch(programId) {
       case 'diet-plan':
-        navigate('/diet-guide', { replace: true });
+        navigate('/diet-guide');
         window.scrollTo(0, 0);
         break;
       case 'workout-plan':
-        navigate('/custom-workout-plan', { replace: true });
+        navigate('/custom-workout-plan');
         window.scrollTo(0, 0);
         break;
       case 'total-recomposition':
-        navigate('/elite-program', { replace: true });
+        navigate('/elite-program');
         window.scrollTo(0, 0);
         break;
       case 'general-fitness':
-        navigate('/general-fitness', { replace: true });
+        navigate('/general-fitness');
         window.scrollTo(0, 0);
         break;
       default:
@@ -267,7 +267,7 @@ export function Programs() {
               <h3 className="text-2xl sm:text-3xl font-bold mb-3 sm:mb-4">KN0X-ELITE PROGRAM</h3>
               <p className="text-sm sm:text-base mb-3 sm:mb-4">
                 Get an extra month FREE when you consistently follow your plan and share daily updates.
-                Only available with our Body Recomposition program.
+                Only available with our Complete Transformation plan.
               </p>
               <ul className="space-y-2 mb-4 sm:mb-6">
                 <li className="flex items-start">
@@ -295,7 +295,7 @@ export function Programs() {
                 <span className="text-knox-red text-3xl sm:text-5xl font-bold font-knockout">1 MONTH</span>
                 <div className="text-xl sm:text-2xl mt-1 sm:mt-2 font-bold">FREE</div>
                 <p className="mt-3 sm:mt-4 text-gray-300 text-sm sm:text-base">Complete daily check-ins for 30 days</p>
-                <Button onClick={()=> {navigate('/elite-program', { replace: true }); window.scrollTo(0, 0);}} className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3">Learn More About Elite Program</Button>
+                <Button onClick={()=> {navigate('/elite-program'); window.scrollTo(0, 0);}} className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3">Learn More About Elite Program</Button>
               </div>
             </div>
           </div>

@@ -8,7 +8,7 @@ export function Programs() {
         title="Fitness Programs – Custom Workout & Diet Plans | KN0X-FIT"
         description="Explore our range of fitness programs including Elite Program, Custom Workout Plans, General Fitness, and Diet Guides. Personalized coaching for all fitness levels."
         keywords="fitness programs, workout plans, diet guides, personalized fitness, custom workout plans, elite fitness program, general fitness plan"
-        canonical="https://knoxfit.com/programs"
+        canonical="https://kn0x.fit/programs"
       />
       
       <div className="min-h-screen bg-gray-50">
@@ -66,7 +66,7 @@ export function Programs() {
                     </div>
                     <div className="text-xs text-gray-500 mb-4">5% off &middot; total for 3 months, one-time payment</div>
                     <a 
-                      href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B914%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
+                      href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B918%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-block bg-knox-red hover:bg-knox-darkred text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300"
@@ -124,7 +124,7 @@ export function Programs() {
                     </div>
                     <div className="text-xs text-gray-500 mb-4">20% off &middot; total for 3 months, one-time payment</div>
                     <a 
-                      href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B94%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
+                      href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-block bg-knox-red hover:bg-knox-darkred text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300"
@@ -153,7 +153,7 @@ export function Programs() {
                     </div>
                     <div className="text-xs text-gray-500 mb-4">20% off &middot; total for 3 months, one-time payment</div>
                     <a 
-                      href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B94%2C999%203-month%20diet%20guide.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
+                      href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20diet%20guide.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-block bg-knox-red hover:bg-knox-darkred text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300"

@@ -59,9 +59,8 @@ export function FreePlan() {
     setError('');
 
     try {
-      const response = await fetch('https://script.google.com/macros/s/AKfycbwgeSwQ6Yvz3tDeH2NAiVAUxeiJ9TpYpGixn1V2cwCzwOVgzNROR2yleQ89yNhE2VUn_Q/exec', {
+      const response = await fetch('/api/free-plan', {
         method: 'POST',
-        mode: 'no-cors', // Required for Google Apps Script CORS
         headers: {
           'Content-Type': 'application/json'
         },
@@ -72,12 +71,14 @@ export function FreePlan() {
         })
       });
 
-      // With no-cors mode, we can't check response.ok, so we assume success
+      if (!response.ok || (await response.json()).saved !== true) {
+        throw new Error('Signup was not confirmed');
+      }
       setIsSubmitted(true);
       
     } catch (err) {
       console.error('Submission error:', err);
-      setError('❌ Something went wrong. Please try again.');
+      setError('We couldn’t confirm your signup. Please try again later.');
     } finally {
       setIsSubmitting(false);
     }
@@ -96,7 +97,7 @@ export function FreePlan() {
         title="Free 5-Day Fitness Plan | Get Started Today - KN0X-FIT"
         description="Download your free 5-day fitness plan and kickstart your transformation journey. No cost, no commitment - just proven results."
         keywords="free fitness plan, 5-day workout plan, free exercise program, beginner fitness guide, KN0X-FIT free plan"
-        canonical="https://adorable-cat-5fe4ae.netlify.app/free-plan"
+        canonical="https://kn0x.fit/free-plan"
       />
       
       <div className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-24">

@@ -9,14 +9,14 @@ export function TermsOfService() {
       <SEOHead
         title="KN0X-FIT Terms of Service – Clear Guidelines for Coaching Programs"
         description="Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching."
-        canonical="https://knoxfit.com/terms-of-service"
+        canonical="https://kn0x.fit/terms-of-service"
       />
       <StructuredData
         type="website"
         data={{
           title: "Terms of Service - KN0X-FIT",
           description: "Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching.",
-          url: "https://knoxfit.com/terms-of-service",
+          url: "https://kn0x.fit/terms-of-service",
           datePublished: "2025-01-15",
           dateModified: "2025-01-15"
         }}

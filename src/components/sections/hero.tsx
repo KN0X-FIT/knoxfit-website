@@ -88,7 +88,7 @@ export function Hero() {
                 href="/elite-program" 
                 className="block w-full h-full bg-white text-black font-bold py-3 px-4 rounded-lg shadow-xl hover:bg-gray-100 hover:scale-105 transition-all duration-300 text-center min-w-[160px]"
               >
-                <p className="font-bold text-knox-red text-sm">KN0X-ELITE-Pragram</p>
+                <p className="font-bold text-knox-red text-sm">KN0X-ELITE Program</p>
                 <p className="text-xs text-black mt-1">Get 1 Month free!</p>
               </a>
             </div>

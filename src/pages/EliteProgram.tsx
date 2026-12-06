@@ -11,7 +11,7 @@ export function EliteProgram() {
         title="KN0X Elite Program – Complete Personalized Fitness Plan for Total Transformation"
         description="Join the KN0X Elite Program for a personalized diet & workout plan, weekly trainer support, daily follow-ups, and an extra month free. Complete 3-month transformation for ₹18,999. Transform your body today!"
         keywords="elite fitness program, personalized workout plan, body recomposition, weekly trainer consultation, daily follow-ups, fitness transformation plan, premium fitness coaching"
-        canonical="https://knoxfit.com/elite-program"
+        canonical="https://kn0x.fit/elite-program"
       />
       <StructuredData
         type="service"
@@ -69,7 +69,7 @@ export function EliteProgram() {
               
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center mb-6 sm:mb-8">
                 <a 
-                  href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B914%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
+                  href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B918%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="elite-mobile-button elite-mobile-button-primary text-sm sm:text-base py-3 px-5 sm:py-4 sm:px-8 text-white bg-knox-red hover:bg-knox-darkred transform hover:scale-105 transition-all duration-300 shadow-2xl block text-center w-full sm:w-auto min-h-[44px] touch-manipulation"
@@ -339,7 +339,7 @@ export function EliteProgram() {
               
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center mb-5 sm:mb-6">
                 <a 
-                  href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B914%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
+                  href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B918%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="elite-mobile-button elite-mobile-button-primary text-sm sm:text-base py-3 px-5 sm:py-4 sm:px-8 text-white bg-knox-red hover:bg-knox-darkred transform hover:scale-105 transition-all duration-300 shadow-2xl block text-center w-full sm:w-auto min-h-[44px] touch-manipulation"

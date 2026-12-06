@@ -108,6 +108,7 @@ export function Navbar() {
         <button
           onClick={toggleMenu}
           className={`flex md:hidden items-center justify-center p-2 rounded-lg transition-all duration-300 ${isMenuOpen ? 'bg-knox-red' : 'bg-knox-red/10 hover:bg-knox-red/20'}`}
+          aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMenuOpen}
         >
           <div className="relative w-6 h-6 flex flex-col justify-center items-center">
@@ -132,6 +133,7 @@ export function Navbar() {
           <button
             onClick={toggleMenu}
             className={`flex items-center justify-center p-2 rounded-lg transition-all duration-300 ${isMenuOpen ? 'bg-knox-red' : 'bg-knox-red/10 hover:bg-knox-red/20'}`}
+            aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={isMenuOpen}
           >
             <div className="relative w-6 h-6 flex flex-col justify-center items-center">

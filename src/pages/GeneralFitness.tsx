@@ -11,8 +11,8 @@ export function GeneralFitness() {
         title="General Fitness – Balanced Diet & Workout Plan | Beginner Fitness Program | KN0X-FIT"
         description="Start your fitness journey with our beginner fitness plan featuring balanced diet for health, one trainer consultation, and sustainable workout plan. Perfect for home or gym workouts. Complete 3-month program for ₹9,999."
         keywords="beginner fitness plan, balanced diet for health, one trainer consultation, sustainable workout plan, general fitness program, home workout plan, gym routine for beginners"
-        canonical="https://knoxfit.com/general-fitness"
-        ogImage="https://knoxfit.com/general-fitness-hero.jpg"
+        canonical="https://kn0x.fit/general-fitness"
+        ogImage="https://kn0x.fit/gen-fitness.webp"
       />
       <StructuredData
         type="service"
@@ -22,7 +22,7 @@ export function GeneralFitness() {
           provider: {
             "@type": "Organization",
             "name": "KN0X-FIT",
-            "url": "https://knoxfit.com"
+            "url": "https://kn0x.fit"
           },
           offers: {
             "@type": "Offer",

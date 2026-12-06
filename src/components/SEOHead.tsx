@@ -26,7 +26,7 @@ export function SEOHead({
   description,
   keywords = "custom workout plan for beginners, sustainable diet without supplements, affordable fitness coaching, personal trainer online, Expert Trainers, home workout for beginners with no equipment, best workout plan for desk job people",
   canonical,
-  ogImage = "https://knoxfit.com/hero-image.webp",
+  ogImage = "https://kn0x.fit/hero-image.webp",
   ogType = "website",
   structuredData,
   twitterCard = "summary_large_image",
@@ -124,10 +124,11 @@ export function SEOHead({
       ogLocaleMeta.setAttribute('content', locale);
     }
 
-    if (ogUrl) {
+    const pageUrl = ogUrl || canonical;
+    if (pageUrl) {
       const ogUrlMeta = document.querySelector('meta[property="og:url"]');
       if (ogUrlMeta) {
-        ogUrlMeta.setAttribute('content', ogUrl);
+        ogUrlMeta.setAttribute('content', pageUrl);
       }
     }
 
@@ -145,6 +146,10 @@ export function SEOHead({
     const ogImageAltMeta = document.querySelector('meta[property="og:image:alt"]');
     if (ogImageAltMeta) {
       ogImageAltMeta.setAttribute('content', `${title} - Professional fitness coaching and custom workout plans`);
+    }
+
+    if (pageUrl) {
+      document.querySelector('meta[name="twitter:url"]')?.setAttribute('content', pageUrl);
     }
 
     // Update Twitter meta tags

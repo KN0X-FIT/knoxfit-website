@@ -145,7 +145,7 @@ const Testimonials: React.FC = () => {
         title="Real Client Transformations – KN0X-FIT Testimonials"
         description="Read inspiring before and after success stories from real KN0X-FIT clients. See how our personalized fitness programs change lives and start your journey today!"
         keywords="fitness transformation, before and after, weight loss success, muscle gain results, KN0X-FIT testimonials, real client results, body transformation"
-        canonical="https://knoxfit.com/testimonials"
+        canonical="https://kn0x.fit/testimonials"
       />
       
       {/* Fixed button removed as requested */}

@@ -10,7 +10,7 @@ export function CustomWorkoutPlan() {
         title="Custom Workout Plan for Beginners | Personalized Fitness Routine - KN0X-FIT"
         description="Get a personalized workout plan designed for beginners. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹7,999."
         keywords="custom workout plan for beginners, personalized fitness routine, home workout plan, beginner exercise program, strength training for beginners"
-        canonical="https://knoxfit.com/custom-workout-plan"
+        canonical="https://kn0x.fit/custom-workout-plan"
       />
       <div className="min-h-screen bg-white">
       {/* Slogan Section */}
@@ -32,7 +32,7 @@ export function CustomWorkoutPlan() {
               No generic routines - just science-backed exercises that deliver real results.
             </p>
             <a 
-              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B94%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
+              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary text-lg py-6 px-8 block text-center"
@@ -156,7 +156,7 @@ export function CustomWorkoutPlan() {
                 Our Expert Trainers will create a plan that's perfect for your fitness level and goals.
               </p>
               <a 
-                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B94%2C999%203-month%20custom%20workout%20plan.%20I%27m%20ready%20to%20begin%20my%20fitness%20journey%21"
+                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20I%27m%20ready%20to%20begin%20my%20fitness%20journey%21"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary text-lg py-4 px-6 block text-center"
