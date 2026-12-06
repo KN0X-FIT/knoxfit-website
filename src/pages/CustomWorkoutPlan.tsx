@@ -8,7 +8,7 @@ export function CustomWorkoutPlan() {
     <>
       <SEOHead
         title="Custom Workout Plan for Beginners | Personalized Fitness Routine - KN0X-FIT"
-        description="Get a personalized workout plan designed for beginners. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹4,999."
+        description="Get a personalized workout plan designed for beginners. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹7,999."
         keywords="custom workout plan for beginners, personalized fitness routine, home workout plan, beginner exercise program, strength training for beginners"
         canonical="https://knoxfit.com/custom-workout-plan"
       />
@@ -37,7 +37,7 @@ export function CustomWorkoutPlan() {
               rel="noopener noreferrer"
               className="btn-primary text-lg py-6 px-8 block text-center"
             >
-              Get Your Custom Plan - ₹4,999 for 3 Months
+              Get Your Custom Plan - ₹7,999 for 3 Months
             </a>
           </div>
         </div>
@@ -161,7 +161,7 @@ export function CustomWorkoutPlan() {
                 rel="noopener noreferrer"
                 className="btn-primary text-lg py-4 px-6 block text-center"
               >
-                Get Started Now - ₹4,999 for 3 Months
+                Get Started Now - ₹7,999 for 3 Months
               </a>
             </div>
           </div>

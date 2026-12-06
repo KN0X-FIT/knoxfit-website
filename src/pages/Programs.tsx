@@ -61,10 +61,10 @@ export function Programs() {
                   <div className="text-center">
                     <div className="text-xs text-gray-500 uppercase tracking-wider mb-1">3-Month Program</div>
                     <div className="flex items-baseline justify-center gap-2">
-                      <span className="text-3xl font-bold text-knox-red leading-none">₹14,999</span>
-                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹24,999</span>
+                      <span className="text-3xl font-bold text-knox-red leading-none">₹18,999</span>
+                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹19,999</span>
                     </div>
-                    <div className="text-xs text-gray-500 mb-4">40% off &middot; total for 3 months, one-time payment</div>
+                    <div className="text-xs text-gray-500 mb-4">5% off &middot; total for 3 months, one-time payment</div>
                     <a 
                       href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B914%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
                       target="_blank"
@@ -119,10 +119,10 @@ export function Programs() {
                   <div className="text-center">
                     <div className="text-xs text-gray-500 uppercase tracking-wider mb-1">3-Month Program</div>
                     <div className="flex items-baseline justify-center gap-2">
-                      <span className="text-3xl font-bold text-knox-red leading-none">₹4,999</span>
-                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹8,999</span>
+                      <span className="text-3xl font-bold text-knox-red leading-none">₹7,999</span>
+                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹9,999</span>
                     </div>
-                    <div className="text-xs text-gray-500 mb-4">44% off &middot; total for 3 months, one-time payment</div>
+                    <div className="text-xs text-gray-500 mb-4">20% off &middot; total for 3 months, one-time payment</div>
                     <a 
                       href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B94%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
                       target="_blank"
@@ -148,10 +148,10 @@ export function Programs() {
                   <div className="text-center">
                     <div className="text-xs text-gray-500 uppercase tracking-wider mb-1">3-Month Program</div>
                     <div className="flex items-baseline justify-center gap-2">
-                      <span className="text-3xl font-bold text-knox-red leading-none">₹4,999</span>
-                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹8,999</span>
+                      <span className="text-3xl font-bold text-knox-red leading-none">₹7,999</span>
+                      <span className="text-base text-gray-500 line-through decoration-gray-400 leading-none">₹9,999</span>
                     </div>
-                    <div className="text-xs text-gray-500 mb-4">44% off &middot; total for 3 months, one-time payment</div>
+                    <div className="text-xs text-gray-500 mb-4">20% off &middot; total for 3 months, one-time payment</div>
                     <a 
                       href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B94%2C999%203-month%20diet%20guide.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
                       target="_blank"

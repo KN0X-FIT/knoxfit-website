@@ -8,7 +8,7 @@ export function DietGuide() {
     <>
       <SEOHead
         title="Sustainable Diet Guide Without Supplements | Weight Loss Diet Plan - KN0X-FIT"
-        description="Get a sustainable diet plan for weight loss without supplements. Personalized nutrition guide with FFMI and BMI analysis. Complete 3-month diet program for ₹4,999."
+        description="Get a sustainable diet plan for weight loss without supplements. Personalized nutrition guide with FFMI and BMI analysis. Complete 3-month diet program for ₹7,999."
         keywords="sustainable diet without supplements, weight loss diet plan, personalized nutrition guide, FFMI BMI analysis, affordable diet coaching"
         canonical="https://knoxfit.com/diet-guide"
       />
@@ -37,7 +37,7 @@ export function DietGuide() {
               rel="noopener noreferrer"
               className="btn-primary text-lg py-6 px-8 block text-center"
             >
-              Get Your Diet Plan - ₹4,999 for 3 Months
+              Get Your Diet Plan - ₹7,999 for 3 Months
             </a>
           </div>
         </div>
@@ -186,7 +186,7 @@ export function DietGuide() {
                 rel="noopener noreferrer"
                 className="btn-primary text-lg py-4 px-6 block text-center"
               >
-                Get Your Diet Plan - ₹4,999 for 3 Months
+                Get Your Diet Plan - ₹7,999 for 3 Months
               </a>
             </div>
           </div>

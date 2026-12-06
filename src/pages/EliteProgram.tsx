@@ -9,7 +9,7 @@ export function EliteProgram() {
     <>
       <SEOHead
         title="KN0X Elite Program – Complete Personalized Fitness Plan for Total Transformation"
-        description="Join the KN0X Elite Program for a personalized diet & workout plan, weekly trainer support, daily follow-ups, and an extra month free. Complete 3-month transformation for ₹14,999. Transform your body today!"
+        description="Join the KN0X Elite Program for a personalized diet & workout plan, weekly trainer support, daily follow-ups, and an extra month free. Complete 3-month transformation for ₹18,999. Transform your body today!"
         keywords="elite fitness program, personalized workout plan, body recomposition, weekly trainer consultation, daily follow-ups, fitness transformation plan, premium fitness coaching"
         canonical="https://knoxfit.com/elite-program"
       />
@@ -24,9 +24,9 @@ export function EliteProgram() {
           },
           offers: {
             "@type": "Offer",
-            "price": "14999",
+            "price": "18999",
             "priceCurrency": "INR",
-            "description": "Elite fitness program with personalized diet & workout plan, weekly trainer sessions, and daily follow-up support. Covers a 3-month duration for a one-time payment of INR 14,999."
+            "description": "Elite fitness program with personalized diet & workout plan, weekly trainer sessions, and daily follow-up support. Covers a 3-month duration for a one-time payment of INR 18,999."
           }
         }}
       />
@@ -74,7 +74,7 @@ export function EliteProgram() {
                   rel="noopener noreferrer"
                   className="elite-mobile-button elite-mobile-button-primary text-sm sm:text-base py-3 px-5 sm:py-4 sm:px-8 text-white bg-knox-red hover:bg-knox-darkred transform hover:scale-105 transition-all duration-300 shadow-2xl block text-center w-full sm:w-auto min-h-[44px] touch-manipulation"
                 >
-                  Join Elite Program Now - ₹14,999 for 3 Months
+                  Join Elite Program Now - ₹18,999 for 3 Months
                 </a>
               </div>
               
@@ -344,7 +344,7 @@ export function EliteProgram() {
                   rel="noopener noreferrer"
                   className="elite-mobile-button elite-mobile-button-primary text-sm sm:text-base py-3 px-5 sm:py-4 sm:px-8 text-white bg-knox-red hover:bg-knox-darkred transform hover:scale-105 transition-all duration-300 shadow-2xl block text-center w-full sm:w-auto min-h-[44px] touch-manipulation"
                 >
-                  Join Elite Program Now - ₹14,999 for 3 Months
+                  Join Elite Program Now - ₹18,999 for 3 Months
                 </a>
               </div>
               
