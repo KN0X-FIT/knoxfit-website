@@ -35,6 +35,8 @@ function pageHtml(url, head, body) {
 const server = await createServer({
   configFile: false,
   appType: 'custom',
+  optimizeDeps: { noDiscovery: true },
+  ssr: { noExternal: ['react-router-dom', 'react-router'], resolve: { conditions: ['module', 'import'] } },
   resolve: { alias: { '@': resolve('src') } },
   esbuild: { jsx: 'automatic' },
   server: { middlewareMode: true, hmr: false, watch: null }

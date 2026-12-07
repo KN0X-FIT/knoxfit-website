@@ -26,7 +26,7 @@ export const PrerenderHead = createContext<((head: SEOHeadProps) => void) | null
 export function SEOHead({
   title,
   description,
-  keywords = "custom workout plan for beginners, sustainable diet without supplements, affordable fitness coaching, personal trainer online, Expert Trainers, home workout for beginners with no equipment, best workout plan for desk job people",
+  keywords = "online fitness coaching, personalized workout plans, diet coaching, home workouts, strength training, body recomposition",
   canonical,
   ogImage = "https://kn0x.fit/hero-image.webp",
   ogType = "website",

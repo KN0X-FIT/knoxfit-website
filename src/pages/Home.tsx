@@ -39,7 +39,7 @@ export function Home() {
       <SEOHead
         title="Online Fitness Coaching | KN0X-FIT"
         description="Get online fitness coaching for every experience level. Explore personalized workout and diet plans, compare three-month programs, or try the free five-day starter plan."
-        keywords="custom workout plan for beginners, sustainable diet without supplements, affordable fitness coaching, personal trainer online, home workout for beginners with no equipment, best workout plan for desk job people, diet plan weight loss, workout routine home, fitness transformation, body recomposition plan"
+        keywords="online fitness coaching, personalized workout plans, diet coaching, home workouts, strength training, body recomposition"
         canonical="https://kn0x.fit/"
         ogImage="https://kn0x.fit/hero-image.webp"
         breadcrumb={[
