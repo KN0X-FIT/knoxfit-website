@@ -267,6 +267,20 @@ export function FreePlan() {
                       Download PDF
                     </a>
                   </Button>
+
+                  <div className="mt-8 border-t border-gray-200 pt-6">
+                    <h3 className="text-xl font-bold text-gray-800">Ready for day six?</h3>
+                    <p className="mt-2 text-gray-600">
+                      Get a personalised workout or diet plan built around your goals, starting at just{' '}
+                      <strong className="text-gray-800">₹7,999 for the full 3 months.</strong>
+                    </p>
+                    <a
+                      href="/programs/"
+                      className="mt-2 inline-flex min-h-[44px] items-center font-semibold text-knox-red underline underline-offset-4 hover:text-knox-darkred"
+                    >
+                      Explore 3-month plans
+                    </a>
+                  </div>
                 </CardContent>
               </Card>
             )}
