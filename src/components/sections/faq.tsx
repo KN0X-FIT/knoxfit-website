@@ -118,7 +118,7 @@ export function FAQ() {
                 WhatsApp Us
               </a>
               <a 
-                href="/contact"
+                href="/contact/"
                 className="bg-transparent border-2 border-white text-white px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg font-semibold hover:bg-white hover:text-knox-black transition-colors text-sm sm:text-base"
               >
                 Contact Form

@@ -9,14 +9,14 @@ export function PrivacyPolicy() {
       <SEOHead
         title="KN0X-FIT Privacy Policy – Safe and Confidential Coaching"
         description="Learn how KN0X-FIT keeps your data private and secure while delivering personalized fitness coaching."
-        canonical="https://kn0x.fit/privacy-policy"
+        canonical="https://kn0x.fit/privacy-policy/"
       />
       <StructuredData
         type="website"
         data={{
           title: "Privacy Policy - KN0X-FIT",
           description: "Learn how KN0X-FIT keeps your data private and secure while delivering personalized fitness coaching.",
-          url: "https://kn0x.fit/privacy-policy",
+          url: "https://kn0x.fit/privacy-policy/",
           datePublished: "2025-01-15",
           dateModified: "2025-01-15"
         }}
@@ -264,7 +264,7 @@ export function PrivacyPolicy() {
                     Your trust is essential to our coaching relationship. We're committed to earning and maintaining it every day.
                   </p>
                   <Button 
-                    onClick={() => window.location.href = '/contact'}
+                    onClick={() => window.location.href = '/contact/'}
                     className="btn-primary"
                   >
                     Contact Us About Privacy

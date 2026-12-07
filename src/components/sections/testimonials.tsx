@@ -92,7 +92,7 @@ export function Testimonials() {
         {/* See More Button */}
         <div className="text-center mt-8">
           <a 
-            href="/testimonials" 
+            href="/testimonials/" 
             className="inline-block bg-knox-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors text-sm"
           >
             See More Success Stories

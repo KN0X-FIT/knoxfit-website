@@ -9,14 +9,14 @@ export function TermsOfService() {
       <SEOHead
         title="KN0X-FIT Terms of Service – Clear Guidelines for Coaching Programs"
         description="Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching."
-        canonical="https://kn0x.fit/terms-of-service"
+        canonical="https://kn0x.fit/terms-of-service/"
       />
       <StructuredData
         type="website"
         data={{
           title: "Terms of Service - KN0X-FIT",
           description: "Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching.",
-          url: "https://kn0x.fit/terms-of-service",
+          url: "https://kn0x.fit/terms-of-service/",
           datePublished: "2025-01-15",
           dateModified: "2025-01-15"
         }}
@@ -476,13 +476,13 @@ export function TermsOfService() {
                     <strong>Team KN0X-FIT</strong> | Built for Change | Designed for You
                   </p>
                   <Button 
-                    onClick={() => window.location.href = '/contact'}
+                    onClick={() => window.location.href = '/contact/'}
                     className="btn-primary mr-4"
                   >
                     Contact Support
                   </Button>
                   <Button 
-                    onClick={() => window.location.href = '/privacy-policy'}
+                    onClick={() => window.location.href = '/privacy-policy/'}
                     className="btn-outline border-white text-white hover:bg-white hover:text-knox-black"
                   >
                     View Privacy Policy

@@ -10,7 +10,7 @@ export function CustomWorkoutPlan() {
         title="Personalized Workout Plans for All Levels | KN0X-FIT"
         description="Get a personalized workout plan for your experience level. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹7,999."
         keywords="custom workout plan, personalized fitness routine, home workouts, progressive strength training"
-        canonical="https://kn0x.fit/custom-workout-plan"
+        canonical="https://kn0x.fit/custom-workout-plan/"
       />
       <div className="min-h-screen bg-white">
       {/* Slogan Section */}

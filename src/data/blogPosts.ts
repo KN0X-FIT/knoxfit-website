@@ -85,7 +85,7 @@ export const blogPosts: BlogPost[] = [
         </div>
 
         <h2 class="text-3xl font-bold mt-8 mb-4">Ready to Take the Next Step?</h2>
-        <p>If you're ready for a more structured approach to your fitness journey, consider our <a href="/custom-workout-plan" class="text-knox-red hover:underline">Custom Workout Plans</a> designed specifically for beginners. Our Expert Trainers will create a personalized program that grows with your fitness level.</p>
+        <p>If you're ready for a more structured approach to your fitness journey, consider our <a href="/custom-workout-plan/" class="text-knox-red hover:underline">Custom Workout Plans</a> designed specifically for beginners. Our Expert Trainers will create a personalized program that grows with your fitness level.</p>
       </div>
     `,
     author: 'KN0X-FIT Team',
@@ -166,7 +166,7 @@ export const blogPosts: BlogPost[] = [
 
         <p>Remember: Sustainable weight loss happens at 1-2 pounds per week. Quick fixes don't work long-term, but these evidence-based strategies will help you lose weight and keep it off permanently.</p>
 
-        <p>Ready for a personalized approach? Check out our <a href="/diet-guide" class="text-knox-red hover:underline">Sustainable Diet Guide</a> for a customized nutrition plan that fits your lifestyle.</p>
+        <p>Ready for a personalized approach? Check out our <a href="/diet-guide/" class="text-knox-red hover:underline">Sustainable Diet Guide</a> for a customized nutrition plan that fits your lifestyle.</p>
       </div>
     `,
     author: 'Dr. Nutrition Expert',
@@ -276,7 +276,7 @@ export const blogPosts: BlogPost[] = [
           <p class="text-green-700">Consistency beats perfection. Focus on hitting your protein target and training regularly. Results come from months of consistent effort, not perfect days.</p>
         </div>
 
-        <p>Ready to accelerate your muscle building journey? Check out our <a href="/custom-workout-plan" class="text-knox-red hover:underline">Custom Workout Plans</a> for personalized training programs that grow with your strength and budget.</p>
+        <p>Ready to accelerate your muscle building journey? Check out our <a href="/custom-workout-plan/" class="text-knox-red hover:underline">Custom Workout Plans</a> for personalized training programs that grow with your strength and budget.</p>
       </div>
     `,
     author: 'Fitness Coach',
@@ -405,7 +405,7 @@ export const blogPosts: BlogPost[] = [
           <li><strong>Days 22-30:</strong> Practice mindful eating for one meal per day</li>
         </ul>
 
-        <p>Ready to create your personalized sustainable eating plan? Our <a href="/diet-guide" class="text-knox-red hover:underline">Comprehensive Diet Guide</a> provides customized meal plans that adapt to your preferences and lifestyle.</p>
+        <p>Ready to create your personalized sustainable eating plan? Our <a href="/diet-guide/" class="text-knox-red hover:underline">Comprehensive Diet Guide</a> provides customized meal plans that adapt to your preferences and lifestyle.</p>
       </div>
     `,
     author: 'Nutrition Specialist',
@@ -590,7 +590,7 @@ export const blogPosts: BlogPost[] = [
         
         <p><strong>Start where you are, use what you have, do what you can.</strong> Your future self will thank you for the strength you build today.</p>
 
-        <p>Ready to begin your strength journey? Our <a href="/custom-workout-plan" class="text-knox-red hover:underline">Custom Workout Plans</a> provide personalized training programs designed to build functional strength safely and effectively.</p>
+        <p>Ready to begin your strength journey? Our <a href="/custom-workout-plan/" class="text-knox-red hover:underline">Custom Workout Plans</a> provide personalized training programs designed to build functional strength safely and effectively.</p>
 
         <div class="bg-knox-red/10 border border-knox-red/20 rounded-lg p-6 my-8">
           <h3 class="text-xl font-bold text-knox-red mb-3">🎯 Ready to Transform Your Strength?</h3>

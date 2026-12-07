@@ -29,7 +29,7 @@ export function Hero() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
-              <Button asChild className="btn-primary text-base sm:text-lg py-5 px-6 sm:px-8" size="lg"><a href="/free-plan">Get My Free 5-Day Starter Plan</a></Button>
+              <Button asChild className="btn-primary text-base sm:text-lg py-5 px-6 sm:px-8" size="lg"><a href="/free-plan/">Get My Free 5-Day Starter Plan</a></Button>
               <Button asChild variant="outline" className="btn-outline text-base sm:text-lg py-5 px-6 sm:px-8" size="lg"><a href="#programs">View Our Programs</a></Button>
             </div>
 
@@ -85,7 +85,7 @@ export function Hero() {
             {/* Creative floating button for Free Plan - Entire element is clickable with same animation as hero image */}
             <div className="absolute -right-4 -bottom-4 animate-float transform" style={{ animationDelay: "0.5s" }}>
               <a 
-                href="/elite-program" 
+                href="/elite-program/" 
                 className="block w-full h-full bg-white text-black font-bold py-3 px-4 rounded-lg shadow-xl hover:bg-gray-100 hover:scale-105 transition-all duration-300 text-center min-w-[160px]"
               >
                 <p className="font-bold text-knox-red text-sm">KN0X-ELITE Program</p>

@@ -11,7 +11,7 @@ export function GeneralFitness() {
         title="General Fitness – Balanced Diet & Workout Plan | Beginner Fitness Program | KN0X-FIT"
         description="Start your fitness journey with our beginner fitness plan featuring balanced diet for health, one trainer consultation, and sustainable workout plan. Perfect for home or gym workouts. Complete 3-month program for ₹9,999."
         keywords="beginner fitness plan, balanced diet for health, one trainer consultation, sustainable workout plan, general fitness program, home workout plan, gym routine for beginners"
-        canonical="https://kn0x.fit/general-fitness"
+        canonical="https://kn0x.fit/general-fitness/"
         ogImage="https://kn0x.fit/gen-fitness.webp"
       />
       <StructuredData
@@ -333,7 +333,7 @@ export function GeneralFitness() {
                   </div>
                   <h3 className="h4 mb-4 text-knox-black">Elite Program</h3>
                   <p className="text-gray-600 mb-4">Premium 1-on-1 coaching for advanced results</p>
-                  <a href="/elite-program" className="text-knox-red hover:text-knox-darkred font-semibold">
+                  <a href="/elite-program/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
                   </a>
                 </div>
@@ -348,7 +348,7 @@ export function GeneralFitness() {
                   </div>
                   <h3 className="h4 mb-4 text-knox-black">Custom Workout Plans</h3>
                   <p className="text-gray-600 mb-4">Tailored exercise routines for specific goals</p>
-                  <a href="/custom-workout-plan" className="text-knox-red hover:text-knox-darkred font-semibold">
+                  <a href="/custom-workout-plan/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
                   </a>
                 </div>
@@ -363,7 +363,7 @@ export function GeneralFitness() {
                   </div>
                   <h3 className="h4 mb-4 text-knox-black">Personalized Diet Plans</h3>
                   <p className="text-gray-600 mb-4">Nutrition guidance for optimal health</p>
-                  <a href="/diet-guide" className="text-knox-red hover:text-knox-darkred font-semibold">
+                  <a href="/diet-guide/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
                   </a>
                 </div>

@@ -79,7 +79,7 @@ export function Blog() {
         title="KN0X-FIT Blog: Workout Tips, Diet Advice & Fitness Motivation"
         description="Get expert workout tips for beginners, sustainable diet advice without supplements, and fitness motivation. Transform your body with proven strategies from KN0X-FIT Expert Trainers."
         keywords="workout tips for beginners, sustainable diet advice, fitness motivation, body transformation, home workouts, healthy eating, fitness blog, exercise routines"
-        canonical="https://kn0x.fit/blog"
+        canonical="https://kn0x.fit/blog/"
         ogImage="https://kn0x.fit/blog-home-workout-hero.jpg"
       />
       <div className="min-h-screen bg-gray-50">
@@ -140,7 +140,7 @@ export function Blog() {
                       variant="outline" 
                       className="w-full"
                     >
-                      <a href={`/blog/${post.slug}`}>Read Full Article</a>
+                      <a href={`/blog/${post.slug}/`}>Read Full Article</a>
                     </Button>
                   </CardContent>
                 </Card>

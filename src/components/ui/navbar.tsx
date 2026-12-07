@@ -30,7 +30,7 @@ export function Navbar() {
           
           {/* Programs Dropdown */}
           <div className="relative group">
-            <a href="/programs" className="header-nav-link header-nav-link-programs flex items-center gap-1 text-sm lg:text-base">
+            <a href="/programs/" className="header-nav-link header-nav-link-programs flex items-center gap-1 text-sm lg:text-base">
               Programs
               <svg className="w-3 h-3 lg:w-4 lg:h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -41,7 +41,7 @@ export function Navbar() {
             <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
               <div className="py-3">
                 {/* Diet Plans */}
-                <a href="/diet-guide" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
+                <a href="/diet-guide/" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
                   <div className="flex items-center justify-between">
                     <div>
                       <div className="font-medium text-gray-900 group-hover/item:text-knox-red text-sm">Diet Plans</div>
@@ -54,7 +54,7 @@ export function Navbar() {
                 </a>
                 
                 {/* Elite Program - Highlighted */}
-                <a href="/elite-program" className="block px-6 py-3 hover:bg-gradient-to-r hover:from-knox-red/10 hover:to-knox-red/5 transition-all duration-200 group/item">
+                <a href="/elite-program/" className="block px-6 py-3 hover:bg-gradient-to-r hover:from-knox-red/10 hover:to-knox-red/5 transition-all duration-200 group/item">
                   <div className="flex items-center justify-between">
                     <div>
                       <div className="flex items-center gap-2">
@@ -70,7 +70,7 @@ export function Navbar() {
                 </a>
                 
                 {/* Workout Plans */}
-                <a href="/custom-workout-plan" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
+                <a href="/custom-workout-plan/" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
                   <div className="flex items-center justify-between">
                     <div>
                       <div className="font-medium text-gray-900 group-hover/item:text-knox-red text-sm">Workout Plans</div>
@@ -83,7 +83,7 @@ export function Navbar() {
                 </a>
                 
                 {/* General Fitness */}
-                <a href="/general-fitness" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
+                <a href="/general-fitness/" className="block px-6 py-3 hover:bg-gray-50 transition-colors duration-200 group/item">
                   <div className="flex items-center justify-between">
                     <div>
                       <div className="font-medium text-gray-900 group-hover/item:text-knox-red text-sm">General Fitness</div>
@@ -98,10 +98,10 @@ export function Navbar() {
             </div>
           </div>
           
-          <a href="/testimonials" className="header-nav-link text-sm lg:text-base">Testimonials</a>
-          <a href="/free-plan" className="header-nav-link text-knox-red font-semibold hover:text-red-600 transition-colors duration-200 text-sm lg:text-base">Free Plan</a>
-          <a href="/blog" className="header-nav-link text-sm lg:text-base">Blog</a>
-          <a href="/contact" className="header-nav-link text-sm lg:text-base">Contact</a>
+          <a href="/testimonials/" className="header-nav-link text-sm lg:text-base">Testimonials</a>
+          <a href="/free-plan/" className="header-nav-link text-knox-red font-semibold hover:text-red-600 transition-colors duration-200 text-sm lg:text-base">Free Plan</a>
+          <a href="/blog/" className="header-nav-link text-sm lg:text-base">Blog</a>
+          <a href="/contact/" className="header-nav-link text-sm lg:text-base">Contact</a>
         </nav>
 
         {/* Desktop menu button */}
@@ -171,13 +171,13 @@ export function Navbar() {
             <div className={`overflow-hidden transition-all duration-500 ease-in-out ${isProgramsOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 opacity-0'}`}>
               <div className="pl-4 space-y-2 bg-gray-50 rounded-xl p-3 mx-2">
                 {/* Diet Plans */}
-                <a href="/diet-guide" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red">
+                <a href="/diet-guide/" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red">
                   <div className="font-medium text-gray-900">🥗 Diet Plans</div>
                   <p className="text-xs text-gray-600 mt-1">Personalized nutrition guides</p>
                 </a>
                 
                 {/* Elite Program - Highlighted */}
-                <a href="/elite-program" className="block py-3 px-4 rounded-lg bg-gradient-to-r from-knox-red/15 to-knox-red/5 border border-knox-red/30 transition-all duration-300 active:scale-95">
+                <a href="/elite-program/" className="block py-3 px-4 rounded-lg bg-gradient-to-r from-knox-red/15 to-knox-red/5 border border-knox-red/30 transition-all duration-300 active:scale-95">
                   <div className="flex items-center gap-2 mb-1">
                     <span className="font-semibold text-knox-red text-sm">⭐ Elite Program</span>
                     <span className="bg-knox-red text-white text-xs px-2 py-0.5 rounded-full font-bold animate-pulse">HOT</span>
@@ -186,13 +186,13 @@ export function Navbar() {
                 </a>
                 
                 {/* Workout Plans */}
-                <a href="/custom-workout-plan" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red">
+                <a href="/custom-workout-plan/" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red">
                   <div className="font-medium text-gray-900">🏋️ Workout Plans</div>
                   <p className="text-xs text-gray-600 mt-1">Custom exercise routines</p>
                 </a>
                 
                 {/* General Fitness */}
-                <a href="/general-fitness" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red mb-2">
+                <a href="/general-fitness/" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red mb-2">
                   <div className="font-medium text-gray-900">🎯 General Fitness</div>
                   <p className="text-xs text-gray-600 mt-1">Balanced diet & workout plan</p>
                 </a>
@@ -200,10 +200,10 @@ export function Navbar() {
             </div>
           </div>
           
-          <a href="/testimonials" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">💬 Testimonials</a>
-          <a href="/free-plan" className="block py-3 header-nav-link text-knox-red font-semibold text-base rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">🎁 Free Plan</a>
-          <a href="/blog" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📰 Blog</a>
-          <a href="/contact" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📞 Contact</a>
+          <a href="/testimonials/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">💬 Testimonials</a>
+          <a href="/free-plan/" className="block py-3 header-nav-link text-knox-red font-semibold text-base rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">🎁 Free Plan</a>
+          <a href="/blog/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📰 Blog</a>
+          <a href="/contact/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📞 Contact</a>
           
           {/* Creative CTA button for mobile menu */}
           <div className="pt-2 px-4">

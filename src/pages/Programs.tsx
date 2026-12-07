@@ -8,7 +8,7 @@ export function Programs() {
         title="Online Fitness Coaching Plans & Prices | KN0X-FIT"
         description="Compare three-month online coaching plans for all fitness levels. Explore workout, diet and Complete Transformation options, with prices in Indian rupees (INR)."
         keywords="fitness programs, workout plans, diet guides, personalized fitness, custom workout plans, elite fitness program, general fitness plan"
-        canonical="https://kn0x.fit/programs"
+        canonical="https://kn0x.fit/programs/"
       />
       
       <div className="min-h-screen bg-gray-50">
@@ -178,7 +178,7 @@ export function Programs() {
                     <div className="text-3xl font-bold text-green-600 mb-2">FREE</div>
                     <div className="text-sm text-gray-500 mb-4">One Time</div>
                     <a 
-                      href="/free-plan"
+                      href="/free-plan/"
                       className="inline-block bg-knox-red hover:bg-knox-darkred text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300"
                     >
                       Get Free Plan
@@ -199,7 +199,7 @@ export function Programs() {
                   </p>
                   <div className="text-center">
                     <a 
-                      href="/testimonials"
+                      href="/testimonials/"
                       className="inline-block bg-knox-red hover:bg-knox-darkred text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300"
                     >
                       View Stories

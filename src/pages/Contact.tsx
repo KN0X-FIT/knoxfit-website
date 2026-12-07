@@ -11,14 +11,14 @@ export function Contact() {
         title="Contact KN0X-FIT – Get in Touch for Your Fitness Journey"
         description="Connect with KN0X-FIT via WhatsApp, email, or Instagram. Get started now by filling out our fitness form!"
         keywords="contact knoxfit, fitness coaching contact, workout plan inquiry, diet plan consultation, personal trainer contact"
-        canonical="https://kn0x.fit/contact"
+        canonical="https://kn0x.fit/contact/"
       />
       <StructuredData
         type="website"
         data={{
           title: "Contact KN0X-FIT",
           description: "Connect with KN0X-FIT via WhatsApp, email, or Instagram. Get started now by filling out our fitness form!",
-          url: "https://kn0x.fit/contact",
+          url: "https://kn0x.fit/contact/",
           datePublished: "2024-01-15",
           dateModified: "2024-01-15"
         }}

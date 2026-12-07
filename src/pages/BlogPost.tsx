@@ -14,7 +14,7 @@ export function BlogPost() {
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-4xl font-bold mb-4">Post Not Found</h1>
-          <Link to="/blog" className="text-knox-red hover:underline">← Back to Blog</Link>
+          <Link to="/blog/" className="text-knox-red hover:underline">← Back to Blog</Link>
         </div>
       </div>
     );
@@ -25,7 +25,7 @@ export function BlogPost() {
       <SEOHead
         title={`${post.title} - KN0X-FIT Blog`}
         description={post.excerpt}
-        canonical={`https://kn0x.fit/blog/${slug}`}
+        canonical={`https://kn0x.fit/blog/${slug}/`}
       />
       <StructuredData
         type="article"
@@ -34,7 +34,7 @@ export function BlogPost() {
           description: post.excerpt,
           author: post.author,
           datePublished: post.date,
-          url: `https://kn0x.fit/blog/${slug}`,
+          url: `https://kn0x.fit/blog/${slug}/`,
           image: `https://kn0x.fit${post.image}`
         }}
       />
@@ -43,7 +43,7 @@ export function BlogPost() {
         {/* Header */}
         <div className="bg-white border-b">
           <div className="container py-8">
-            <Link to="/blog" className="text-knox-red hover:underline mb-4 inline-block">
+            <Link to="/blog/" className="text-knox-red hover:underline mb-4 inline-block">
               ← Back to Blog
             </Link>
             <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
@@ -82,13 +82,13 @@ export function BlogPost() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button 
-                    onClick={() => window.location.href = "/custom-workout-plan"}
+                    onClick={() => window.location.href = "/custom-workout-plan/"}
                     className="btn-primary"
                   >
                     Get Custom Workout Plan
                   </Button>
                   <Button 
-                    onClick={() => window.location.href = "/diet-guide"}
+                    onClick={() => window.location.href = "/diet-guide/"}
                     className="btn-outline border-white text-white hover:bg-white hover:text-knox-black"
                   >
                     View Diet Guide

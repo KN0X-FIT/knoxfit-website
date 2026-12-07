@@ -47,7 +47,7 @@ const discountPercent = (referencePrice: string, price: string) =>
 const programs: Program[] = [
   {
     id: 'diet-plan',
-    href: '/diet-guide',
+    href: '/diet-guide/',
     title: 'Diet Plan',
     description: 'Effective diet plan focused on sustainable weight loss. Includes FFMI and BMI report.',
     price: '7999',
@@ -67,7 +67,7 @@ const programs: Program[] = [
   },
   {
     id: 'workout-plan',
-    href: '/custom-workout-plan',
+    href: '/custom-workout-plan/',
     title: 'Workout Plan',
     description: 'Comprehensive workout plan designed for building muscle with professional guidance.',
     price: '7999',
@@ -88,7 +88,7 @@ const programs: Program[] = [
   },
   {
     id: 'total-recomposition',
-    href: '/elite-program',
+    href: '/elite-program/',
     title: 'Complete Transformation',
     description: 'Complete diet and workout plan with weekly trainer consultation and daily follow-ups.',
     price: '18999',
@@ -112,7 +112,7 @@ const programs: Program[] = [
   },
   {
     id: 'general-fitness',
-    href: '/general-fitness',
+    href: '/general-fitness/',
     title: 'General Fitness',
     description: 'Balanced diet and workout plan with one trainer session to kickstart your fitness journey.',
     price: '9999',
@@ -276,7 +276,7 @@ export function Programs() {
                 <span className="text-knox-red text-3xl sm:text-5xl font-bold font-knockout">1 MONTH</span>
                 <div className="text-xl sm:text-2xl mt-1 sm:mt-2 font-bold">FREE</div>
                 <p className="mt-3 sm:mt-4 text-gray-300 text-sm sm:text-base">Complete daily check-ins for 30 days</p>
-                <Button asChild className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3"><a href="/elite-program">Learn More About Elite Program</a></Button>
+                <Button asChild className="mt-4 sm:mt-6 btn-primary text-sm sm:text-base py-2 sm:py-3"><a href="/elite-program/">Learn More About Elite Program</a></Button>
               </div>
             </div>
           </div>

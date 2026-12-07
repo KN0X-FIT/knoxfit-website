@@ -97,7 +97,7 @@ export function FreePlan() {
         title="Free 5-Day Fitness Plan | Get Started Today - KN0X-FIT"
         description="Download your free 5-day fitness plan and kickstart your transformation journey. No cost, no commitment - just proven results."
         keywords="free fitness plan, 5-day workout plan, free exercise program, beginner fitness guide, KN0X-FIT free plan"
-        canonical="https://kn0x.fit/free-plan"
+        canonical="https://kn0x.fit/free-plan/"
       />
       
       <div className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-24">

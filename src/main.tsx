@@ -7,7 +7,7 @@ const root = document.getElementById("root");
 if (!root) throw new Error("Missing app root");
 
 const app = <BrowserRouter><App /></BrowserRouter>;
-const path = window.location.pathname.replace(/\/$/, "") || "/";
+const path = window.location.pathname.replace(/\/?$/, "/");
 if (root.dataset.page === path) {
   hydrateRoot(root, app);
 } else {
