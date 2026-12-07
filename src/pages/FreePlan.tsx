@@ -258,81 +258,15 @@ export function FreePlan() {
                     </p>
                   </div>
 
-                  {/* Action Buttons */}
-                  <div className="space-y-4">
-                    <Button
-                      onClick={() => {
-                        try {
-                          window.open('https://heyzine.com/flip-book/a4e410b551.html', '_blank', 'noopener,noreferrer');
-                        } catch (error) {
-                          console.error('Error opening flipbook:', error);
-                          alert('Unable to open flipbook. Please try again or contact support.');
-                        }
-                      }}
-                      className="w-full h-16 bg-gradient-to-r from-knox-red to-red-600 hover:from-red-600 hover:to-red-700 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
-                    >
-                      <span className="mr-3">📖</span>
-                      View Online Flipbook
-                      <span className="ml-2 text-sm opacity-75">(Opens in new tab)</span>
-                    </Button>
-                    
-                    <Button
-                      onClick={() => {
-                        try {
-                          const link = document.createElement('a');
-                          link.href = '/files/5-day-plan.pdf';
-                          link.download = 'KN0X-FIT-5-Day-Free-Plan.pdf';
-                          link.target = '_blank';
-                          link.rel = 'noopener noreferrer';
-                          document.body.appendChild(link);
-                          link.click();
-                          document.body.removeChild(link);
-                          
-                          // Show download confirmation
-                          setTimeout(() => {
-                            alert('Download started! Check your downloads folder for "KN0X-FIT-5-Day-Free-Plan.pdf"');
-                          }, 500);
-                        } catch (error) {
-                          console.error('Error downloading PDF:', error);
-                          // Fallback: try opening in new tab for viewing
-                          window.open('/files/5-day-plan.pdf', '_blank', 'noopener,noreferrer');
-                        }
-                      }}
-                      variant="outline"
-                      className="w-full h-16 border-2 border-knox-red text-knox-red hover:bg-knox-red hover:text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
-                    >
-                      <span className="mr-3">⬇️</span>
+                  <Button
+                    asChild
+                    className="w-full h-16 bg-gradient-to-r from-knox-red to-red-600 hover:from-red-600 hover:to-red-700 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
+                  >
+                    <a href="/files/5-day-plan.pdf?v=71379c55" download="KN0X-FIT-5-Day-Preview-Plan.pdf">
+                      <span className="mr-3" aria-hidden="true">⬇️</span>
                       Download PDF
-                      <span className="ml-2 text-sm opacity-75">(5-Day Plan)</span>
-                    </Button>
-                  </div>
-
-                  {/* Additional Options */}
-                  <div className="mt-8 p-4 bg-gray-50 rounded-xl">
-                    <h3 className="text-lg font-semibold text-gray-800 mb-3">📱 Access Your Plan Anywhere</h3>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                      <div className="flex items-center text-gray-600">
-                        <span className="mr-2">💻</span>
-                        <span>Online flipbook for easy reading</span>
-                      </div>
-                      <div className="flex items-center text-gray-600">
-                        <span className="mr-2">📄</span>
-                        <span>Downloadable PDF for offline use</span>
-                      </div>
-                      <div className="flex items-center text-gray-600">
-                        <span className="mr-2">📱</span>
-                        <span>Mobile-friendly format</span>
-                      </div>
-                      <div className="flex items-center text-gray-600">
-                        <span className="mr-2">🖨️</span>
-                        <span>Print-ready for gym use</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <p className="text-gray-500 mt-8">
-                    Check your email for additional resources and tips!
-                  </p>
+                    </a>
+                  </Button>
                 </CardContent>
               </Card>
             )}
