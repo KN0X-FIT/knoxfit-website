@@ -28,7 +28,6 @@ export function Hero() {
           <strong>50% off</strong>
           <span>Explore Elite coaching <ArrowRight size={14} aria-hidden="true" /></span>
         </a>
-        <a className="christmas-credit" href="https://unsplash.com/@freestocks?utm_source=wpvibe&amp;utm_medium=referral">Photo: freestocks / Unsplash</a>
       </div>
     </section>
   );

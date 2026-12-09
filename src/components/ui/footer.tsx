@@ -1,6 +1,8 @@
 import React from 'react';
+import { useLocation } from 'react-router-dom';
 
 export function Footer() {
+  const { pathname } = useLocation();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -102,6 +104,11 @@ export function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-xs sm:text-sm">
               © {currentYear} KN0X-FIT. All rights reserved.
+              {pathname === '/' && (
+                <span className="block mt-1">
+                  Christmas photo by <a className="underline" href="https://unsplash.com/@freestocks?utm_source=wpvibe&amp;utm_medium=referral">freestocks</a> on <a className="underline" href="https://unsplash.com/?utm_source=wpvibe&amp;utm_medium=referral">Unsplash</a>.
+                </span>
+              )}
             </p>
             <p className="text-gray-400 text-xs sm:text-sm mt-3 md:mt-0">
               <span className="text-knox-red font-knockout tracking-wider">BUILT FOR CHANGE - DESIGNED FOR YOU</span>

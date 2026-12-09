@@ -58,8 +58,7 @@
 .christmas-gift span:first-child { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; }
 .christmas-gift strong { font-family: Teko, Impact, sans-serif; font-size: clamp(2.6rem, 4vw, 4.5rem); line-height: 1; text-transform: uppercase; }
 .christmas-gift span:last-child { display: flex; gap: .4rem; align-items: center; font-size: .85rem; font-weight: 700; }
-.christmas-credit { position: absolute; bottom: .45rem; right: .6rem; color: white; background: #18251dcc; padding: .25rem .4rem; border-radius: 3px; font-size: .72rem; }
-.christmas-site :is(.christmas-ribbon,.christmas-actions a,.christmas-gift,.christmas-credit):focus-visible { outline: 3px solid #edb84c; outline-offset: -3px; }
+.christmas-site :is(.christmas-ribbon,.christmas-actions a,.christmas-gift):focus-visible { outline: 3px solid #edb84c; outline-offset: -3px; }
 @media (max-width: 700px) {
   .christmas-hero { grid-template-columns: 1fr; }
   .christmas-copy { padding: 2.5rem 5vw 1.8rem; }
