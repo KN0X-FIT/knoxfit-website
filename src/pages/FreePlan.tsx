@@ -272,7 +272,7 @@ export function FreePlan() {
                     <h3 className="text-xl font-bold text-gray-800">Ready for day six?</h3>
                     <p className="mt-2 text-gray-600">
                       Get a personalised workout or diet plan built around your goals, starting at just{' '}
-                      <strong className="text-gray-800">₹7,999 for the full 3 months.</strong>
+                      <strong className="text-gray-800">₹6,999 for the full 3 months.</strong>
                     </p>
                     <a
                       href="/programs/"

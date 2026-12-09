@@ -202,7 +202,7 @@ export function Contact() {
                       
                       <h4 className="text-xl font-semibold text-knox-red mb-4">💰 Affordable Programs</h4>
                       <p className="text-gray-600">
-                        Quality fitness coaching shouldn't break the bank. Our programs start at ₹7,999 for a complete 3-month plan, with proven results.
+                        Quality fitness coaching shouldn't break the bank. Our programs start at ₹6,999 for a complete 3-month plan, with proven results.
                       </p>
                     </div>
                     <div>

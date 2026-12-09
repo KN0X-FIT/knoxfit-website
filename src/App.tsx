@@ -1,3 +1,5 @@
+import { ArrowRight, TreePine } from 'lucide-react';
+import './christmas.css';
 import { Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/ui/navbar';
 import { Footer } from './components/ui/footer';
@@ -21,7 +23,11 @@ import { Programs } from './pages/Programs';
 
 function App() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="christmas-site flex flex-col min-h-screen">
+      <a className="christmas-ribbon" href="/programs/#compare-plans">
+        <TreePine size={17} aria-hidden="true" /> Christmas offer <span aria-hidden="true">·</span>
+        <strong>50% off all 3-month plans</strong> <ArrowRight size={16} aria-hidden="true" />
+      </a>
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

@@ -1,0 +1,80 @@
+.christmas-site {
+  --pine: #123e34;
+  --pine-dark: #0c2b25;
+  --cranberry: #aa243f;
+  --champagne: #f3d9a1;
+  background: #fffcf6;
+}
+.christmas-ribbon {
+  display: flex; align-items: center; justify-content: center; gap: .55rem;
+  padding: .5rem 1rem; min-height: 44px;
+  color: #fff8eb; background: var(--pine);
+  font-size: .88rem; line-height: 1.3;
+}
+.christmas-ribbon svg, .christmas-ribbon span { color: var(--champagne); flex-shrink: 0; }
+.christmas-ribbon:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.christmas-site > header { background-color: #fffcf6; border-bottom: 1px solid #d6bd8b; }
+.christmas-site > header::after {
+  content: ''; pointer-events: none; position: absolute; inset: auto 0 -3px;
+  height: 5px;
+  background: radial-gradient(circle at center, #d6a64a 0 1.4px, transparent 2.4px) 0 0 / 36px 5px repeat-x;
+}
+.christmas-site > footer { background: linear-gradient(120deg, var(--pine-dark), #143d34); border-top: 2px solid #bca16c; }
+.christmas-site .catalog-proof, .christmas-site .catalog-elite { background-color: var(--pine-dark); }
+.christmas-site .catalog-compare { background-color: #faf6ef; }
+.christmas-site .coaching-catalog { background: #faf6ef; }
+.christmas-site .catalog-kicker, .christmas-site .catalog-intro h1 em { color: var(--champagne); }
+.christmas-site .catalog-hero { background-color: var(--pine-dark); }
+.christmas-site .catalog-hero::before { background: linear-gradient(90deg, #0c2b25 8%, rgba(12,43,37,.96) 28%, rgba(12,43,37,.75) 47%, rgba(12,43,37,.12) 76%); }
+.christmas-site .from-knox-black { --tw-gradient-from: #0c2b25 var(--tw-gradient-from-position); }
+.christmas-site section.bg-knox-black { background: linear-gradient(120deg, #0c2b25, #112e29 70%, #35242a); }
+.christmas-site section.bg-gray-50 { background-color: #faf7f0; }
+.christmas-site header button[aria-expanded] { min-width: 44px; min-height: 44px; }
+.christmas-site .catalog-button, .christmas-site .catalog-elite .catalog-enquire { background-color: var(--cranberry); }
+.christmas-site .catalog-button:hover, .christmas-site .catalog-elite .catalog-enquire:hover { background-color: #861b31; }
+.christmas-hero {
+  isolation: isolate; overflow: hidden; position: relative; display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch;
+  background: var(--pine-dark); color: #fffaf0;
+}
+.christmas-copy {
+  align-self: center; position: relative; z-index: 1;
+  padding: clamp(3rem, 5vw, 6rem) clamp(1.7rem, 4vw, 4rem) clamp(3rem, 5vw, 6rem) max(5vw, calc((100vw - 1300px) / 2));
+}
+.christmas-eyebrow { display: flex; gap: .65rem; align-items: center; color: var(--champagne); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.christmas-hero h1 { font-family: Teko, Impact, 'Arial Narrow', sans-serif; font-size: clamp(4.5rem, 7.5vw, 8rem); font-weight: 700; text-transform: uppercase; line-height: .96; margin: 1.1rem 0; }
+.christmas-hero h1 em { display: inline-block; color: var(--champagne); }
+.christmas-intro { max-width: 32rem; line-height: 1.6; font-size: 1.07rem; color: #e6eee6; }
+.christmas-intro strong { color: #fffaf0; }
+.christmas-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.4rem; margin-top: 1.6rem; }
+.christmas-actions a { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: .6rem; font-weight: 700; }
+.christmas-primary { padding: .8rem 1.2rem; background: #a9233d; border: 1px solid #d87681; border-radius: 5px; }
+.christmas-primary:hover { background: #8c2035; }
+.christmas-secondary { text-decoration: underline; text-underline-offset: .3em; }
+.christmas-picture { position: relative; min-height: 25rem; isolation: isolate; background: linear-gradient(130deg,#315448,#391c25); }
+.christmas-picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% center; z-index: -2; }
+.christmas-picture::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg,rgba(0,0,0,.4),transparent 42%); }
+.christmas-gift { position: absolute; bottom: 12%; left: 7%; display: grid; gap: .15rem; padding: 1.1rem 1.5rem; border-radius: 2px 12px 2px 2px; background: #fff1d2; color: #143b30; border-left: 5px solid #ad2d43; box-shadow: 0 9px 22px #19231b44; transform: rotate(-3deg); }
+.christmas-gift span:first-child { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; }
+.christmas-gift strong { font-family: Teko, Impact, sans-serif; font-size: clamp(2.6rem, 4vw, 4.5rem); line-height: 1; text-transform: uppercase; }
+.christmas-gift span:last-child { display: flex; gap: .4rem; align-items: center; font-size: .85rem; font-weight: 700; }
+.christmas-credit { position: absolute; bottom: .45rem; right: .6rem; color: white; background: #18251dcc; padding: .25rem .4rem; border-radius: 3px; font-size: .72rem; }
+.christmas-site :is(.christmas-ribbon,.christmas-actions a,.christmas-gift,.christmas-credit):focus-visible { outline: 3px solid #edb84c; outline-offset: -3px; }
+@media (max-width: 700px) {
+  .christmas-hero { grid-template-columns: 1fr; }
+  .christmas-copy { padding: 2.5rem 5vw 1.8rem; }
+  .christmas-hero h1 { font-size: clamp(3.9rem, 13vw, 6.4rem); }
+  .christmas-actions { margin-top: 1rem; }
+  .christmas-picture { min-height: clamp(13rem, 52vw, 19rem); }
+  .christmas-gift { left: 6%; bottom: 15%; padding: .65rem 1rem; }
+  .christmas-ribbon { font-size: .82rem; gap: .4rem; padding-inline: .5rem; }
+  .christmas-site .catalog-hero::before { background: linear-gradient(0deg,#0c2b25 37%,rgba(12,43,37,.86) 48%,rgba(12,43,37,.3) 68%,transparent); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .christmas-site > header::after { animation: christmas-lights 1.8s ease-in-out 2 alternate; }
+  .christmas-copy { animation: christmas-arrive .6s ease-out both; }
+  .christmas-gift { transition: transform .24s ease; }
+  .christmas-gift:hover, .christmas-gift:focus-visible { transform: rotate(0); }
+}
+@keyframes christmas-lights { from { opacity: .4; } to { opacity: 1; } }
+@keyframes christmas-arrive { from { transform: translateY(9px); opacity: .45; } to { transform: translateY(0); opacity: 1; } }

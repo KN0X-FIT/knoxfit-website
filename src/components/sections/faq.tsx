@@ -24,8 +24,8 @@ const faqData: FAQItem[] = [
     answer: "Absolutely! If you’re new to training, your plan starts with basic movements. If you already train, your coach builds on your current routine. Each program includes detailed instructions and modifications for different fitness levels."
   },
   {
-    question: "What's included in the ₹7,999 3-month program packages?",
-    answer: "Each ₹7,999 package covers a full 3 months as a one-time payment and includes a customized diet plan or workout routine, consultation with Expert Trainers, FFMI and BMI reports, and ongoing support. Programs are designed to be sustainable and result-oriented without hidden costs."
+    question: "What's included in the ₹6,999 3-month program packages?",
+    answer: "Each ₹6,999 package covers a full 3 months as a one-time payment and includes a customized diet plan or workout routine, consultation with Expert Trainers, FFMI and BMI reports, and ongoing support. Programs are designed to be sustainable and result-oriented without hidden costs."
   },
   {
     question: "Can I follow the programs from home without gym equipment?",

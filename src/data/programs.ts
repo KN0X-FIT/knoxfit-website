@@ -1,4 +1,4 @@
-interface Program {
+export interface Program {
   id: string;
   href: string;
   title: string;
@@ -44,8 +44,8 @@ export const dietPlan: Program = {
   href: '/diet-guide/',
   title: 'Diet Plan',
   description: 'Effective diet plan focused on sustainable weight loss. Includes FFMI and BMI report.',
-  price: '7999',
-  referencePrice: '9998.75',
+  price: '6999',
+  referencePrice: '13998',
   referencePriceVerified: true,
   duration: '3 Months',
   ctaLabel: 'Get My Diet Plan',
@@ -65,8 +65,8 @@ export const workoutPlan: Program = {
   href: '/custom-workout-plan/',
   title: 'Workout Plan',
   description: 'Comprehensive workout plan designed for building muscle with professional guidance.',
-  price: '7999',
-  referencePrice: '9998.75',
+  price: '6999',
+  referencePrice: '13998',
   referencePriceVerified: true,
   duration: '3 Months',
   ctaLabel: 'Get My Workout Plan',
@@ -87,8 +87,8 @@ export const elitePlan: Program = {
   href: '/elite-program/',
   title: 'Complete Transformation',
   description: 'Complete diet and workout plan with weekly trainer consultation and daily follow-ups.',
-  price: '18999',
-  referencePrice: '31665',
+  price: '17999',
+  referencePrice: '35998',
   referencePriceVerified: true,
   duration: '3 Months',
   ctaLabel: 'Start My Transformation',
@@ -112,8 +112,8 @@ export const generalFitness: Program = {
   href: '/general-fitness/',
   title: 'General Fitness',
   description: 'Balanced diet and workout plan with one trainer session to kickstart your fitness journey.',
-  price: '9999',
-  referencePrice: '16665',
+  price: '8999',
+  referencePrice: '17998',
   referencePriceVerified: true,
   duration: '3 Months',
   ctaLabel: 'Get My Fitness Plan',

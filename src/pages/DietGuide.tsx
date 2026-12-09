@@ -1,3 +1,5 @@
+import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { dietPlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
@@ -8,7 +10,7 @@ export function DietGuide() {
     <>
       <SEOHead
         title="Sustainable Diet Guide Without Supplements | Weight Loss Diet Plan - KN0X-FIT"
-        description="Get a sustainable diet plan for weight loss without supplements. Personalized nutrition guide with FFMI and BMI analysis. Complete 3-month diet program for ₹7,999."
+        description="Get a sustainable diet plan for weight loss without supplements. Personalized nutrition guide with FFMI and BMI analysis. Complete 3-month diet program for ₹6,999."
         keywords="sustainable diet without supplements, weight loss diet plan, personalized nutrition guide, FFMI BMI analysis, affordable diet coaching"
         canonical="https://kn0x.fit/diet-guide/"
       />
@@ -31,13 +33,14 @@ export function DietGuide() {
               Transform your eating habits with our personalized diet plans. No expensive supplements, 
               no crash diets - just sustainable nutrition that fits your lifestyle and delivers real results.
             </p>
+            <ChristmasPlanPrice plan={dietPlan} />
             <a 
-              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%20sustainable%203-month%20diet%20plan.%20How%20does%20it%20work%20without%20supplements%3F"
+              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B96%2C999%20sustainable%203-month%20diet%20plan.%20How%20does%20it%20work%20without%20supplements%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary text-lg py-6 px-8 block text-center"
             >
-              Get Your Diet Plan - ₹7,999 for 3 Months
+              Enquire about the Diet Plan
             </a>
           </div>
         </div>
@@ -181,12 +184,12 @@ export function DietGuide() {
                 No supplements, no crash diets - just sustainable nutrition that works.
               </p>
               <a 
-                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B97%2C999%203-month%20diet%20plan.%20I%27m%20ready%20to%20transform%20my%20eating%20habits%21"
+                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B96%2C999%203-month%20diet%20plan.%20I%27m%20ready%20to%20transform%20my%20eating%20habits%21"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary text-lg py-4 px-6 block text-center"
               >
-                Get Your Diet Plan - ₹7,999 for 3 Months
+                Get Your Diet Plan - ₹6,999 for 3 Months
               </a>
             </div>
           </div>

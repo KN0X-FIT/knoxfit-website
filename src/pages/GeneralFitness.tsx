@@ -12,7 +12,7 @@ export function GeneralFitness() {
     <>
       <SEOHead
         title="General Fitness – Balanced Diet & Workout Plan | Beginner Fitness Program | KN0X-FIT"
-        description="Start your fitness journey with our beginner fitness plan featuring balanced diet for health, one trainer consultation, and sustainable workout plan. Perfect for home or gym workouts. Complete 3-month program for ₹9,999."
+        description="Start your fitness journey with our beginner fitness plan featuring balanced diet for health, one trainer consultation, and sustainable workout plan. Perfect for home or gym workouts. Complete 3-month program for ₹8,999."
         keywords="beginner fitness plan, balanced diet for health, one trainer consultation, sustainable workout plan, general fitness program, home workout plan, gym routine for beginners"
         canonical="https://kn0x.fit/general-fitness/"
         ogImage="https://kn0x.fit/gen-fitness.webp"
@@ -29,9 +29,9 @@ export function GeneralFitness() {
           },
           offers: {
             "@type": "Offer",
-            "price": "9999",
+            "price": "8999",
             "priceCurrency": "INR",
-            "description": "General fitness program with balanced diet plan, basic workout routine, and one trainer consultation. Covers a 3-month duration for a one-time payment of INR 9,999."
+            "description": "General fitness program with balanced diet plan, basic workout routine, and one trainer consultation. Covers a 3-month duration for a one-time payment of INR 8,999."
           },
           category: "Fitness Program",
           audience: {
@@ -93,7 +93,7 @@ export function GeneralFitness() {
                       <svg className="w-6 h-6 text-knox-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                       </svg>
-                      <span><strong>Affordable:</strong> Complete 3-month guidance for ₹9,999</span>
+                      <span><strong>Affordable:</strong> Complete 3-month guidance for ₹8,999</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <svg className="w-6 h-6 text-knox-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -299,7 +299,7 @@ export function GeneralFitness() {
                 </div>
                 
                 <a 
-                  href="https://wa.me/919380422603?text=Hi%21%20Interested%20in%20the%20General%20Fitness%20Plan%20at%20%E2%82%B99%2C999%20for%203%20months.%20What%27s%20included%3F"
+                  href="https://wa.me/919380422603?text=Hi%21%20Interested%20in%20the%20General%20Fitness%20Plan%20at%20%E2%82%B98%2C999%20for%203%20months.%20What%27s%20included%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full bg-knox-red hover:bg-knox-darkred text-white font-bold text-xl py-4 rounded-lg block text-center"
@@ -386,7 +386,7 @@ export function GeneralFitness() {
               </p>
               <div className="flex justify-center">
                 <a 
-                  href="https://wa.me/919380422603?text=Hi%21%20Interested%20in%20the%20General%20Fitness%20Plan%20at%20%E2%82%B99%2C999%20for%203%20months.%20What%27s%20included%3F"
+                  href="https://wa.me/919380422603?text=Hi%21%20Interested%20in%20the%20General%20Fitness%20Plan%20at%20%E2%82%B98%2C999%20for%203%20months.%20What%27s%20included%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-knox-red hover:bg-knox-darkred text-white font-bold text-lg px-6 py-3 rounded-lg block"

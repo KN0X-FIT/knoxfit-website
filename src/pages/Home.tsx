@@ -67,7 +67,7 @@ export function Home() {
             "@type": "Offer",
             "name": "Custom Workout & Diet Plans",
             "description": "Personalized fitness programs for all experience levels with sustainable diet plans and custom workout routines without supplements. Each plan covers a 3-month duration for a one-time payment.",
-            "price": "7999",
+            "price": "6999",
             "priceCurrency": "INR"
           }
         }}

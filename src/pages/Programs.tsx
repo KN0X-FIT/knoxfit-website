@@ -45,7 +45,7 @@ export function Programs() {
           <img className="catalog-hero-photo" src="/total-transformation.webp" alt="Two athletes training with battle ropes" />
           <div className="catalog-wrap catalog-hero-inner">
             <div className="catalog-intro">
-              <p className="catalog-kicker">Personalised online coaching</p>
+              <p className="catalog-kicker">Christmas coaching offer</p>
               <h1 id="catalog-title">Your next<br /><em>three months.</em></h1>
               <p className="catalog-lead">
                 Build strength, plan your meals, or work on both with a coach. Choose a program built around your goals, from <strong>₹{formatINR(workoutPlan.price)}.</strong>
@@ -61,7 +61,7 @@ export function Programs() {
         <section id="compare-plans" className="catalog-compare catalog-wrap" aria-labelledby="compare-title">
           <div className="catalog-heading">
             <h2 id="compare-title">Find your perfect fit<span aria-hidden="true">.</span></h2>
-            <p>One payment covers the full three months. <br />All prices are in Indian rupees.</p>
+            <p>Christmas prices are 50% off the list price for all three months. <br />One payment, in Indian rupees.</p>
           </div>
           <div className="catalog-grid">
             {cards.map(({ plan, description, image, alt }) => (

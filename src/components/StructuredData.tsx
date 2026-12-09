@@ -66,9 +66,9 @@ export function StructuredData({ type, data }: StructuredDataProps) {
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Custom Diet Plan",
-                  "description": "Personalized diet plan for sustainable weight loss without supplements. Covers a 3-month duration for a one-time payment of INR 7,999."
+                  "description": "Personalized diet plan for sustainable weight loss without supplements. Covers a 3-month duration for a one-time payment of INR 6,999."
                 },
-                "price": "7999",
+                "price": "6999",
                 "priceCurrency": "INR"
               },
               {
@@ -76,9 +76,9 @@ export function StructuredData({ type, data }: StructuredDataProps) {
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Custom Workout Plan",
-                  "description": "Personalized workout routine for beginners and advanced fitness levels. Covers a 3-month duration for a one-time payment of INR 7,999."
+                  "description": "Personalized workout routine for beginners and advanced fitness levels. Covers a 3-month duration for a one-time payment of INR 6,999."
                 },
-                "price": "7999",
+                "price": "6999",
                 "priceCurrency": "INR"
               }
             ]

@@ -1,3 +1,5 @@
+import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { workoutPlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
@@ -8,7 +10,7 @@ export function CustomWorkoutPlan() {
     <>
       <SEOHead
         title="Personalized Workout Plans for All Levels | KN0X-FIT"
-        description="Get a personalized workout plan for your experience level. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹7,999."
+        description="Get a personalized workout plan for your experience level. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹6,999."
         keywords="custom workout plan, personalized fitness routine, home workouts, progressive strength training"
         canonical="https://kn0x.fit/custom-workout-plan/"
       />
@@ -31,13 +33,14 @@ export function CustomWorkoutPlan() {
               Get a personalized workout plan designed specifically for your fitness level, goals, and lifestyle. 
               No generic routines - just science-backed exercises that deliver real results.
             </p>
+            <ChristmasPlanPrice plan={workoutPlan} />
             <a 
-              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
+              href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B96%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary text-lg py-6 px-8 block text-center"
             >
-              Get Your Custom Plan - ₹7,999 for 3 Months
+              Enquire about the Workout Plan
             </a>
           </div>
         </div>
@@ -156,12 +159,12 @@ export function CustomWorkoutPlan() {
                 Our Expert Trainers will create a plan that's perfect for your fitness level and goals.
               </p>
               <a 
-                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20I%27m%20ready%20to%20begin%20my%20fitness%20journey%21"
+                href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20get%20started%20with%20the%20%E2%82%B96%2C999%203-month%20custom%20workout%20plan.%20I%27m%20ready%20to%20begin%20my%20fitness%20journey%21"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary text-lg py-4 px-6 block text-center"
               >
-                Get Started Now - ₹7,999 for 3 Months
+                Get Started Now - ₹6,999 for 3 Months
               </a>
             </div>
           </div>

@@ -11,8 +11,8 @@ export function Footer() {
             <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT" className="h-10 sm:h-12 w-auto brightness-0 invert" />
             
             {/* Brand Slogan */}
-            <div className="text-knox-red font-knockout text-base sm:text-lg tracking-wide uppercase">
-              BUILT FOR CHANGE - DESIGNED FOR YOU
+            <div className="text-amber-200 font-knockout text-base sm:text-lg tracking-wide uppercase">
+              Merry Christmas from KN0X-FIT
             </div>
             
             <p className="text-gray-300 text-sm sm:text-base mt-3 sm:mt-4">
