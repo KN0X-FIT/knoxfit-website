@@ -94,7 +94,7 @@ export function Programs() {
                     )}
                     {showReference && (
                       <span className="text-[0.7rem] font-bold uppercase leading-none text-knox-red">
-                        {discount}% off
+                        {discount}% off list
                       </span>
                     )}
                   </div>

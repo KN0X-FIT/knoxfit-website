@@ -6,25 +6,25 @@ import './Programs.css';
 const cards = [
   {
     plan: elitePlan,
-    description: 'Train and eat for the same goal with a personalised workout and diet plan. Your coach checks in daily and meets with you each week to review your progress.',
+    description: 'Personalised diet and workouts, daily check-ins and a weekly one-to-one review with your coach.',
     image: '/trainer-image.jpeg',
     alt: 'A trainer coaching a kettlebell session',
   },
   {
     plan: generalFitness,
-    description: 'Build a routine you can keep. Get a balanced diet and workout plan, plus a consultation with your trainer.',
+    description: 'A balanced diet and workout routine, with one trainer consultation to help you get started.',
     image: '/blog-home-workout-hero.jpg',
     alt: 'An athlete doing a bodyweight squat at home',
   },
   {
     plan: workoutPlan,
-    description: 'Know what to train and how to progress with a workout routine tailored to your goals and experience.',
+    description: 'A progressive workout routine tailored to your goals, equipment and training experience.',
     image: '/workout paln page.jpg',
     alt: 'A lifter gripping a barbell for a deadlift',
   },
   {
     plan: dietPlan,
-    description: 'Plan everyday meals around your goals with personalised nutrition guidance and a focus on whole foods.',
+    description: 'Personalised nutrition guidance to help you plan everyday meals around whole foods.',
     image: '/blog-sustainable-diet.jpg',
     alt: 'A balanced plate with grilled chicken, grains and vegetables',
   },
@@ -78,8 +78,8 @@ export function Programs() {
                       <strong>₹{formatINR(plan.price)}</strong>
                       {plan.referencePriceVerified && plan.referencePrice && (
                         <>
-                          <del aria-label={`Original price ₹${formatINR(plan.referencePrice)}`}>₹{formatINR(plan.referencePrice)}</del>
-                          <span>{discountPercent(plan.referencePrice, plan.price)}% off</span>
+                          <del aria-label={`List price ₹${formatINR(plan.referencePrice)}`}>₹{formatINR(plan.referencePrice)}</del>
+                          <span>{discountPercent(plan.referencePrice, plan.price)}% off list</span>
                         </>
                       )}
                     </div>

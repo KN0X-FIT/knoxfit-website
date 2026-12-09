@@ -4,7 +4,10 @@ import { Button } from '../components/ui/button';
 import { TestimonialStrip } from '../components/TestimonialStrip';
 import { AnimatedHero } from '../components/ui/animated-hero';
 
+import { discountPercent, formatINR, generalFitness } from '../data/programs';
+
 export function GeneralFitness() {
+  const listPrice = generalFitness.referencePriceVerified && generalFitness.referencePrice;
   return (
     <>
       <SEOHead
@@ -288,10 +291,10 @@ export function GeneralFitness() {
                   </div>
                   <div className="text-sm uppercase tracking-wider text-gray-500 mb-2">3-Month Program</div>
                   <div className="flex items-baseline justify-center gap-3">
-                    <span className="text-4xl font-bold text-knox-black leading-none">₹9,999</span>
-                    <span className="text-xl text-gray-500 line-through decoration-gray-400 leading-none">₹16,999</span>
+                    <span className="text-4xl font-bold text-knox-black leading-none">₹{formatINR(generalFitness.price)}</span>
+                    {listPrice && <del className="text-xl text-gray-500 decoration-gray-400 leading-none">₹{formatINR(listPrice)}</del>}
                   </div>
-                  <div className="text-sm text-gray-600 mt-3">41% off &middot; total for 3 months, one-time payment</div>
+                  <div className="text-sm text-gray-600 mt-3">{listPrice && <>{discountPercent(listPrice, generalFitness.price)}% off list &middot; </>}total for 3 months, one-time payment</div>
                 </div>
                 
                 <a 
