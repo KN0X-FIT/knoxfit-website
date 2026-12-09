@@ -31,7 +31,7 @@ export function Programs() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8">
           {programs.map((program) => {
             // Nothing below may render unless the reference price is substantiated.
             const showReference = program.referencePriceVerified && !!program.referencePrice;
@@ -94,7 +94,7 @@ export function Programs() {
                     )}
                     {showReference && (
                       <span className="text-[0.7rem] font-bold uppercase leading-none text-knox-red">
-                        {discount}%<span className="sr-only"> discount</span>
+                        {discount}% off
                       </span>
                     )}
                   </div>
