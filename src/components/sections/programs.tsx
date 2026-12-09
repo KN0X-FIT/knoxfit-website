@@ -79,22 +79,22 @@ export function Programs() {
                 </ul>
               </CardContent>
               <CardFooter className="flex flex-col gap-3 mt-auto pt-0">
-                <div className="w-full">
+                <div className="w-full [container-type:inline-size]">
                   <div className="text-[0.7rem] uppercase tracking-wider text-gray-500 leading-none mb-2">
                     {program.duration} Program
                   </div>
-                  <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                    <span className="text-2xl sm:text-3xl font-bold text-knox-black leading-none">
+                  <div className="flex items-baseline gap-1.5 whitespace-nowrap">
+                    <span className="text-[clamp(1.2rem,12cqw,1.875rem)] font-bold text-knox-black leading-none">
                       ₹{formatINR(program.price)}
                     </span>
                     {showReference && (
-                      <span className="text-sm sm:text-base font-normal text-gray-500 leading-none line-through decoration-gray-400 decoration-solid">
+                      <span className="text-[clamp(.72rem,6.3cqw,1rem)] font-normal text-gray-500 leading-none line-through decoration-gray-400 decoration-solid">
                         ₹{formatINR(referencePrice)}
                       </span>
                     )}
                     {showReference && (
                       <span className="text-[0.7rem] font-bold uppercase leading-none text-knox-red">
-                        {discount}% off list
+                        {discount}%<span className="sr-only"> discount</span>
                       </span>
                     )}
                   </div>

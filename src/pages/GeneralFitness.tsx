@@ -290,11 +290,12 @@ export function GeneralFitness() {
                     Most Popular for Beginners
                   </div>
                   <div className="text-sm uppercase tracking-wider text-gray-500 mb-2">3-Month Program</div>
-                  <div className="flex items-baseline justify-center gap-3">
-                    <span className="text-4xl font-bold text-knox-black leading-none">₹{formatINR(generalFitness.price)}</span>
-                    {listPrice && <del className="text-xl text-gray-500 decoration-gray-400 leading-none">₹{formatINR(listPrice)}</del>}
+                  <div className="flex items-baseline justify-center gap-1.5 sm:gap-3 whitespace-nowrap">
+                    <span className="text-3xl sm:text-4xl font-bold text-knox-black leading-none">₹{formatINR(generalFitness.price)}</span>
+                    {listPrice && <del className="text-sm sm:text-xl text-gray-500 decoration-gray-400 leading-none">₹{formatINR(listPrice)}</del>}
+                    {listPrice && <span className="text-xs font-bold text-knox-red">{discountPercent(listPrice, generalFitness.price)}%<span className="sr-only"> discount</span></span>}
                   </div>
-                  <div className="text-sm text-gray-600 mt-3">{listPrice && <>{discountPercent(listPrice, generalFitness.price)}% off list &middot; </>}total for 3 months, one-time payment</div>
+                  <div className="text-sm text-gray-600 mt-3">Total for 3 months, one-time payment</div>
                 </div>
                 
                 <a 

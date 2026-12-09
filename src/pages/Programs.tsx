@@ -79,7 +79,7 @@ export function Programs() {
                       {plan.referencePriceVerified && plan.referencePrice && (
                         <>
                           <del aria-label={`List price ₹${formatINR(plan.referencePrice)}`}>₹{formatINR(plan.referencePrice)}</del>
-                          <span>{discountPercent(plan.referencePrice, plan.price)}% off list</span>
+                          <span>{discountPercent(plan.referencePrice, plan.price)}%<span className="sr-only"> discount</span></span>
                         </>
                       )}
                     </div>

@@ -71,7 +71,7 @@
 .catalog-card-body h3 a:hover { color: var(--catalog-red); }
 .catalog-card-body > p { margin: .35rem 0 1.2rem; line-height: 1.55; font-size: .94rem; color: #555356; }
 .catalog-card-footer { margin-top: auto; border-top: 1px solid #e8e5e2; padding-top: 1rem; }
-.catalog-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: .2rem .5rem; }
+.catalog-price { display: flex; align-items: baseline; white-space: nowrap; gap: .4rem; }
 .catalog-price strong { font-size: clamp(1.45rem, 1.9vw, 1.9rem); font-weight: 750; line-height: 1.15; letter-spacing: -.045em; }
 .catalog-price del { color: #6a6466; font-size: .83rem; }
 .catalog-price span { font-size: .73rem; font-weight: 750; color: var(--catalog-red); text-transform: uppercase; white-space: nowrap; }
