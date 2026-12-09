@@ -6,35 +6,27 @@ import './Programs.css';
 const cards = [
   {
     plan: elitePlan,
-    name: 'Elite Program',
-    description: 'Bring training and nutrition together with one-to-one coaching, weekly consultations and daily follow-ups.',
+    description: 'Train and eat for the same goal with a personalised workout and diet plan. Your coach checks in daily and meets with you each week to review your progress.',
     image: '/trainer-image.jpeg',
     alt: 'A trainer coaching a kettlebell session',
-    enquiry: 'https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B918%2C999.%20I%27m%20committed%20to%20my%20transformation%21',
   },
   {
     plan: generalFitness,
-    name: 'General Fitness',
     description: 'Build a routine you can keep. Get a balanced diet and workout plan, plus a consultation with your trainer.',
     image: '/blog-home-workout-hero.jpg',
     alt: 'An athlete doing a bodyweight squat at home',
-    enquiry: 'https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20General%20Fitness%20Plan%20at%20%E2%82%B99%2C999%20for%203%20months.%20What%27s%20included%20in%20the%20plan%3F',
   },
   {
     plan: workoutPlan,
-    name: 'Custom Workout Plan',
     description: 'Know what to train and how to progress with a workout routine tailored to your goals and experience.',
     image: '/workout paln page.jpg',
     alt: 'A lifter gripping a barbell for a deadlift',
-    enquiry: 'https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F',
   },
   {
     plan: dietPlan,
-    name: 'Diet Guide',
     description: 'Plan everyday meals around your goals with personalised nutrition guidance and a focus on whole foods.',
     image: '/blog-sustainable-diet.jpg',
     alt: 'A balanced plate with grilled chicken, grains and vegetables',
-    enquiry: 'https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B97%2C999%203-month%20diet%20guide.%20What%27s%20included%20and%20how%20does%20it%20work%3F',
   },
 ];
 
@@ -59,7 +51,7 @@ export function Programs() {
                 Build strength, plan your meals, or work on both with a coach. Choose a program built around your goals, from <strong>₹{formatINR(workoutPlan.price)}.</strong>
               </p>
               <div className="catalog-actions">
-                <a className="catalog-button" href="#compare-plans">Compare plans <ArrowDown aria-hidden="true" size={18} /></a>
+                <a className="catalog-button" href="/programs/#compare-plans">Compare plans <ArrowDown aria-hidden="true" size={18} /></a>
                 <a className="catalog-text-link" href="/free-plan/">Try 5 days free <ArrowRight aria-hidden="true" size={17} /></a>
               </div>
             </div>
@@ -72,14 +64,14 @@ export function Programs() {
             <p>One payment covers the full three months. <br />All prices are in Indian rupees.</p>
           </div>
           <div className="catalog-grid">
-            {cards.map(({ plan, name, description, image, alt, enquiry }) => (
-              <article className="catalog-card" key={plan.id}>
+            {cards.map(({ plan, description, image, alt }) => (
+              <article className={plan.recommended ? 'catalog-card catalog-elite' : 'catalog-card'} key={plan.id}>
                 <div className="catalog-card-media">
                   <img src={image} alt={alt} loading="lazy" decoding="async" />
-                  {plan.recommended && <span className="catalog-featured">Recommended</span>}
+                  {plan.recommended && <span className="catalog-featured">Recommended · Elite coaching</span>}
                 </div>
                 <div className="catalog-card-body">
-                  <h3><a href={plan.href}>{name}<ArrowUpRight aria-hidden="true" size={18} /></a></h3>
+                  <h3><a href={plan.href}>{plan.title}<ArrowUpRight aria-hidden="true" size={18} /></a></h3>
                   <p>{description}</p>
                   <div className="catalog-card-footer">
                     <div className="catalog-price">
@@ -91,8 +83,8 @@ export function Programs() {
                         </>
                       )}
                     </div>
-                    <a className="catalog-enquire" href={enquiry} target="_blank" rel="noopener noreferrer" aria-label={`Enquire about ${name} on WhatsApp`}>
-                      <MessageCircle aria-hidden="true" size={17} /> Enquire on WhatsApp
+                    <a className="catalog-enquire" href={`https://wa.me/919380422603?text=${encodeURIComponent(`Hi! I'm interested in ${plan.title} at ₹${formatINR(plan.price)} for 3 months. Could you tell me more?`)}`} target="_blank" rel="noopener noreferrer" aria-label={`Enquire about ${plan.title} on WhatsApp`}>
+                      <MessageCircle aria-hidden="true" size={17} /> {plan.recommended ? 'Talk to an Elite coach' : 'Enquire on WhatsApp'}
                     </a>
                   </div>
                 </div>
