@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { trackLeadEvent } from '../lib/leadEvents';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
@@ -75,6 +76,7 @@ export function FreePlan() {
         throw new Error('Signup was not confirmed');
       }
       setIsSubmitted(true);
+      trackLeadEvent('generate_lead', 'free_plan_signup');
       
     } catch (err) {
       console.error('Submission error:', err);
@@ -94,8 +96,8 @@ export function FreePlan() {
   return (
     <>
       <SEOHead
-        title="Free 5-Day Fitness Plan | Get Started Today - KN0X-FIT"
-        description="Download your free 5-day fitness plan and kickstart your transformation journey. No cost, no commitment - just proven results."
+        title="Free 5-Day Fitness Plan PDF | Indian Meals & Workouts"
+        description="Preview Indian meals and workout schedules for fat loss, muscle gain or body recomposition. Sign up to download the free 10-page KN0X-FIT fitness plan PDF."
         keywords="free fitness plan, 5-day workout plan, free exercise program, beginner fitness guide, KN0X-FIT free plan"
         canonical="https://kn0x.fit/free-plan/"
       />
@@ -112,11 +114,10 @@ export function FreePlan() {
               </div>
               
               <h1 className="text-4xl md:text-5xl font-bold font-knockout text-white mb-4">
-                Get Your <span className="text-knox-red">FREE</span> 5-Day Sample Plan
+                <span className="text-knox-red">Free</span> 5-Day Fitness Plan PDF
               </h1>
               <p className="text-xl text-gray-300 mb-8">
-                Start your fitness journey with our proven 5-day starter plan. 
-                No cost, no commitment - just results.
+                See how KN0X-FIT plans meals and training for fat loss, muscle gain and body recomposition. The 10-page sample includes Indian breakfast and lunch ideas, a balanced-plate guide and sample workout sessions.
               </p>
             </div>
 
@@ -128,7 +129,7 @@ export function FreePlan() {
                     🎯 Claim Your Free Plan
                   </CardTitle>
                   <p className="text-red-100 mt-2">
-                    Step into our proven program to create success stories
+                    Sign up below to open the PDF download on this page.
                   </p>
                 </CardHeader>
                 
@@ -143,6 +144,7 @@ export function FreePlan() {
                         id="name"
                         name="name"
                         type="text"
+                        autoComplete="name"
                         value={formData.name}
                         onChange={handleInputChange}
                         placeholder="Enter your full name"
@@ -161,6 +163,7 @@ export function FreePlan() {
                         id="email"
                         name="email"
                         type="email"
+                        autoComplete="email"
                         value={formData.email}
                         onChange={handleInputChange}
                         placeholder="Enter your email address"
@@ -179,14 +182,15 @@ export function FreePlan() {
                         id="phone"
                         name="phone"
                         type="tel"
+                        autoComplete="tel"
                         value={formData.phone}
                         onChange={(e) => {
-                          // Allow only digits and limit to 15 characters
-                          const value = e.target.value.replace(/\D/g, '').slice(0, 15);
+                          // Accept international formatting and normalise before saving.
+                          const value = e.target.value.replace(/[^\d+()\s-]/g, '');
                           setFormData(prev => ({ ...prev, phone: value }));
                           if (error) setError('');
                         }}
-                        placeholder="Enter your phone number (digits only)"
+                        placeholder="Include your country code"
                         className="h-12 border-gray-300 focus:border-knox-red focus:ring-knox-red transition-all duration-200"
                         disabled={isSubmitting}
                         required
@@ -195,7 +199,7 @@ export function FreePlan() {
 
                     {/* Error Message */}
                     {error && (
-                      <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg animate-shake">
+                      <div role="alert" className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg animate-shake">
                         <div className="flex items-center">
                           <div className="flex-1">
                             <p className="font-medium">{error}</p>
@@ -234,7 +238,7 @@ export function FreePlan() {
                     </Button>
 
                     <p className="text-sm text-gray-500 text-center">
-                      No spam, no cost. Just your free 5-day fitness plan.
+                      We use these details to register your free download. <a href="/privacy-policy/" className="underline">Privacy policy</a>
                     </p>
                   </form>
                 </CardContent>
@@ -280,16 +284,20 @@ export function FreePlan() {
                     >
                       Explore 3-month plans
                     </a>
+                    <a href="https://wa.me/919380422603?text=Hi%20KN0X-FIT%2C%20I%20downloaded%20the%205-day%20sample.%20Can%20you%20help%20me%20choose%20a%20three-month%20plan%3F"
+                      className="mt-2 flex min-h-[44px] items-center justify-center rounded-lg bg-knox-black px-4 font-semibold text-white">
+                      Ask a coach which plan fits me
+                    </a>
                   </div>
                 </CardContent>
               </Card>
             )}
 
-            {/* Bottom Info */}
-            <div className="text-center mt-8">
-              <p className="text-gray-400">
-                🔒 Your information is secure and will never be shared
-              </p>
+            <div className="mt-8 text-center">
+              <a className="inline-flex min-h-[44px] items-center px-2 text-sm text-gray-200 underline"
+                href={`https://wa.me/?text=${encodeURIComponent('Here’s the free KN0X-FIT fitness plan preview with Indian meals and sample workouts: https://kn0x.fit/free-plan/?utm_source=whatsapp&utm_medium=referral&utm_campaign=free_preview')}`}>
+                Share the free sample with a friend
+              </a>
             </div>
           </div>
         </div>

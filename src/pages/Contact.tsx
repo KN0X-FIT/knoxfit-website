@@ -41,6 +41,10 @@ export function Contact() {
                 </p>
               </div>
 
+              <div className="mb-10 text-center">
+                <a className="inline-flex min-h-[44px] items-center font-semibold text-knox-red underline" href="https://docs.google.com/forms/d/e/1FAIpQLSete64Jstrmxzhc05D3BYd0g45XGHrYo52EIfaViQhBelxezg/viewform" target="_blank" rel="noopener noreferrer">Ready to join? Fill out the coaching intake form</a>
+              </div>
+
               <div className="grid md:grid-cols-3 gap-8 mb-16">
                 {/* WhatsApp Contact */}
                 <Card className="text-center p-8 hover:shadow-xl transition-all duration-300 transform hover:scale-105 border-2 border-transparent hover:border-knox-red/20">
@@ -153,12 +157,11 @@ export function Contact() {
                   </div>
                 </div>
 
-                <Button
-                  onClick={() => window.open("https://docs.google.com/forms/d/e/1FAIpQLSete64Jstrmxzhc05D3BYd0g45XGHrYo52EIfaViQhBelxezg/viewform?usp=sharing&ouid=108526694639854025705", "_blank")}
-                  className="bg-knox-red hover:bg-knox-darkred text-white font-bold text-2xl py-6 px-12 rounded-xl transform hover:scale-105 transition-all duration-300 shadow-2xl"
+                <Button asChild
+                  className="bg-knox-red hover:bg-knox-darkred text-white font-bold text-xl py-6 px-8 rounded-xl"
                   size="lg"
                 >
-                  Start Now - Fill Our Fitness Form
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSete64Jstrmxzhc05D3BYd0g45XGHrYo52EIfaViQhBelxezg/viewform" target="_blank" rel="noopener noreferrer">Open the coaching intake form</a>
                 </Button>
               </div>
 

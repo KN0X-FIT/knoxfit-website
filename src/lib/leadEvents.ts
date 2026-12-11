@@ -1,0 +1,21 @@
+type LeadEvent = 'generate_lead' | 'coaching_enquiry_click';
+
+declare global {
+  interface Window {
+    gtag?: (command: 'event', name: LeadEvent, params: { method: string }) => void;
+  }
+}
+
+export function trackLeadEvent(event: LeadEvent, method: 'free_plan_signup' | 'whatsapp' | 'coaching_intake') {
+  window.gtag?.('event', event, { method });
+}
+
+export function trackEnquiryClick(event: MouseEvent) {
+  const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+  if (!(link instanceof HTMLAnchorElement)) return;
+  if (link.hostname === 'wa.me' && link.pathname === '/919380422603') {
+    trackLeadEvent('coaching_enquiry_click', 'whatsapp');
+  } else if (link.hostname === 'docs.google.com' && link.pathname === '/forms/d/e/1FAIpQLSete64Jstrmxzhc05D3BYd0g45XGHrYo52EIfaViQhBelxezg/viewform') {
+    trackLeadEvent('coaching_enquiry_click', 'coaching_intake');
+  }
+}

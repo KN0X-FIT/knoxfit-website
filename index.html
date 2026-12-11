@@ -133,6 +133,11 @@
     
     <!-- Lightweight Google Analytics 4 implementation - deferred loading -->
     <script>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-JGC1PXM1MC');
+
       // Defer loading of Google Analytics until after page load to avoid blocking
       window.addEventListener('load', function() {
         // Create the script element
@@ -143,11 +148,6 @@
         script.fetchPriority = 'low';
         document.head.appendChild(script);
         
-        // Initialize gtag
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-JGC1PXM1MC');
       });
     </script>
     

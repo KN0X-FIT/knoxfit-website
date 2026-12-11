@@ -2,75 +2,7 @@ import { SEOHead } from '../components/SEOHead';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 
-interface BlogPost {
-  id: string;
-  title: string;
-  excerpt: string;
-  author: string;
-  date: string;
-  readTime: string;
-  category: string;
-  image: string;
-  slug: string;
-}
-
-const blogPosts: BlogPost[] = [
-  {
-    id: '1',
-    title: 'Complete Beginner\'s Guide to Home Workouts: Start Your Fitness Journey Today',
-    excerpt: 'Learn how to start exercising at home with no equipment. Perfect workout routine for absolute beginners with step-by-step instructions.',
-    author: 'KN0X-FIT Team',
-    date: '2024-01-15',
-    readTime: '8 min read',
-    category: 'Beginner Fitness',
-    image: '/blog-home-workout.jpg',
-    slug: 'beginners-guide-home-workouts'
-  },
-  {
-    id: '2', 
-    title: 'Weight Loss Without Supplements: Science-Based Approach That Actually Works',
-    excerpt: 'Discover how to lose weight sustainably using whole foods and proven strategies. No expensive supplements required.',
-    author: 'Dr. Nutrition Expert',
-    date: '2024-01-10',
-    readTime: '12 min read',
-    category: 'Weight Loss',
-    image: '/blog-weight-loss.jpg',
-    slug: 'weight-loss-without-supplements'
-  },
-  {
-    id: '3',
-    title: 'Building Muscle on a Budget: Affordable Nutrition and Training Tips',
-    excerpt: 'Build lean muscle without breaking the bank. Complete guide to budget-friendly muscle building nutrition and workouts.',
-    author: 'Fitness Coach',
-    date: '2024-01-08',
-    readTime: '15 min read',
-    category: 'Muscle Building',
-    image: '/blog-muscle-building.jpg',
-    slug: 'building-muscle-on-budget'
-  },
-  {
-    id: '4',
-    title: 'Sustainable Diet Plans: How to Eat Healthy Long-Term Without Feeling Deprived',
-    excerpt: 'Learn the secrets to creating diet plans you can stick to for life. No more yo-yo dieting or feeling deprived.',
-    author: 'Nutrition Specialist',
-    date: '2024-01-05',
-    readTime: '10 min read',
-    category: 'Nutrition',
-    image: '/blog-sustainable-diet.jpg',
-    slug: 'sustainable-diet-plans'
-  },
-  {
-    id: '5',
-    title: 'Physical Strength: The Foundation of Health, Confidence, and Life Quality',
-    excerpt: 'Discover why physical strength is the cornerstone of optimal health, enhanced confidence, and improved quality of life. Learn science-backed strategies to build strength effectively.',
-    author: 'KN0X-FIT Team',
-    date: '2024-01-15',
-    readTime: '12 min read',
-    category: 'Fitness Science',
-    image: '/blog-physical-strength.jpg',
-    slug: 'physical-strength-foundation-health-confidence'
-  }
-];
+import { blogPosts } from '../data/blogPosts';
 
 export function Blog() {
   return (
@@ -140,7 +72,7 @@ export function Blog() {
                       variant="outline" 
                       className="w-full"
                     >
-                      <a href={`/blog/${post.slug}/`}>Read Full Article</a>
+                      <a href={`/blog/${post.slug}/`} aria-label={`Read ${post.title}`}>Read article</a>
                     </Button>
                   </CardContent>
                 </Card>
@@ -150,21 +82,19 @@ export function Blog() {
         </div>
       </section>
 
-      {/* Newsletter Signup */}
+      {/* Free plan signup */}
       <section className="bg-knox-black text-white py-16">
         <div className="container">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-4">Stay Updated with Fitness Tips</h2>
+            <h2 className="text-3xl font-bold mb-4">Get the free 5-day fitness plan</h2>
             <p className="text-gray-300 mb-8">
-              Get weekly fitness tips, workout plans, and nutrition advice delivered to your inbox.
+              Preview Indian meal ideas and workout sessions for three different goals. Get the PDF after signing up.
             </p>
             <a 
-              href="https://wa.me/919380422603?text=Hi%21%20I%27d%20like%20to%20subscribe%20to%20your%20fitness%20tips%20and%20updates."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/free-plan/"
               className="btn-primary block text-center"
             >
-              Subscribe for Free Tips
+              Get my free sample
             </a>
           </div>
         </div>

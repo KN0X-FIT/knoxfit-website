@@ -25,6 +25,8 @@ export function BlogPost() {
       <SEOHead
         title={`${post.title} - KN0X-FIT Blog`}
         description={post.excerpt}
+        ogImage={`https://kn0x.fit${post.image}`}
+        ogType="article"
         canonical={`https://kn0x.fit/blog/${slug}/`}
       />
       <StructuredData
@@ -76,22 +78,16 @@ export function BlogPost() {
             {/* CTA Section */}
             <Card className="mt-12 bg-knox-black text-white">
               <CardContent className="p-8 text-center">
-                <h3 className="text-2xl font-bold mb-4">Ready to Start Your Fitness Journey?</h3>
+                <h2 className="text-2xl font-bold mb-4">Try a sample week of coaching</h2>
                 <p className="text-gray-300 mb-6">
-                  Get personalized workout plans and diet guides designed for your specific goals.
+                  See Indian meal ideas and sample workouts for fat loss, body recomposition and muscle gain in the free 5-day PDF.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button 
-                    onClick={() => window.location.href = "/custom-workout-plan/"}
-                    className="btn-primary"
-                  >
-                    Get Custom Workout Plan
+                  <Button asChild className="btn-primary">
+                    <a href="/free-plan/">Get the free 5-day fitness plan</a>
                   </Button>
-                  <Button 
-                    onClick={() => window.location.href = "/diet-guide/"}
-                    className="btn-outline border-white text-white hover:bg-white hover:text-knox-black"
-                  >
-                    View Diet Guide
+                  <Button asChild className="btn-outline border-white text-white hover:bg-white hover:text-knox-black">
+                    <a href="/programs/#compare-plans">Compare personalised coaching plans</a>
                   </Button>
                 </div>
               </CardContent>

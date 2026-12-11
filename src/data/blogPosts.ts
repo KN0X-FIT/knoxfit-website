@@ -15,6 +15,36 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '6',
+    slug: '2-3-4-day-workout-split',
+    title: '2-, 3- or 4-Day Workout Split: Which Fits Your Week?',
+    excerpt: 'Compare two-, three- and four-day strength training schedules. See sample weeks, home exercise swaps and how to adjust when you miss a session.',
+    date: '2026-12-11',
+    author: 'KN0X-FIT Team',
+    readTime: '3 min read',
+    category: 'Strength Training',
+    image: '/blog-strength-training-fundamentals.jpg',
+    tags: ['workout split', 'strength training', 'weekly workout plan'],
+    content: `
+      <div class="space-y-5 leading-relaxed">
+        <p>Look at your last two weeks. Which days did you actually have time to train? If the answer is Tuesday and Saturday, build a two-day plan around those slots. Four sessions on paper do little good when work regularly takes two of them away.</p>
+        <h2 class="text-2xl font-bold">Two days: full body both times</h2>
+        <p><strong>Example week:</strong> Tuesday and Saturday. Each session includes a leg movement, a push and a pull. On Tuesday, try a squat, an incline push-up and a dumbbell row. On Saturday, try a hip hinge, a chest press and a band row. Start with movements you can control and use a resistance that leaves a couple of comfortable repetitions in reserve.</p>
+        <p>This also suits experienced lifters during a busy month. Keep the two lifts you most want to practise near the start of each session, when you feel fresh.</p>
+        <h2 class="text-2xl font-bold">Three days: alternate two full-body sessions</h2>
+        <p><strong>Example week:</strong> Monday A, Wednesday B, Friday A. The following week starts with B. Session A could pair a squat with a push and a row. Session B could pair a hip hinge with a split squat and a different upper-body movement. Keep a note of your last session so the rotation survives a change of plans.</p>
+        <p>If Friday gets cancelled, do that session the next time you can train. There is no need to squeeze two workouts into Saturday.</p>
+        <h2 class="text-2xl font-bold">Four days: divide upper and lower body</h2>
+        <p><strong>Example week:</strong> upper body on Monday and Thursday, lower body on Tuesday and Saturday. On an upper day, pair a press with a row or pulldown. On a lower day, combine a squat or lunge with a hip hinge. This arrangement can suit someone who enjoys shorter sessions and can reliably protect four time slots.</p>
+        <h2 class="text-2xl font-bold">How to adapt the week at home</h2>
+        <p>For a squat, start with sit-to-stands from a sturdy chair if that variation feels right. For a press, use a stable countertop for incline push-ups. A resistance band or dumbbell can provide a pulling movement. Choose variations that match your equipment and current experience.</p>
+        <h2 class="text-2xl font-bold">How to tell if the split works for you</h2>
+        <p>After two weeks, check how many sessions you completed, how you felt by the next session, and whether you can repeat each movement with control. If travel or late shifts keep interrupting the plan, remove one training day and keep the sessions you can repeat. If you recover comfortably and consistently finish, add a repetition to one exercise before changing the whole plan.</p>
+        <p>For a routine tailored to your schedule and equipment, see what the <a class="text-knox-red underline" href="/custom-workout-plan/">three-month Workout Plan</a> includes.</p>
+      </div>
+    `
+  },
+  {
     id: '1',
     title: 'Complete Beginner\'s Guide to Home Workouts: Start Your Fitness Journey Today',
     excerpt: 'Learn how to start exercising at home with no equipment. Perfect workout routine for absolute beginners with step-by-step instructions and progressive training plans.',

@@ -107,6 +107,7 @@ export function Programs() {
               <h2>Which plan fits your goals?</h2>
               <p>Tell us what you want to work on. A coach can help you choose your next step.</p>
               <a className="catalog-button" href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20learning%20more%20about%20your%20fitness%20programs.%20Can%20you%20help%20me%20choose%20the%20right%20one%3F" target="_blank" rel="noopener noreferrer">Chat with a coach <ArrowUpRight aria-hidden="true" size={18} /></a>
+              <p className="mt-4"><a className="catalog-text-link" href="https://docs.google.com/forms/d/e/1FAIpQLSete64Jstrmxzhc05D3BYd0g45XGHrYo52EIfaViQhBelxezg/viewform" target="_blank" rel="noopener noreferrer">Ready to join? Open the coaching intake form <ArrowUpRight aria-hidden="true" size={16} /></a></p>
             </div>
           </div>
         </section>

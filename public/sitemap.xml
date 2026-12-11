@@ -8,6 +8,7 @@
   </url>
   <url>
     <loc>https://kn0x.fit/programs/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://kn0x.fit/elite-program/</loc>
@@ -41,50 +42,54 @@
   </url>
   <url>
     <loc>https://kn0x.fit/free-plan/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/contact/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/blog/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- Individual Blog Posts -->
   <url>
+    <loc>https://kn0x.fit/blog/2-3-4-day-workout-split/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://kn0x.fit/blog/beginners-guide-home-workouts/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/blog/weight-loss-without-supplements/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/blog/building-muscle-on-budget/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/blog/sustainable-diet-plans/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kn0x.fit/blog/physical-strength-foundation-health-confidence/</loc>
-    <lastmod>2026-02-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
