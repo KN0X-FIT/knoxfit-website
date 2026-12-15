@@ -1,4 +1,5 @@
 import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { TrainingWeek } from '../components/TrainingWeek';
 import { elitePlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
 import { StructuredData } from '../components/StructuredData';
@@ -41,7 +42,7 @@ export function EliteProgram() {
       </div>
       
       {/* Hero Section */}
-        <section className="bg-gradient-to-br from-knox-black via-knox-gray to-knox-black text-white py-10 sm:py-12 relative overflow-hidden">
+        <section className="bg-gradient-to-br from-knox-black via-knox-gray to-knox-black text-white pt-6 pb-8 sm:py-12 relative overflow-hidden">
           {/* Background Effects */}
           <div className="absolute inset-0 z-0">
             <div className="absolute right-[10%] top-[20%] w-24 h-24 sm:w-40 sm:h-40 bg-knox-red rounded-full blur-3xl opacity-20 animate-pulse-slow" />
@@ -50,65 +51,24 @@ export function EliteProgram() {
           
           <div className="container relative z-10 px-4 sm:px-6">
             <div className="max-w-5xl mx-auto text-center">
-              <div className="inline-flex items-center bg-knox-red/20 border border-knox-red/30 rounded-full px-3 py-1 sm:px-4 sm:py-1.5 mb-4 sm:mb-6">
-                <svg className="w-3 h-3 sm:w-4 sm:h-4 text-knox-red mr-1.5 sm:mr-2" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clipRule="evenodd" />
-                </svg>
-                <span className="text-knox-red font-bold text-xs sm:text-sm">PREMIUM PROGRAM</span>
-              </div>
-              
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-knockout tracking-tight mb-3 sm:mb-4 animate-float elite-mobile-heading-1">
-                <span className="block">TOTAL</span>
-                <span className="block text-knox-red">TRANSFORMATION</span>
-                <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl font-normal mt-1 sm:mt-2 elite-mobile-heading-3">KN0X-ELITE Program</span>
+              <p className="mb-2 text-sm font-bold uppercase tracking-widest text-amber-200">KN0X Elite · Online coaching</p>
+              <h1 className="mb-3 text-4xl sm:text-5xl lg:text-6xl font-bold font-knockout leading-tight">
+                Complete Transformation
               </h1>
-              
-              <p className="text-sm sm:text-base md:text-lg text-gray-300 mb-5 sm:mb-6 max-w-4xl mx-auto leading-relaxed px-2 elite-mobile-body-text">
-                Complete diet and workout plan with weekly trainer consultation and daily follow-ups, 
-                delivered over a full 3 months. 
-                The most comprehensive fitness transformation program designed for serious results.
+              <p className="mx-auto mb-4 max-w-xl text-base leading-relaxed text-gray-200">
+                Get workouts and meals built around your week. Your coach checks in daily
+                and reviews your progress with you every week.
               </p>
-              
               <ChristmasPlanPrice plan={elitePlan} />
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center mb-6 sm:mb-8">
-                <a 
-                  href="https://wa.me/919380422603?text=Hi%21%20I%20want%20to%20join%20the%20KN0X%20Elite%20Program%20for%20the%203-month%20transformation%20at%20%E2%82%B917%2C999.%20I%27m%20committed%20to%20my%20transformation%21"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="elite-mobile-button elite-mobile-button-primary text-sm sm:text-base py-3 px-5 sm:py-4 sm:px-8 text-white bg-knox-red hover:bg-knox-darkred transform hover:scale-105 transition-all duration-300 shadow-2xl block text-center w-full sm:w-auto min-h-[44px] touch-manipulation"
-                >
-                  Talk to an Elite coach
-                </a>
-              </div>
-              
-              {/* Trust Indicators */}
-              <div className="flex flex-col xs:flex-row justify-center items-center gap-3 sm:gap-4 text-xs sm:text-sm text-gray-400 mb-2">
-                <div className="flex items-center">
-                  <svg className="w-3 h-3 sm:w-4 sm:h-4 text-green-500 mr-1 sm:mr-1.5" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span>100% Result Oriented</span>
-                </div>
-                <div className="flex items-center">
-                  <svg className="w-3 h-3 sm:w-4 sm:h-4 text-green-500 mr-1 sm:mr-1.5" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span>Weekly Expert Consultation</span>
-                </div>
-              </div>
-              <div className="flex justify-center items-center text-xs sm:text-sm text-gray-400">
-                <div className="flex items-center">
-                  <svg className="w-3 h-3 sm:w-4 sm:h-4 text-green-500 mr-1 sm:mr-1.5" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span>Daily Follow-up Support</span>
-                </div>
-              </div>
+              <TrainingWeek source="elite" />
+              <a className="mt-2 mb-4 inline-flex min-h-11 items-center text-sm font-semibold text-amber-100 underline underline-offset-4" href="/free-plan/">
+                Try the free 5-day plan first
+              </a>
             </div>
           </div>
           
           {/* Bottom Wave */}
-          <svg className="absolute bottom-0 left-0 w-full" viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <svg className="pointer-events-none absolute bottom-0 left-0 w-full max-h-12" viewBox="0 0 1440 60" preserveAspectRatio="none">
             <path
               d="M0,0 C240,40 480,60 720,60 C960,60 1200,40 1440,0 L1440,60 L0,60 Z"
               fill="white"

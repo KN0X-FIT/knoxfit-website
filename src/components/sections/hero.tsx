@@ -8,12 +8,13 @@ export function Hero() {
         <p className="christmas-eyebrow"><Sparkles size={17} aria-hidden="true" /> Christmas at KN0X-FIT</p>
         <h1 id="christmas-title">Unwrap a<br /><em>stronger you.</em></h1>
         <p className="christmas-intro">
-          Make time for yourself this Christmas. Choose a personalised workout or diet plan
-          from <strong>₹{formatINR(dietPlan.price)} for three months</strong>, with online coaching for every fitness level.
+          Try five days of workouts and Indian meal ideas in a free PDF.
+          Want a plan built around your week? Personalised plans start
+          at <strong>₹{formatINR(dietPlan.price)} for three months</strong>.
         </p>
         <div className="christmas-actions">
-          <a className="christmas-primary" href="/programs/#compare-plans">Shop Christmas plans <ArrowRight size={18} aria-hidden="true" /></a>
-          <a className="christmas-secondary" href="/free-plan/">Try 5 days free</a>
+          <a className="christmas-primary" href="/free-plan/">Get my free 5-day plan <ArrowRight size={18} aria-hidden="true" /></a>
+          <a className="christmas-secondary" href="/programs/#compare-plans">Compare Christmas plans</a>
         </div>
       </div>
       <div className="christmas-picture">

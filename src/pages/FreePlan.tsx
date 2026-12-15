@@ -1,8 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { TrainingWeek } from '../components/TrainingWeek';
+import { dietPlan, formatINR } from '../data/programs';
 import { trackLeadEvent } from '../lib/leadEvents';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Card, CardContent } from '../components/ui/card';
 import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
 
@@ -15,6 +17,14 @@ export function FreePlan() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState('');
+  const started = useRef(false);
+  const readyHeading = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    if (!isSubmitted) return;
+    readyHeading.current?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [isSubmitted]);
 
   const validateEmail = (email: string) => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -46,7 +56,7 @@ export function FreePlan() {
       return;
     }
     
-    if (!validateEmail(formData.email)) {
+    if (!validateEmail(formData.email.trim())) {
       setError('Please enter a valid email address');
       return;
     }
@@ -78,8 +88,8 @@ export function FreePlan() {
       setIsSubmitted(true);
       trackLeadEvent('generate_lead', 'free_plan_signup');
       
-    } catch (err) {
-      console.error('Submission error:', err);
+    } catch {
+      trackLeadEvent('free_plan_error', 'free_plan_signup');
       setError('We couldn’t confirm your signup. Please try again later.');
     } finally {
       setIsSubmitting(false);
@@ -102,39 +112,30 @@ export function FreePlan() {
         canonical="https://kn0x.fit/free-plan/"
       />
       
-      <div className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-24">
+      <div className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-6 sm:py-12">
         <div className="container mx-auto px-4">
           <div className="max-w-[500px] mx-auto">
             
             {/* Header Section */}
-            <div className="text-center mb-12">
-              {/* Brand Slogan */}
-              <div className="text-knox-red font-knockout text-lg tracking-widest uppercase mb-4 animate-pulse">
-                BUILT FOR CHANGE - DESIGNED FOR YOU
-              </div>
-              
-              <h1 className="text-4xl md:text-5xl font-bold font-knockout text-white mb-4">
-                <span className="text-knox-red">Free</span> 5-Day Fitness Plan PDF
+            <div className="text-center mb-5">
+              <h1 className="text-4xl md:text-5xl font-bold font-knockout text-white mb-2">
+                <span className="text-amber-200">Free</span> 5-Day Fitness Plan
               </h1>
-              <p className="text-xl text-gray-300 mb-8">
-                See how KN0X-FIT plans meals and training for fat loss, muscle gain and body recomposition. The 10-page sample includes Indian breakfast and lunch ideas, a balanced-plate guide and sample workout sessions.
-              </p>
+              {!isSubmitted && <p className="text-base leading-6 text-gray-200">
+                Get sample workouts, Indian breakfast and lunch ideas and a guide to building a balanced plate. Download the 10-page PDF right here after signup.
+              </p>}
             </div>
 
             {/* Form Section */}
             {!isSubmitted ? (
               <Card className="bg-white/95 backdrop-blur-sm border-0 shadow-2xl rounded-2xl overflow-hidden animate-fade-in">
-                <CardHeader className="bg-gradient-to-r from-knox-red to-red-600 text-white text-center py-8">
-                  <CardTitle className="text-2xl font-bold">
-                    🎯 Claim Your Free Plan
-                  </CardTitle>
-                  <p className="text-red-100 mt-2">
-                    Sign up below to open the PDF download on this page.
-                  </p>
-                </CardHeader>
-                
-                <CardContent className="p-8">
-                  <form onSubmit={handleSubmit} className="space-y-6">
+                <CardContent className="p-5 sm:p-7">
+                  <form onSubmit={handleSubmit} className="space-y-4" onInput={() => {
+                    if (!started.current) {
+                      started.current = true;
+                      trackLeadEvent('free_plan_start', 'free_plan_signup');
+                    }
+                  }}>
                     {/* Full Name */}
                     <div className="space-y-2">
                       <Label htmlFor="name" className="text-gray-700 font-medium">
@@ -220,7 +221,7 @@ export function FreePlan() {
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full h-14 bg-gradient-to-r from-knox-red to-red-600 hover:from-red-600 hover:to-red-700 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+                      className="w-full h-12 bg-[#a9233d] hover:bg-[#861b31] text-white font-bold text-base rounded-lg disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       {isSubmitting ? (
                         <div className="flex items-center justify-center">
@@ -231,13 +232,11 @@ export function FreePlan() {
                           Submitting...
                         </div>
                       ) : (
-                        <>
-                          🚀 Get My Free Plan Now
-                        </>
+                        'Get my free 5-day PDF'
                       )}
                     </Button>
 
-                    <p className="text-sm text-gray-500 text-center">
+                    <p className="text-sm text-gray-600 text-center">
                       We use these details to register your free download. <a href="/privacy-policy/" className="underline">Privacy policy</a>
                     </p>
                   </form>
@@ -246,20 +245,17 @@ export function FreePlan() {
             ) : (
               /* Thank You Section */
               <Card className="bg-white border-0 shadow-2xl rounded-2xl overflow-hidden animate-fade-in">
-                <CardContent className="text-center p-12">
+                <CardContent className="text-center p-4 sm:p-7">
                   {/* Success Animation */}
-                  <div className="mb-8">
-                    <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 animate-success-bounce">
+                  <div className="mb-4" role="status">
+                    <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
                       <svg className="w-10 h-10 text-green-600 animate-check-mark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
                     </div>
-                    <h2 className="text-3xl font-bold text-gray-800 mb-4">
-                      ✅ Thanks for signing up!
+                    <h2 ref={readyHeading} tabIndex={-1} className="text-2xl font-bold text-gray-800">
+                      Your free plan is ready
                     </h2>
-                    <p className="text-xl text-gray-600 mb-8">
-                      Your 5-Day Free Plan is ready and waiting for you.
-                    </p>
                   </div>
 
                   <Button
@@ -276,7 +272,7 @@ export function FreePlan() {
                     <h3 className="text-xl font-bold text-gray-800">Ready for day six?</h3>
                     <p className="mt-2 text-gray-600">
                       Get a personalised workout or diet plan built around your goals, starting at just{' '}
-                      <strong className="text-gray-800">₹6,999 for the full 3 months.</strong>
+                      <strong className="text-gray-800">₹{formatINR(dietPlan.price)} for the full 3 months.</strong>
                     </p>
                     <a
                       href="/programs/"
@@ -284,10 +280,9 @@ export function FreePlan() {
                     >
                       Explore 3-month plans
                     </a>
-                    <a href="https://wa.me/919380422603?text=Hi%20KN0X-FIT%2C%20I%20downloaded%20the%205-day%20sample.%20Can%20you%20help%20me%20choose%20a%20three-month%20plan%3F"
-                      className="mt-2 flex min-h-[44px] items-center justify-center rounded-lg bg-knox-black px-4 font-semibold text-white">
-                      Ask a coach which plan fits me
-                    </a>
+                    <div className="mt-4 text-gray-800">
+                      <TrainingWeek source="preview" />
+                    </div>
                   </div>
                 </CardContent>
               </Card>

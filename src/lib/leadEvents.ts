@@ -1,4 +1,4 @@
-type LeadEvent = 'generate_lead' | 'coaching_enquiry_click';
+type LeadEvent = 'generate_lead' | 'coaching_enquiry_click' | 'free_plan_start' | 'free_plan_error';
 
 declare global {
   interface Window {
@@ -7,7 +7,11 @@ declare global {
 }
 
 export function trackLeadEvent(event: LeadEvent, method: 'free_plan_signup' | 'whatsapp' | 'coaching_intake') {
-  window.gtag?.('event', event, { method });
+  try {
+    window.gtag?.('event', event, { method });
+  } catch {
+    // A blocked analytics script must not interrupt a signup or download.
+  }
 }
 
 export function trackEnquiryClick(event: MouseEvent) {
