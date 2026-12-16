@@ -38,7 +38,7 @@ export function Home() {
     <>
       <SEOHead
         title="Online Fitness Coaching | KN0X-FIT"
-        description="Get online fitness coaching for every experience level. Explore personalized workout and diet plans, compare three-month programs, or try the free five-day starter plan."
+        description="Get online fitness coaching for every experience level. Compare three-month workout and diet plans or choose Complete Transformation for daily coaching."
         keywords="online fitness coaching, personalized workout plans, diet coaching, home workouts, strength training, body recomposition"
         canonical="https://kn0x.fit/"
         ogImage="https://kn0x.fit/hero-image.webp"

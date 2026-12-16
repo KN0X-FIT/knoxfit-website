@@ -82,19 +82,19 @@ export function Blog() {
         </div>
       </section>
 
-      {/* Free plan signup */}
+      {/* Paid coaching */}
       <section className="bg-knox-black text-white py-16">
         <div className="container">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-4">Get the free 5-day fitness plan</h2>
+            <h2 className="text-3xl font-bold mb-4">Put your plan into practice</h2>
             <p className="text-gray-300 mb-8">
-              Preview Indian meal ideas and workout sessions for three different goals. Get the PDF after signing up.
+              Get three months of personalised workouts and meals, daily check-ins and a weekly review with your coach.
             </p>
             <a 
-              href="/free-plan/"
+              href="/elite-program/"
               className="btn-primary block text-center"
             >
-              Get my free sample
+              Explore Complete Transformation
             </a>
           </div>
         </div>

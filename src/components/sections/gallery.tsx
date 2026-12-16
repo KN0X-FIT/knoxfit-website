@@ -92,13 +92,13 @@ export function Gallery() {
         {/* CTA */}
         <div className="text-center mt-12 sm:mt-16">
           <a 
-            href="/free-plan/"
+            href="/programs/#compare-plans"
             className="inline-block bg-knox-red text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-red-700 transition-colors text-base sm:text-lg"
           >
-            Get Your Free 5-Day Starter Plan
+            Compare 3-month plans
           </a>
           <p className="text-gray-600 text-sm mt-3">
-            See our complete programs in action with your personalized plan
+            Choose workouts, nutrition or both with a coach.
           </p>
         </div>
       </div>

@@ -1,5 +1,5 @@
 import { ArrowRight, Sparkles } from 'lucide-react';
-import { dietPlan, formatINR } from '../../data/programs';
+import { elitePlan, formatINR } from '../../data/programs';
 
 export function Hero() {
   return (
@@ -8,13 +8,13 @@ export function Hero() {
         <p className="christmas-eyebrow"><Sparkles size={17} aria-hidden="true" /> Christmas at KN0X-FIT</p>
         <h1 id="christmas-title">Unwrap a<br /><em>stronger you.</em></h1>
         <p className="christmas-intro">
-          Try five days of workouts and Indian meal ideas in a free PDF.
-          Want a plan built around your week? Personalised plans start
-          at <strong>₹{formatINR(dietPlan.price)} for three months</strong>.
+          Complete Transformation pairs personalised workouts and meals with
+          daily check-ins and a weekly review with your coach.
+          <strong>₹{formatINR(elitePlan.price)} for all three months</strong>, paid once.
         </p>
         <div className="christmas-actions">
-          <a className="christmas-primary" href="/free-plan/">Get my free 5-day plan <ArrowRight size={18} aria-hidden="true" /></a>
-          <a className="christmas-secondary" href="/programs/#compare-plans">Compare Christmas plans</a>
+          <a className="christmas-primary" href={elitePlan.href}>Explore Complete Transformation <ArrowRight size={18} aria-hidden="true" /></a>
+          <a className="christmas-secondary" href="/programs/#compare-plans">Compare all plans</a>
         </div>
       </div>
       <div className="christmas-picture">

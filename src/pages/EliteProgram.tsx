@@ -61,8 +61,8 @@ export function EliteProgram() {
               </p>
               <ChristmasPlanPrice plan={elitePlan} />
               <TrainingWeek source="elite" />
-              <a className="mt-2 mb-4 inline-flex min-h-11 items-center text-sm font-semibold text-amber-100 underline underline-offset-4" href="/free-plan/">
-                Try the free 5-day plan first
+              <a className="mt-2 mb-4 inline-flex min-h-11 items-center text-sm font-semibold text-amber-100 underline underline-offset-4" href="/programs/#compare-plans">
+                Compare all 3-month plans
               </a>
             </div>
           </div>

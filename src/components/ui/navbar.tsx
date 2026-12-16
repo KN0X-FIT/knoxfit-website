@@ -99,7 +99,7 @@ export function Navbar() {
           </div>
           
           <a href="/testimonials/" className="header-nav-link text-sm lg:text-base">Testimonials</a>
-          <a href="/free-plan/" className="header-nav-link text-knox-red font-semibold hover:text-red-600 transition-colors duration-200 text-sm lg:text-base">Free Plan</a>
+          <a href="/elite-program/" className="header-nav-link text-knox-red font-semibold hover:text-red-600 transition-colors duration-200 text-sm lg:text-base">Elite Coaching</a>
           <a href="/blog/" className="header-nav-link text-sm lg:text-base">Blog</a>
           <a href="/contact/" className="header-nav-link text-sm lg:text-base">Contact</a>
         </nav>
@@ -201,7 +201,7 @@ export function Navbar() {
           </div>
           
           <a href="/testimonials/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">💬 Testimonials</a>
-          <a href="/free-plan/" className="block py-3 header-nav-link text-knox-red font-semibold text-base rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">🎁 Free Plan</a>
+          <a href="/elite-program/" className="block py-3 header-nav-link text-knox-red font-semibold text-base rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">Elite Coaching</a>
           <a href="/blog/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📰 Blog</a>
           <a href="/contact/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📞 Contact</a>
           

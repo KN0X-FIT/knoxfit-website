@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { MessageCircle } from 'lucide-react';
+import { elitePlan, formatINR } from '../data/programs';
 
 const weeks = [
   { days: '1', example: 'Saturday for a full-body workout, with short walks during the week.' },
@@ -12,15 +13,15 @@ const weeks = [
 export function TrainingWeek({ source }: { source: 'elite' | 'preview' }) {
   const [choice, setChoice] = useState<typeof weeks[number]>();
   const intro = source === 'elite'
-    ? 'I’m looking at Complete Transformation.'
+    ? `I’m interested in ${elitePlan.title} at ₹${formatINR(elitePlan.price)} for three months.`
     : 'I’ve signed up for the free 5-day plan.';
   const availability = choice
     ? ` I can train ${choice.days} ${choice.days === '1' ? 'day' : 'days'} a week.`
     : '';
   const question = source === 'elite'
-    ? 'What could my first week with a coach look like?'
+    ? 'How do I enrol?'
     : 'Which three-month plan would fit my week?';
-  const message = `Hi KN0X-FIT! PLAN — ${intro}${availability} ${question}`;
+  const message = `Hi KN0X-FIT! ${source === 'elite' ? 'COACH' : 'PLAN'} — ${intro}${availability} ${question}`;
 
   return (
     <div className="mx-auto max-w-md text-center">
@@ -44,7 +45,7 @@ export function TrainingWeek({ source }: { source: 'elite' | 'preview' }) {
       <a href={`https://wa.me/919380422603?text=${encodeURIComponent(message)}`}
         target="_blank" rel="noopener noreferrer"
         className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#a9233d] px-4 py-3 font-bold text-white hover:bg-[#861b31] focus-visible:outline focus-visible:outline-offset-2">
-        <MessageCircle size={18} aria-hidden="true" /> Ask a coach on WhatsApp
+        <MessageCircle size={18} aria-hidden="true" /> {source === 'elite' ? 'Join via WhatsApp' : 'Ask a coach on WhatsApp'}
       </a>
       <p className="mt-2 text-sm">You can edit the message before sending.</p>
     </div>

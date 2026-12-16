@@ -78,16 +78,16 @@ export function BlogPost() {
             {/* CTA Section */}
             <Card className="mt-12 bg-knox-black text-white">
               <CardContent className="p-8 text-center">
-                <h2 className="text-2xl font-bold mb-4">Try a sample week of coaching</h2>
+                <h2 className="text-2xl font-bold mb-4">Work with a coach for three months</h2>
                 <p className="text-gray-300 mb-6">
-                  See Indian meal ideas and sample workouts for fat loss, body recomposition and muscle gain in the free 5-day PDF.
+                  Your coach plans workouts and meals around your routine, checks in daily and reviews your progress each week.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button asChild className="btn-primary">
-                    <a href="/free-plan/">Get the free 5-day fitness plan</a>
+                    <a href="/elite-program/">Complete Transformation</a>
                   </Button>
                   <Button asChild className="btn-outline border-white text-white hover:bg-white hover:text-knox-black">
-                    <a href="/programs/#compare-plans">Compare personalised coaching plans</a>
+                    <a href="/programs/#compare-plans">Compare all plans</a>
                   </Button>
                 </div>
               </CardContent>

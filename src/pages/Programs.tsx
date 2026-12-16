@@ -52,7 +52,7 @@ export function Programs() {
               </p>
               <div className="catalog-actions">
                 <a className="catalog-button" href="/programs/#compare-plans">Compare plans <ArrowDown aria-hidden="true" size={18} /></a>
-                <a className="catalog-text-link" href="/free-plan/">Try 5 days free <ArrowRight aria-hidden="true" size={17} /></a>
+                <a className="catalog-text-link" href={elitePlan.href}>Complete Transformation <ArrowRight aria-hidden="true" size={17} /></a>
               </div>
             </div>
           </div>

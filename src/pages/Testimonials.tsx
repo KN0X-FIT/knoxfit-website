@@ -339,13 +339,13 @@ const Testimonials: React.FC = () => {
                   asChild
                   className="bg-white text-knox-red hover:bg-gray-100 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-base sm:text-lg transition-colors duration-200 shadow-lg w-full sm:w-auto"
                 >
-                  <a href="/contact/">Start Your Transformation</a>
+                  <a href="/elite-program/">Start Your Transformation</a>
                 </Button>
                 <Button 
                   asChild
                   className="bg-knox-red text-white hover:bg-red-700 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-base sm:text-lg transition-colors duration-200 shadow-lg border-2 border-white w-full sm:w-auto"
                 >
-                  <a href="/free-plan/">Get Free Plan</a>
+                  <a href="/programs/#compare-plans">Compare plans</a>
                 </Button>
               </div>
               

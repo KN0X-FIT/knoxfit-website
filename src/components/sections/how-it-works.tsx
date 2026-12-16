@@ -92,13 +92,13 @@ export function HowItWorks() {
           <div className="bg-knox-black text-white p-6 sm:p-8 rounded-2xl max-w-3xl mx-auto">
             <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Ready to Start Your Transformation?</h3>
             <p className="text-gray-300 text-sm sm:text-base mb-5 sm:mb-6">
-              Join hundreds of satisfied clients who have transformed their bodies with our proven programs.
+              Plan your training and meals with a coach who checks in daily and reviews your progress every week.
             </p>
             <a 
-              href="/free-plan/"
+              href="/elite-program/"
               className="inline-block bg-knox-red text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-red-700 transition-colors text-base sm:text-lg"
             >
-              Get My Free 5-Day Starter Plan
+              Explore Complete Transformation
             </a>
           </div>
         </div>
