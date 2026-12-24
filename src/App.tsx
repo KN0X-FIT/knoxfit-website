@@ -15,6 +15,7 @@ import { TermsOfService } from './pages/TermsOfService';
 import { Contact } from './pages/Contact';
 import Testimonials from './pages/Testimonials';
 import { FreePlan } from './pages/FreePlan';
+import { PlanFinder } from './pages/PlanFinder';
 import { Programs } from './pages/Programs';
 // import { GoogleAnalytics } from './components/GoogleAnalytics';
 
@@ -31,6 +32,7 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/plan-finder" element={<PlanFinder />} />
         <Route path="/programs" element={<Programs />} />
         <Route path="/elite-program" element={<EliteProgram />} />
         <Route path="/general-fitness" element={<GeneralFitness />} />

@@ -1,0 +1,108 @@
+.finder {
+  color: #fffaf0;
+  background: var(--pine-dark);
+  position: relative;
+  isolation: isolate;
+}
+.finder::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 66px;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(7,33,28,.94), rgba(7,33,28,.6) 55%, #0c2b25),
+    linear-gradient(0deg, #0c2b25, transparent 80%), url('/total-transformation.webp') center 35%/cover;
+}
+.finder-grid, .finder-foot {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+.finder-grid { padding: clamp(2rem, 5vw, 5rem) 0; min-height: min(720px, calc(100svh - 195px)); }
+.finder-copy { max-width: 29rem; }
+.finder-label {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  font-size: .79rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+.finder h1 {
+  font: 700 clamp(4.5rem, 8.6vw, 7.6rem)/.93 Teko, Impact, 'Arial Narrow', sans-serif;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+  margin: 1.4rem 0 1rem;
+  overflow-wrap: anywhere;
+}
+.finder h1 em, .finder dt { color: var(--champagne); }
+.finder-copy > p:last-child { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: #e8eee8; line-height: 1.55; }
+.finder .finder-result h1 { font-size: clamp(3.4rem, 6vw, 5.3rem); }
+.finder dt { font-weight: 700; margin: 1.2rem 0 .25rem; }
+.finder dd { line-height: 1.5; }
+.finder-card {
+  background: #fffcf6;
+  color: var(--pine-dark);
+  border-radius: 1.25rem;
+  padding: clamp(1.3rem, 3.2vw, 2.4rem);
+  box-shadow: 0 18px 48px #04181240;
+  font-size: 1rem;
+  line-height: 1.48;
+}
+.finder-card .finder-label { color: var(--cranberry); }
+.finder-line, .finder-links, .finder-foot { display: flex; justify-content: space-between; gap: .25rem 1rem; align-items: center; flex-wrap: wrap; }
+.finder-card .finder-line { min-height: 44px; }
+.finder-bars { display: flex; gap: 5px; }
+.finder-bars span { flex: 1; background: #dce5df; border-radius: 2px; height: 4px; }
+.finder-bars .filled { background: var(--cranberry); }
+.finder h2 { font-size: clamp(1.5rem, 2.3vw, 1.95rem); font-weight: 750; line-height: 1.12; letter-spacing: -.025em; margin: 1.2rem 0 .6rem; }
+.finder :is(h1,h2) { scroll-margin-top: 9.5rem; outline: none; }
+.finder-note { color: #4a6059; font-size: .88rem; line-height: 1.45; }
+.finder-privacy { margin-top: 1.1rem; }
+.finder-options { display: grid; gap: .65rem; margin-top: 1.1rem; }
+.finder-options button, .finder-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  text-align: left;
+  min-height: 52px;
+  padding: .8rem 1rem;
+  font-weight: 650;
+  line-height: 1.35;
+  border: 1px solid #b1c2b8;
+  border-radius: .65rem;
+  background: white;
+}
+.finder svg { flex-shrink: 0; }
+.finder-options button[aria-pressed=true], .finder-options button:hover { border-color: var(--pine); background: #e8f2eb; }
+.finder :is(button,a,summary):focus-visible { outline: 3px solid #b8502c; outline-offset: 3px; }
+.finder-foot :is(a):focus-visible { outline-color: var(--champagne); }
+.finder-price { margin: 1.1rem 0; }
+.finder-price strong { font-size: 1.4rem; }
+.finder-cta { width: 100%; background: var(--cranberry); color: white; border: 0; justify-content: center; text-align: center; }
+.finder-cta:hover { background: #871b31; }
+.finder-link, .finder-foot a, .finder summary { font-size: .9rem; font-weight: 650; min-height: 44px; text-decoration: underline; text-underline-offset: .21em; }
+.finder-link, .finder-foot a { display: inline-flex; gap: .35rem; align-items: center; }
+.finder summary { padding: .8rem 0; cursor: pointer; }
+.finder details p { padding: 1rem; white-space: pre-line; font-size: .92rem; background: #ecf1e9; margin-bottom: .7rem; }
+.finder-links { margin: .8rem 0 .4rem; border-bottom: 1px solid #d5dad3; padding-bottom: .5rem; color: var(--cranberry); }
+.finder-foot { padding: 1rem 0; border-top: 1px solid #ffffff40; font-size: .9rem; color: #e3ebe5; }
+.finder-foot a { color: var(--champagne); }
+@media (max-width: 850px) {
+  .finder-grid { display: block; padding: 1.6rem 0 1.2rem; }
+  .finder-grid, .finder-foot { max-width: 35rem; }
+  .finder-copy { max-width: none; margin-bottom: 1.35rem; }
+  .finder h1, .finder .finder-result h1 { font-size: clamp(2.4rem, 10.1vw, 4.1rem); margin: .9rem 0 .45rem; }
+  .finder-copy > p:last-child { font-size: 1rem; }
+  .finder-card { padding: .85rem 1.15rem 1.15rem; }
+  .finder-card > .finder-label { padding-top: .5rem; }
+  .finder h2 { margin-top: .95rem; }
+  .finder-options { gap: .5rem; }
+  .finder-options button { min-height: 48px; }
+  .finder dt { margin-top: .95rem; }
+}

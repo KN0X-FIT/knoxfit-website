@@ -10,11 +10,11 @@ export function Hero() {
         <p className="christmas-intro">
           Complete Transformation pairs personalised workouts and meals with
           daily check-ins and a weekly review with your coach.
-          <strong>₹{formatINR(elitePlan.price)} for all three months</strong>, paid once.
+          {' '}<strong>₹{formatINR(elitePlan.price)} for all three months</strong>, paid once.
         </p>
         <div className="christmas-actions">
           <a className="christmas-primary" href={elitePlan.href}>Explore Complete Transformation <ArrowRight size={18} aria-hidden="true" /></a>
-          <a className="christmas-secondary" href="/programs/#compare-plans">Compare all plans</a>
+          <a className="christmas-secondary" href="/plan-finder/">Find my plan in 5 questions</a>
         </div>
       </div>
       <div className="christmas-picture">

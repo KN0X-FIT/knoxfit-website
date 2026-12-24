@@ -1,14 +1,14 @@
-type LeadEvent = 'generate_lead' | 'coaching_enquiry_click' | 'free_plan_start' | 'free_plan_error';
+type LeadEvent = 'plan_finder_start' | 'plan_finder_complete' | 'plan_finder_preview' | 'generate_lead' | 'coaching_enquiry_click' | 'free_plan_start' | 'free_plan_error';
 
 declare global {
   interface Window {
-    gtag?: (command: 'event', name: LeadEvent, params: { method: string }) => void;
+    gtag?: (command: 'event', name: LeadEvent, params: { method: string; finder_source?: string }) => void;
   }
 }
 
-export function trackLeadEvent(event: LeadEvent, method: 'free_plan_signup' | 'whatsapp' | 'coaching_intake') {
+export function trackLeadEvent(event: LeadEvent, method: 'free_plan_signup' | 'whatsapp' | 'coaching_intake' | 'plan_finder', source?: string) {
   try {
-    window.gtag?.('event', event, { method });
+    window.gtag?.('event', event, source ? { method, finder_source: source } : { method });
   } catch {
     // A blocked analytics script must not interrupt a signup or download.
   }

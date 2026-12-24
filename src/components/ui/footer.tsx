@@ -76,6 +76,7 @@ export function Footer() {
             <h3 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Quick Links</h3>
             <ul className="space-y-1.5 sm:space-y-2">
               <li><a href="/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Home</a></li>
+              <li><a href="/plan-finder/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Fitness plan finder</a></li>
               <li><a href="/elite-program/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Elite Program</a></li>
               <li><a href="/blog/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Blog</a></li>
               <li><a href="/custom-workout-plan/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Workout Plans</a></li>
@@ -119,4 +120,3 @@ export function Footer() {
     </footer>
   );
 }
-

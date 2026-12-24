@@ -61,7 +61,9 @@ export function Programs() {
         <section id="compare-plans" className="catalog-compare catalog-wrap" aria-labelledby="compare-title">
           <div className="catalog-heading">
             <h2 id="compare-title">Find your perfect fit<span aria-hidden="true">.</span></h2>
-            <p>Christmas prices are 50% off the list price for all three months. <br />One payment, in Indian rupees.</p>
+            <p>Christmas prices are 50% off the list price for all three months. <br />One payment, in Indian rupees.<br />
+              <a className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 text-[#96213a]" href="/plan-finder/">Help me choose in 5 questions</a>
+            </p>
           </div>
           <div className="catalog-grid">
             {cards.map(({ plan, description, image, alt }) => (

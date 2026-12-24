@@ -87,7 +87,7 @@ export function BlogPost() {
                     <a href="/elite-program/">Complete Transformation</a>
                   </Button>
                   <Button asChild className="btn-outline border-white text-white hover:bg-white hover:text-knox-black">
-                    <a href="/programs/#compare-plans">Compare all plans</a>
+                    <a href="/plan-finder/">Build my sample week</a>
                   </Button>
                 </div>
               </CardContent>

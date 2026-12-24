@@ -25,10 +25,11 @@ export function Programs() {
           
           <h2 className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Our Result-Oriented Fitness Programs</h2>
           <p className="text-gray-600 text-lg">
-            Choose from our range of affordable fitness programs designed to help you achieve
-            your specific goals with guaranteed results. Custom workout plans for every fitness level and sustainable diet guides.
-            Every price below is a one-time payment covering the complete 3-month program.
+            Choose a workout plan, nutrition support or both. One payment covers all three months.
           </p>
+          <a className="mt-2 inline-flex min-h-11 items-center font-semibold text-[#96213a] underline underline-offset-4" href="/plan-finder/">
+            Not sure where to start? Build a sample week
+          </a>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8">

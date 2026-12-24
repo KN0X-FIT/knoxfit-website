@@ -275,10 +275,10 @@ export function FreePlan() {
                       <strong className="text-gray-800">₹{formatINR(dietPlan.price)} for the full 3 months.</strong>
                     </p>
                     <a
-                      href="/programs/"
+                      href="/plan-finder/"
                       className="mt-2 inline-flex min-h-[44px] items-center font-semibold text-knox-red underline underline-offset-4 hover:text-knox-darkred"
                     >
-                      Explore 3-month plans
+                      Find my 3-month plan in 5 questions
                     </a>
                     <div className="mt-4 text-gray-800">
                       <TrainingWeek source="preview" />

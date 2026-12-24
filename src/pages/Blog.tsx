@@ -96,6 +96,9 @@ export function Blog() {
             >
               Explore Complete Transformation
             </a>
+            <a href="/plan-finder/" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+              Build a sample week around my schedule
+            </a>
           </div>
         </div>
       </section>
