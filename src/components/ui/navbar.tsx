@@ -1,8 +1,10 @@
-import { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
+import { useState } from 'react';
 import { Button } from './button';
 import { Dialog, DialogContent, DialogTrigger } from './dialog';
 
 export function Navbar() {
+  const inTools = useLocation().pathname.startsWith('/tools');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isProgramsOpen, setIsProgramsOpen] = useState(false);
 
@@ -25,7 +27,7 @@ export function Navbar() {
         </div>
 
         {/* Desktop navigation */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+        <nav className="hidden md:flex items-center gap-3 lg:gap-7">
           <a href="/" className="header-nav-link text-sm lg:text-base">Home</a>
           
           {/* Programs Dropdown */}
@@ -100,6 +102,7 @@ export function Navbar() {
           
           <a href="/testimonials/" className="header-nav-link text-sm lg:text-base">Testimonials</a>
           <a href="/elite-program/" className="header-nav-link text-knox-red font-semibold hover:text-red-600 transition-colors duration-200 text-sm lg:text-base">Elite Coaching</a>
+          <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="header-nav-link text-sm lg:text-base aria-[current=page]:underline underline-offset-4">Tools</a>
           <a href="/blog/" className="header-nav-link text-sm lg:text-base">Blog</a>
           <a href="/contact/" className="header-nav-link text-sm lg:text-base">Contact</a>
         </nav>
@@ -128,6 +131,7 @@ export function Navbar() {
           </a>
         </div>
 
+        <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="absolute left-4 py-3 px-2 text-base font-semibold text-[#123e34] aria-[current=page]:underline underline-offset-4">Tools</a>
         {/* Mobile menu button aligned to right */}
         <div className="ml-auto pr-4">
           <button
@@ -146,7 +150,7 @@ export function Navbar() {
       </div>
 
       {/* Creative Mobile menu with animation */}
-      <div className={`md:hidden bg-white border-t border-gray-200 overflow-hidden transition-all duration-500 ease-in-out ${isMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'}`}>
+      <div className={`md:hidden bg-white border-t border-gray-200 overflow-hidden transition-all duration-500 ease-in-out ${isMenuOpen ? 'max-h-[calc(100dvh-56px)] overflow-y-auto opacity-100' : 'max-h-0 invisible opacity-0'}`}>
         <div className="container py-4 space-y-2 animate-fadeIn">
           <a href="/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">🏠 Home</a>
           
@@ -168,7 +172,7 @@ export function Navbar() {
             </button>
             
             {/* Mobile Programs Submenu with slide animation */}
-            <div className={`overflow-hidden transition-all duration-500 ease-in-out ${isProgramsOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 opacity-0'}`}>
+            <div className={`overflow-hidden transition-all duration-500 ease-in-out ${isProgramsOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 invisible opacity-0'}`}>
               <div className="pl-4 space-y-2 bg-gray-50 rounded-xl p-3 mx-2">
                 {/* Diet Plans */}
                 <a href="/diet-guide/" className="block py-3 px-4 rounded-lg hover:bg-white transition-all duration-300 text-sm active:scale-95 border-l-4 border-transparent hover:border-knox-red">
@@ -202,6 +206,7 @@ export function Navbar() {
           
           <a href="/testimonials/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">💬 Testimonials</a>
           <a href="/elite-program/" className="block py-3 header-nav-link text-knox-red font-semibold text-base rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">Elite Coaching</a>
+          <a href="/tools/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4">🧰 Free fitness tools</a>
           <a href="/blog/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📰 Blog</a>
           <a href="/contact/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">📞 Contact</a>
           

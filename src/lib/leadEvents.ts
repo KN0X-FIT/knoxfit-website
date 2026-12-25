@@ -1,4 +1,4 @@
-type LeadEvent = 'plan_finder_start' | 'plan_finder_complete' | 'plan_finder_preview' | 'generate_lead' | 'coaching_enquiry_click' | 'free_plan_start' | 'free_plan_error';
+type LeadEvent = 'fitness_tool_open' | 'fitness_tool_result' | 'fitness_tool_plan_click' | 'plan_finder_start' | 'plan_finder_complete' | 'plan_finder_preview' | 'generate_lead' | 'coaching_enquiry_click' | 'free_plan_start' | 'free_plan_error';
 
 declare global {
   interface Window {
@@ -6,7 +6,7 @@ declare global {
   }
 }
 
-export function trackLeadEvent(event: LeadEvent, method: 'free_plan_signup' | 'whatsapp' | 'coaching_intake' | 'plan_finder', source?: string) {
+export function trackLeadEvent(event: LeadEvent, method: 'fitness_tool' | 'free_plan_signup' | 'whatsapp' | 'coaching_intake' | 'plan_finder', source?: string) {
   try {
     window.gtag?.('event', event, source ? { method, finder_source: source } : { method });
   } catch {

@@ -50,6 +50,7 @@ export function finderSource(search: string, referrer: string, origin: string) {
       const url = new URL(referrer);
       if (url.origin === origin) {
         if (url.pathname === '/') return 'Home';
+        if (url.pathname.startsWith('/tools/')) return 'Fitness tools';
         if (url.pathname.startsWith('/blog/')) return 'Blog';
         if (url.pathname.startsWith('/programs/')) return 'Programs';
         return 'Website';

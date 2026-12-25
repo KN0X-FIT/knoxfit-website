@@ -23,7 +23,7 @@ export function StructuredData({ type, data }: StructuredDataProps) {
           },
           "sameAs": [
             "https://www.facebook.com/share/15qEQspHDS/",
-            "https://www.instagram.com/kn0x_fit/",
+            "https://www.instagram.com/kn0x.fit/",
             "https://x.com/KN0X_FIT"
           ],
           ...data

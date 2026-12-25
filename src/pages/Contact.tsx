@@ -104,7 +104,7 @@ export function Contact() {
                       <h3 className="text-2xl font-bold text-knox-black mb-4">Instagram</h3>
                       <p className="text-gray-600 mb-6">Follow our fitness journey & tips</p>
                       <Button
-                        onClick={() => window.open("https://www.instagram.com/kn0x_fit/profilecard/?igsh=bWFiMzlkanppYTh1", "_blank")}
+                        onClick={() => window.open("https://www.instagram.com/kn0x.fit/", "_blank")}
                         className="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-lg px-8 py-3 w-full"
                       >
                         Follow on Instagram
