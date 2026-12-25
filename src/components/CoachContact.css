@@ -1,0 +1,227 @@
+.coach-mobile-bar {
+  height: 56px;
+  padding-inline: clamp(9px, 3.2vw, 22px);
+  align-items: center;
+  gap: clamp(8px, 2.7vw, 22px);
+}
+.coach-mobile-logo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.coach-mobile-logo img {
+  width: min(112px, 100%);
+  max-height: 60px;
+  object-fit: contain;
+}
+.coach-trigger,
+.coach-dialog .coach-submit,
+.coach-dialog .coach-whatsapp,
+.ft .coach-prompt .coach-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #123e34;
+  color: #fff;
+  border-radius: 12px;
+  min-height: 49px;
+  margin: 0;
+  font: 700 16px/1.3 Inter, system-ui, sans-serif;
+  padding: 11px 20px;
+  text-decoration: none;
+  transition: background-color .16s ease;
+}
+.coach-dialog :is(.coach-whatsapp, .coach-submit) {
+  width: 100%;
+}
+.coach-trigger {
+  font-size: 15px;
+  border-radius: 999px;
+  white-space: nowrap;
+  min-height: 44px;
+  padding: 9px 16px;
+  gap: 7px;
+}
+.coach-trigger svg,
+.coach-whatsapp svg:first-child {
+  color: #ffdf97;
+}
+.coach-trigger:hover,
+.coach-dialog :is(.coach-submit,.coach-whatsapp):hover,
+.ft .coach-directory .coach-whatsapp:hover {
+  background: #1d5b48;
+}
+.coach-trigger:focus-visible,
+.coach-dialog :is(input, button, a):focus-visible {
+  outline: 3px solid #0967be;
+  outline-offset: 3px;
+}
+@media (max-width: 500px) {
+  .coach-trigger { padding: 8px 12px; font-size: 14px; gap: 6px; }
+  .coach-mobile-bar { gap: 8px; padding-inline: 10px; }
+}
+@media (max-width: 365px) {
+  .coach-trigger svg { display: none; }
+  .coach-mobile-bar { gap: 6px; padding-inline: 7px; }
+  .coach-trigger { padding-inline: 10px; }
+}
+
+.ft .coach-prompt h2 {
+  font-size: 21px;
+  line-height: 1.17;
+  letter-spacing: -.025em;
+}
+.ft .coach-prompt p {
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 1.48;
+}
+.coach-directory {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+  padding: clamp(20px, 2.7vw, 32px);
+  background: #e7f2eb;
+  border-radius: 20px;
+}
+.coach-directory .coach-options {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+.ft .coach-options .coach-reply {
+  margin: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 14px;
+  font-weight: 650;
+  min-height: 44px;
+}
+.coach-result {
+  border-top: 1px solid #ffffff36;
+  padding-top: 20px;
+  margin-top: 16px;
+}
+.coach-result p { color: #d3e2d9; }
+.coach-result .coach-options {
+  margin-top: 15px;
+  display: grid;
+  gap: 2px;
+}
+.ft .coach-result .coach-whatsapp {
+  background: #ffdf97;
+  color: #102f28;
+  padding-inline: 12px;
+}
+.ft .coach-result .coach-whatsapp:hover { background: #ffebbd; }
+.ft .coach-result .coach-whatsapp svg { color: currentColor; }
+@media (max-width: 650px) {
+  .coach-directory .coach-options { display: grid; width: 100%; }
+}
+
+.coach-dialog[role="dialog"] {
+  width: min(440px, calc(100vw - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 30px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  align-content: start;
+  border-radius: 22px;
+  padding: clamp(21px, 5vw, 32px);
+  gap: 13px;
+  background: #fffcf6;
+  color: #102f28;
+  font: 400 16px/1.45 Inter, system-ui, sans-serif;
+  border: 0;
+}
+.coach-dialog > button:last-child {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  right: 7px;
+  top: 7px;
+}
+.coach-dialog > button:last-child:hover { background: #e4eee6; }
+.coach-dialog > button:last-child svg { width: 20px; height: 20px; }
+.coach-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #98223b;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: 11px;
+  font-weight: 750;
+}
+.coach-dialog h2 {
+  font-size: clamp(25px, 5.3vw, 32px);
+  letter-spacing: -.04em;
+  line-height: 1.08;
+  font-weight: 750;
+  margin-top: 5px;
+}
+.coach-dialog h2:focus { outline: none; }
+.coach-dialog .coach-description { color: #43574f; font-size: 15px; line-height: 1.45; }
+.coach-dialog blockquote {
+  background: #e7f2eb;
+  border-radius: 14px 14px 14px 3px;
+  padding: 16px 18px;
+  margin-block: 4px 8px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.coach-alternate {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 650;
+  font-size: 14px;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.coach-form {
+  display: grid;
+  gap: 13px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.coach-form label { display: grid; gap: 5px; }
+.coach-form input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #aebfb7;
+  background: white;
+  padding: 8px 12px;
+  font-size: 16px;
+  font-weight: 400;
+  min-height: 45px;
+  border-radius: 10px;
+}
+.coach-form .coach-consent {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 10px;
+  font-weight: 450;
+  cursor: pointer;
+}
+.coach-consent input {
+  width: 19px;
+  height: 19px;
+  margin-top: 2px;
+  accent-color: #123e34;
+}
+.coach-small { font-size: 13px; font-weight: 400; color: #43574f; }
+.coach-small a { text-decoration: underline; text-underline-offset: 2px; }
+.coach-error { color: #99223c; }
+.coach-submit:disabled { opacity: .7; cursor: progress; }

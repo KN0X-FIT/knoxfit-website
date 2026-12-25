@@ -18,7 +18,7 @@ export function PrivacyPolicy() {
           description: "Learn how KN0X-FIT keeps your data private and secure while delivering personalized fitness coaching.",
           url: "https://kn0x.fit/privacy-policy/",
           datePublished: "2025-01-15",
-          dateModified: "2025-01-15"
+          dateModified: "2026-12-26"
         }}
       />
       
@@ -41,7 +41,7 @@ export function PrivacyPolicy() {
             <Card className="mb-8 bg-knox-red/10 border-knox-red/20">
               <CardContent className="p-6">
                 <p className="text-knox-red font-semibold">
-                  <strong>Effective Date:</strong> January 15, 2025 | <strong>Last Updated:</strong> January 15, 2025
+                  <strong>Effective Date:</strong> January 15, 2025 | <strong>Last Updated:</strong> December 26, 2026
                 </p>
               </CardContent>
             </Card>
@@ -80,6 +80,27 @@ export function PrivacyPolicy() {
                   <li>• <strong>Communication Records:</strong> Messages, feedback, and consultation notes</li>
                   <li>• <strong>Progress Metrics:</strong> Weight changes, measurements, and performance improvements</li>
                 </ul>
+              </CardContent>
+            </Card>
+
+            <Card id="coach-requests" className="mb-8 scroll-mt-24">
+              <CardContent className="p-8 space-y-4 text-gray-700">
+                <h2 className="text-3xl font-bold text-knox-black">Fitness tools and coaching requests</h2>
+                <p>
+                  The four calculators run in your browser. You can use them without signing up.
+                  We don’t send your measurements or calculated values to our coach, Google Analytics or WhatsApp.
+                  We use Google Analytics to count tool use, contact clicks and confirmed requests.
+                </p>
+                <p>
+                  Choosing WhatsApp opens a draft with a suggested question. WhatsApp receives the draft
+                  when you open it. You decide what to send to KN0X-FIT.
+                </p>
+                <p>
+                  If you request a reply and agree to be contacted, we save your name, email, WhatsApp
+                  number and a label identifying the tools or website in our Google registration sheet.
+                  We use this information to respond to your coaching enquiry. You can withdraw permission
+                  or request deletion by emailing <a href="mailto:info@kn0x-fit.com" className="underline">info@kn0x-fit.com</a>.
+                </p>
               </CardContent>
             </Card>
 

@@ -1,10 +1,10 @@
 import { useLocation } from 'react-router-dom';
 import { useState } from 'react';
-import { Button } from './button';
-import { Dialog, DialogContent, DialogTrigger } from './dialog';
+import { CoachContact } from '../CoachContact';
 
 export function Navbar() {
   const inTools = useLocation().pathname.startsWith('/tools');
+  const topic = inTools ? 'tools' : 'website';
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isProgramsOpen, setIsProgramsOpen] = useState(false);
 
@@ -19,7 +19,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full bg-white shadow-md">
       {/* Desktop navbar - kept small */}
-      <div className="container hidden md:flex h-14 sm:h-16 items-center justify-between">
+      <div className="container hidden min-[930px]:flex h-14 sm:h-16 items-center justify-between">
         <div className="flex items-center">
           <a href="/" className="flex items-center">
             <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT Logo - Custom Workout Plans and Diet Guides for Sustainable Fitness" className="h-16 sm:h-20 w-auto" />
@@ -27,7 +27,7 @@ export function Navbar() {
         </div>
 
         {/* Desktop navigation */}
-        <nav className="hidden md:flex items-center gap-3 lg:gap-7">
+        <nav className="hidden min-[930px]:flex items-center gap-3 lg:gap-5 xl:gap-7">
           <a href="/" className="header-nav-link text-sm lg:text-base">Home</a>
           
           {/* Programs Dropdown */}
@@ -105,35 +105,18 @@ export function Navbar() {
           <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="header-nav-link text-sm lg:text-base aria-[current=page]:underline underline-offset-4">Tools</a>
           <a href="/blog/" className="header-nav-link text-sm lg:text-base">Blog</a>
           <a href="/contact/" className="header-nav-link text-sm lg:text-base">Contact</a>
+          <CoachContact topic={topic} />
         </nav>
 
-        {/* Desktop menu button */}
-        <button
-          onClick={toggleMenu}
-          className={`flex md:hidden items-center justify-center p-2 rounded-lg transition-all duration-300 ${isMenuOpen ? 'bg-knox-red' : 'bg-knox-red/10 hover:bg-knox-red/20'}`}
-          aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-          aria-expanded={isMenuOpen}
-        >
-          <div className="relative w-6 h-6 flex flex-col justify-center items-center">
-            <span className={`block absolute h-0.5 w-5 rounded-sm transition-all duration-300 ${isMenuOpen ? 'rotate-45 bg-black' : '-translate-y-1.5 bg-knox-red'}`}></span>
-            <span className={`block absolute h-0.5 w-5 rounded-sm transition-all duration-300 ${isMenuOpen ? 'opacity-0' : 'opacity-100 bg-knox-red'}`}></span>
-            <span className={`block absolute h-0.5 w-5 rounded-sm transition-all duration-300 ${isMenuOpen ? '-rotate-45 bg-black' : 'translate-y-1.5 bg-knox-red'}`}></span>
-          </div>
-        </button>
       </div>
 
-      {/* Mobile navbar with centered logo - kept small but with bigger logo */}
-      <div className="md:hidden flex h-14 items-center justify-center relative bg-white">
-        {/* Centered logo for mobile - bigger image only */}
-        <div className="flex items-center justify-center absolute left-1/2 transform -translate-x-1/2">
-          <a href="/" className="flex items-center">
-            <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT Logo - Custom Workout Plans and Diet Guides for Sustainable Fitness" className="h-16 sm:h-20 w-auto" />
-          </a>
-        </div>
-
-        <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="absolute left-4 py-3 px-2 text-base font-semibold text-[#123e34] aria-[current=page]:underline underline-offset-4">Tools</a>
-        {/* Mobile menu button aligned to right */}
-        <div className="ml-auto pr-4">
+      <div className="coach-mobile-bar flex min-[930px]:hidden">
+        <a href="/" className="coach-mobile-logo">
+          <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT home" />
+        </a>
+        <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="py-3 px-1 text-base font-semibold text-[#123e34] aria-[current=page]:underline underline-offset-4">Tools</a>
+        <CoachContact topic={topic} />
+        <div>
           <button
             onClick={toggleMenu}
             className={`flex items-center justify-center p-2 rounded-lg transition-all duration-300 ${isMenuOpen ? 'bg-knox-red' : 'bg-knox-red/10 hover:bg-knox-red/20'}`}
@@ -150,7 +133,7 @@ export function Navbar() {
       </div>
 
       {/* Creative Mobile menu with animation */}
-      <div className={`md:hidden bg-white border-t border-gray-200 overflow-hidden transition-all duration-500 ease-in-out ${isMenuOpen ? 'max-h-[calc(100dvh-56px)] overflow-y-auto opacity-100' : 'max-h-0 invisible opacity-0'}`}>
+      <div className={`min-[930px]:hidden bg-white border-t border-gray-200 overflow-hidden transition-all duration-500 ease-in-out ${isMenuOpen ? 'max-h-[calc(100dvh-56px)] overflow-y-auto opacity-100' : 'max-h-0 invisible opacity-0'}`}>
         <div className="container py-4 space-y-2 animate-fadeIn">
           <a href="/" className="block py-3 header-nav-link text-base font-medium rounded-lg px-4 transition-all duration-300 hover:bg-knox-red/10 active:scale-95">🏠 Home</a>
           

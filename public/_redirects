@@ -1,4 +1,5 @@
 /tools/meal-builder    /tools/   301
 /tools/indian-food-calculator    /tools/   301
+/api/coach-request    /.netlify/functions/coach-request   200
 /api/free-plan    /.netlify/functions/free-plan   200
 /*    /index.html   200

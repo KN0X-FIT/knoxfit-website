@@ -11,6 +11,7 @@ import {
   Plus,
   RotateCcw,
 } from 'lucide-react';
+import { CoachPrompt } from '../components/CoachContact';
 import { SEOHead } from '../components/SEOHead';
 import {
   activities,
@@ -74,7 +75,7 @@ const tools = [
     description:
       'Calculate adult BMI from height and weight. Add a body fat estimate for lean mass and fat-free mass index.',
   },
-];
+] as const;
 const route = (i: number) => (i < 0 ? '/tools/' : '/tools/' + tools[i].slug + '/');
 const base = 'https://kn0x.fit';
 const link = (i: number) => base + route(i);
@@ -224,7 +225,7 @@ function Big({ label, value, unit }: { label: string; value: string; unit: strin
     </div>
   );
 }
-function Result({ children, i }: { children: ReactNode; i: number }) {
+function Result({ children, i, showPrompt }: { children: ReactNode; i: number; showPrompt: boolean }) {
   const box = useRef<HTMLDivElement>(null),
     content = useRef<HTMLDivElement>(null);
   const [message, setMessage] = useState('Copy result');
@@ -266,6 +267,7 @@ function Result({ children, i }: { children: ReactNode; i: number }) {
         {message === 'Copied' ? <Check size={16} /> : <Copy size={16} />}
         {message}
       </button>
+      {showPrompt && <CoachPrompt topic={tools[i].slug} />}
     </div>
   );
 }
@@ -300,6 +302,7 @@ function Calculator({ i, values, update }: { i: number; values: Measures; update
     [days, setDays] = useState(3),
     [fat, setFat] = useState('');
   const [result, setResult] = useState<ReactNode>(null);
+  const [showPrompt, setShowPrompt] = useState(true);
   const { mass, height, age, sex, activity, metric } = values;
   const { slug } = tools[i];
   const needsEnergy = slug === 'calorie-calculator' || slug === 'body-recomposition';
@@ -359,7 +362,9 @@ function Calculator({ i, values, update }: { i: number; values: Measures; update
       );
     } else {
       const c = energy(body, (['maintain', 'lose', 'gain'] as const)[goal]);
-      if (c.rest < 900 || stats.index < 18.5 || stats.index >= 40) {
+      const seekGuidance = c.rest < 900 || stats.index < 18.5 || stats.index >= 40;
+      setShowPrompt(!seekGuidance && !c.limited);
+      if (seekGuidance) {
         setResult(
           <>
             <h2>Get a personal estimate</h2>
@@ -512,7 +517,7 @@ function Calculator({ i, values, update }: { i: number; values: Measures; update
         )}
         <Submit text={tools[i].action} reset={reset} />
       </form>
-      {result ? <Result i={i}>{result}</Result> : <Empty i={i} />}
+      {result ? <Result i={i} showPrompt={showPrompt}>{result}</Result> : <Empty i={i} />}
     </div>
   );
 }
@@ -617,7 +622,10 @@ export function FitnessTools() {
       <main className="ft" tabIndex={-1} ref={page}>
         <div className="ft-shell">
           {!current ? (
-            <Grid />
+            <>
+              <Grid />
+              <CoachPrompt topic="tools" />
+            </>
           ) : (
             <>
               <Switcher i={i} />
@@ -639,7 +647,7 @@ export function FitnessTools() {
           <div className="ft-foot">
             <p>
               <LockKeyhole size={17} />
-              Free to use. No sign-up. Your entries stay on this page.
+              Free to use. No sign-up. Calculator entries stay on this page.
             </p>
             <a
               href="/plan-finder/"
