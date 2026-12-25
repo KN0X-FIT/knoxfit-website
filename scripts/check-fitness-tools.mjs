@@ -11,8 +11,6 @@ const server = await createServer({
 try {
   const { energy, protein, bodyStats, recomposition, lbToKg, inchToCm } =
     await server.ssrLoadModule('/src/lib/fitness.ts');
-  const { foods, foodIds, staples, preferences, totals, suggestions, dosaPlate } =
-    await server.ssrLoadModule('/src/lib/food.ts');
   const { finderSource } = await server.ssrLoadModule('/src/lib/planFinder.ts');
   const origin = 'https://kn0x.fit';
   assert.equal(finderSource('', origin + '/tools/calorie-calculator/', origin), 'Fitness tools');
@@ -35,47 +33,19 @@ try {
     assert.ok(training > maintenance && rest < maintenance);
     assert.ok(Math.abs((days * training + (7 - days) * rest) / 7 - maintenance) < 0.5);
   }
-  assert.equal(foodIds.length, 44);
-  assert.equal(totals(dosaPlate).kcal, 414);
-  assert.equal(totals(dosaPlate).protein, 18.6);
-  assert.equal(totals({ rice: 79 }).kcal, 102.5);
-  assert.deepEqual(totals({}), { kcal: 0, protein: 0, carbs: 0, fat: 0 });
-  let tested = 0;
-  for (const id of foodIds) {
-    const food = foods[id];
-    for (const [k, v] of Object.entries(totals({ [id]: food.grams }))) {
-      assert.ok(v >= 0);
-      assert.equal(v, food[k]);
-    }
-  }
-  for (const preference of preferences.keys())
-    for (const breakfast of [true, false]) {
-      for (const staple of staples(breakfast))
-        for (const [kcal, grams] of [
-          [250, 10],
-          [500, 30],
-          [1200, 80],
-        ]) {
-          const results = suggestions({ preference, breakfast, staple, kcal, grams });
-          assert.ok(results.length > 1);
-          assert.equal(new Set(results.map((r) => r.source)).size, results.length);
-          results.forEach(({ plate, score, source }, i) => {
-            assert.ok(plate[staple] > 0 && plate[source] > 0);
-            assert.ok(Number.isFinite(score) && score >= 0 && (!i || results[i - 1].score <= score));
-            if (preference === 1) assert.ok(['tofu', 'soya', 'chana', 'rajma'].includes(source));
-            if (preference < 2) assert.ok(!plate.egg && !plate.whites);
-            if (preference !== 3) assert.ok(!plate.chicken && !plate.fish);
-            assert.equal(Object.keys(plate).length, 3);
-            tested++;
-          });
-        }
-    }
-  console.log('Body metrics, energy, protein, portion totals and', tested, 'meal suggestions passed.');
+  console.log('Body metrics, energy, protein and recomposition checks passed.');
   const html = (path) => readFile('dist' + path + 'index.html', 'utf8');
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
   const paths = Array.from(sitemap.matchAll(/<loc>https:\/\/kn0x\.fit(\/tools\/[^<]*)<\/loc>/g), (m) => m[1]);
-  assert.equal(paths.length, 7);
+  assert.deepEqual(paths, [
+    '/tools/',
+    '/tools/calorie-calculator/',
+    '/tools/protein-calculator/',
+    '/tools/body-recomposition/',
+    '/tools/bmi-ffmi-calculator/',
+  ]);
   const directory = await html('/tools/');
+  assert.equal((directory.match(/class="ft-tile /g) || []).length, 4);
   const titles = new Set();
   for (const path of paths) {
     const page = await html(path);
@@ -84,11 +54,12 @@ try {
     assert.equal((page.match(/<h1\b/g) || []).length, 1);
     assert.ok(page.includes('href="/plan-finder/"'));
     assert.ok(page.includes('instagram.com/kn0x.fit/'));
+    assert.doesNotMatch(page, /meal[ -]builder|indian[ -]food/i);
     titles.add(page.match(/<title>(.+?)<\/title>/)[1]);
   }
-  assert.equal(titles.size, 7);
+  assert.equal(titles.size, paths.length);
   assert.ok((await html('/')).includes('href="/tools/"'));
-  console.log('Directory, six calculator pages, titles, canonical URLs and lead links passed.');
+  console.log('Directory, four calculator pages, titles, canonical URLs and lead links passed.');
 } finally {
   await server.close();
 }

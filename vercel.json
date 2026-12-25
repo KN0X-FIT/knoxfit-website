@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/tools/meal-builder", "destination": "/tools/", "permanent": true },
+    { "source": "/tools/meal-builder/", "destination": "/tools/", "permanent": true },
+    { "source": "/tools/indian-food-calculator", "destination": "/tools/", "permanent": true },
+    { "source": "/tools/indian-food-calculator/", "destination": "/tools/", "permanent": true }
+  ]
+}
