@@ -1,3 +1,4 @@
+import { ProgramHero } from '../components/ProgramHero';
 import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
 import { workoutPlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
@@ -23,7 +24,7 @@ export function CustomWorkoutPlan() {
       </div>
       
       {/* Hero Section */}
-      <section className="bg-knox-black text-white py-12">
+      <ProgramHero program="workout" className="py-12">
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl md:text-6xl font-bold font-knockout mb-6">
@@ -44,7 +45,7 @@ export function CustomWorkoutPlan() {
             </a>
           </div>
         </div>
-      </section>
+      </ProgramHero>
 
       {/* Features Section */}
       <section className="py-24">

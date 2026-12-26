@@ -1,3 +1,4 @@
+import { ProgramHero } from '../components/ProgramHero';
 import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
 import { TrainingWeek } from '../components/TrainingWeek';
 import { elitePlan } from '../data/programs';
@@ -42,13 +43,7 @@ export function EliteProgram() {
       </div>
       
       {/* Hero Section */}
-        <section className="bg-gradient-to-br from-knox-black via-knox-gray to-knox-black text-white pt-6 pb-8 sm:py-12 relative overflow-hidden">
-          {/* Background Effects */}
-          <div className="absolute inset-0 z-0">
-            <div className="absolute right-[10%] top-[20%] w-24 h-24 sm:w-40 sm:h-40 bg-knox-red rounded-full blur-3xl opacity-20 animate-pulse-slow" />
-            <div className="absolute left-[15%] bottom-[20%] w-32 h-32 sm:w-60 sm:h-60 bg-knox-red rounded-full blur-3xl opacity-15 animate-pulse-slow" style={{ animationDelay: "2s" }} />
-          </div>
-          
+        <ProgramHero program="elite" className="pt-6 pb-8 sm:py-12">
           <div className="container relative z-10 px-4 sm:px-6">
             <div className="max-w-5xl mx-auto text-center">
               <p className="mb-2 text-sm font-bold uppercase tracking-widest text-amber-200">KN0X Elite · Online coaching</p>
@@ -74,7 +69,7 @@ export function EliteProgram() {
               fill="white"
             />
           </svg>
-        </section>
+        </ProgramHero>
 
         {/* Features Section */}
         <section className="py-8 sm:py-12 md:py-16 bg-white elite-mobile-section-padding">

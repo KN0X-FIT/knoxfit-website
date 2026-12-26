@@ -1,3 +1,4 @@
+import { ProgramHero } from "../ProgramHero";
 import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { MoveRight, Dumbbell } from "lucide-react";
@@ -22,14 +23,7 @@ function AnimatedHero() {
   }, [titleNumber, titles]);
 
   return (
-    <div className="w-full bg-knox-black text-white relative overflow-hidden">
-      {/* 3D Effect Background Elements - Same as Home Page */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute right-[10%] top-[15%] w-32 h-32 bg-knox-red rounded-full blur-3xl opacity-20 animate-pulse-slow" />
-        <div className="absolute left-[15%] top-[35%] w-48 h-48 bg-knox-red rounded-full blur-3xl opacity-10 animate-pulse-slow" />
-        <div className="absolute right-[15%] bottom-[20%] w-40 h-40 bg-knox-red blob-shape blur-3xl opacity-15 animate-pulse-slow" style={{ animationDelay: "1s" }} />
-      </div>
-
+    <ProgramHero program="general" className="w-full">
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex gap-8 py-20 lg:py-32 items-center justify-center flex-col">
           <div>
@@ -102,7 +96,7 @@ function AnimatedHero() {
           </div>
         </div>
       </div>
-    </div>
+    </ProgramHero>
   );
 }
 
