@@ -4,6 +4,12 @@ import fs from 'node:fs';
 import { join } from 'node:path';
 
 const read = file => fs.readFileSync(join('dist', file), 'utf8');
+const netlify = read('_headers').trim().split(/\r?\n/);
+assert.equal(netlify.shift(), '/*', 'Netlify headers must cover all pages');
+const vercel = JSON.parse(fs.readFileSync('vercel.json', 'utf8')).headers.find(rule => rule.source === '/(.*)');
+for (const { key, value } of vercel.headers) {
+  assert.ok(netlify.includes(`  ${key}: ${value}`), `Missing or inconsistent Netlify header: ${key}`);
+}
 const text = html => html.replace(/<[^>]*>/g, '').replaceAll('&amp;', '&').replaceAll('&#x27;', "'")
   .replaceAll('&quot;', '"').trim().replace(/\s+/g, ' ');
 const urls = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m => new URL(m[1]));
