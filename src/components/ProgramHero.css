@@ -4,7 +4,7 @@
   position: relative;
   overflow: hidden;
   color: #fff;
-  background: #061a17;
+  background: #081329;
 }
 .program-hero-photo,
 .program-hero::before {
@@ -23,8 +23,8 @@
 .program-hero::before {
   content: '';
   z-index: -1;
-  background: radial-gradient(ellipse at 50% 43%, #061a174d, transparent 79%),
-              linear-gradient(0deg, #061a175c, transparent 45%);
+  background: radial-gradient(ellipse at 50% 43%, #0813294d, transparent 79%),
+              linear-gradient(0deg, #0813295c, transparent 45%);
 }
 .program-hero--diet .program-hero-photo { object-position: 50% 54%; }
 .program-hero--workout .program-hero-photo { object-position: 65% 58%; }
@@ -32,11 +32,11 @@
 .program-hero--general .program-hero-photo { object-position: 45% 45%; }
 
 .program-hero h1 .text-knox-red,
-.program-hero svg.text-knox-red { color: #ff7078; }
+.program-hero svg.text-knox-red { color: var(--champagne); }
 .program-hero :is(.text-gray-300, .text-gray-200) { color: #e5e7eb; }
-.program-hero h1 { text-shadow: 0 2px 9px #03151266; }
-.program-hero a:is(.btn-primary, .bg-knox-red) { background-color: #d32b3b; }
-.program-hero a:is(.btn-primary, .bg-knox-red):hover { background-color: #a42032; }
+.program-hero h1 { text-shadow: 0 2px 9px #02081966; }
+.program-hero a:is(.btn-primary, .bg-knox-red) { background-color: var(--action-red); }
+.program-hero a:is(.btn-primary, .bg-knox-red):hover { background-color: var(--action-hover); }
 
 @media (max-width: 640px) {
   .program-hero-photo { opacity: .21; }

@@ -1,7 +1,9 @@
+import { PlanPrice } from "../PlanPrice";
+import { generalFitness } from "../../data/programs";
 import { ProgramHero } from "../ProgramHero";
 import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
-import { MoveRight, Dumbbell } from "lucide-react";
+import { Dumbbell } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 function AnimatedHero() {
@@ -25,12 +27,7 @@ function AnimatedHero() {
   return (
     <ProgramHero program="general" className="w-full">
       <div className="container mx-auto px-4 relative z-10">
-        <div className="flex gap-8 py-20 lg:py-32 items-center justify-center flex-col">
-          <div>
-            <Button variant="secondary" size="sm" className="gap-4 border-knox-red/20">
-              Start Your Journey <MoveRight className="w-4 h-4" />
-            </Button>
-          </div>
+        <div className="flex gap-6 py-12 lg:py-20 items-center justify-center flex-col">
           <div className="flex gap-4 flex-col">
             <h1 className="text-5xl md:text-7xl max-w-4xl tracking-tighter text-center font-regular text-white">
               <span className="text-white">General Fitness –</span>
@@ -67,14 +64,15 @@ function AnimatedHero() {
               all without supplements. Perfect for home or gym workouts.
             </p>
           </div>
-          <div className="flex flex-row gap-3 flex-wrap justify-center">
+          <div className="text-center">
+            <PlanPrice plan={generalFitness} />
             <Button size="lg" className="gap-4 bg-knox-red hover:bg-knox-darkred text-white" asChild>
               <a href="https://wa.me/919380422603?text=Hi%21%20I'm%20interested%20in%20the%20General%20Fitness%20Plan">
-                Join Now - ₹8,999 for 3 Months <Dumbbell className="w-4 h-4" />
+                Join General Fitness <Dumbbell className="w-4 h-4" />
               </a>
             </Button>
           </div>
-          <div className="flex items-center gap-6 mt-4 text-sm text-gray-300">
+          <div className="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 mt-4 text-sm text-gray-300">
             <div className="flex items-center gap-2">
               <svg className="w-5 h-5 text-knox-red" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />

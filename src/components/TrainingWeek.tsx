@@ -26,7 +26,7 @@ export function TrainingWeek({ source }: { source: 'elite' | 'preview' }) {
               aria-label={`${week.days} ${week.days === '1' ? 'day' : 'days'} per week`}
               aria-pressed={choice === week}
               onClick={() => setChoice(choice === week ? undefined : week)}
-              className={`min-h-11 w-11 rounded-lg border font-bold focus-visible:outline focus-visible:outline-offset-2 ${choice === week ? 'bg-amber-100 text-[#0c2b25] border-amber-400' : 'border-current hover:underline'}`}>
+              className={`min-h-11 w-11 rounded-lg border font-bold focus-visible:outline focus-visible:outline-offset-2 ${choice === week ? 'bg-amber-100 text-[var(--midnight)] border-amber-400' : 'border-current hover:underline'}`}>
               {week.days}
             </button>
           ))}
@@ -37,7 +37,7 @@ export function TrainingWeek({ source }: { source: 'elite' | 'preview' }) {
       </p>
       <a href={`https://wa.me/919380422603?text=${encodeURIComponent(message)}`}
         target="_blank" rel="noopener noreferrer"
-        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#a9233d] px-4 py-3 font-bold text-white hover:bg-[#861b31] focus-visible:outline focus-visible:outline-offset-2">
+        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[var(--action-red)] px-4 py-3 font-bold text-white hover:bg-[var(--action-hover)] focus-visible:outline focus-visible:outline-offset-2">
         <MessageCircle size={18} aria-hidden="true" /> {source === 'elite' ? 'Join via WhatsApp' : 'Ask a coach on WhatsApp'}
       </a>
       <p className="mt-2 text-sm">You can edit the message before sending.</p>

@@ -20,10 +20,10 @@ export function Programs() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           {/* Brand Slogan */}
           <div className="text-knox-red font-knockout text-sm tracking-widest uppercase mb-4">
-            BUILT FOR CHANGE - DESIGNED FOR YOU
+            New Year 2027 · 50% off
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Our Result-Oriented Fitness Programs</h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Choose your three-month plan</h2>
           <p className="text-gray-600 text-lg">
             Choose a workout plan, nutrition support or both. One payment covers all three months.
           </p>

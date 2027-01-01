@@ -1,9 +1,9 @@
 .ft {
-  --ink: #102f28;
-  --body: #40554d;
-  --edge: #d7dfd9;
-  --paper: #fffcf6;
-  --accent: #ab2540;
+  --ink: var(--midnight);
+  --body: #41506a;
+  --edge: #d9e0ec;
+  --paper: var(--frost);
+  --accent: var(--action-red);
   background: var(--paper);
   color: var(--ink);
   font-family: Inter, system-ui, sans-serif;
@@ -81,7 +81,7 @@
 .ft-pills {
   display: inline-flex;
   gap: 3px;
-  background: #efefe7;
+  background: #edf1fa;
   padding: 4px;
   border-radius: 30px;
 }
@@ -94,7 +94,7 @@
   white-space: nowrap;
 }
 .ft-pills button:hover {
-  background: #e2e5d9;
+  background: #dce3f2;
 }
 .ft-pills [aria-pressed="true"],
 .ft-pills [aria-pressed="true"]:hover {
@@ -167,7 +167,7 @@
 .ft-tile p {
   font-size: 15px;
   line-height: 1.45;
-  color: #233d35;
+  color: #233458;
   width: 54%;
   max-width: 246px;
   text-wrap: pretty;
@@ -175,7 +175,7 @@
 }
 .ft-open {
   margin-top: auto;
-  border: 1.5px solid #122f28aa;
+  border: 1.5px solid #17294aaa;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -320,8 +320,8 @@
   color: var(--ink);
   font-weight: 500;
   border-radius: 9px;
-  background: #fafbf8;
-  border: 1px solid #b9c9c1;
+  background: #f8faff;
+  border: 1px solid #b7c3d9;
   padding: 0 11px;
   height: 48px;
 }
@@ -345,7 +345,7 @@
   transform: translateY(-50%);
   pointer-events: none;
   font-size: 14px;
-  color: #586661;
+  color: #526079;
   font-weight: 500;
 }
 .ft-form input:user-invalid {
@@ -369,7 +369,7 @@
   padding: 10px 12px;
 }
 .ft-primary:hover {
-  background: #821932;
+  background: var(--action-hover);
 }
 .ft-clear {
   font-weight: 650;
@@ -394,14 +394,14 @@
 }
 .ft-result {
   background: var(--ink);
-  color: #fffdf6;
+  color: #fff;
   scroll-margin-top: 88px;
 }
 .ft-result:focus {
   outline: none;
 }
 .ft-result :is(.ft-label, a) {
-  color: #f9dc9e;
+  color: var(--champagne);
 }
 .ft-result .ft-label {
   margin-bottom: 26px;
@@ -409,7 +409,7 @@
 .ft-output > span,
 .ft-stat span {
   font-size: 15px;
-  color: #ebf4ec;
+  color: #ecf2fc;
 }
 .ft-output p {
   font-size: clamp(42px, 4.7vw, 65px);
@@ -435,7 +435,7 @@
 }
 .ft-result div[aria-live] > p {
   font-size: 15px;
-  color: #e1ece4;
+  color: #e0e9fa;
   margin: 13px 0;
 }
 .ft-result :is(a, button) {
@@ -452,7 +452,7 @@
   justify-content: start;
 }
 .ft-result :is(a, button):focus-visible {
-  outline-color: #f9dc9e;
+  outline-color: var(--champagne);
 }
 .ft-days {
   display: flex;
@@ -462,7 +462,7 @@
 .ft-days i {
   flex: 1;
   height: 8px;
-  background: #94cfb1;
+  background: #9cbdef;
   border-radius: 12px;
 }
 .ft-days .lift {

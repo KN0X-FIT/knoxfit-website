@@ -1,0 +1,211 @@
+/* The coach dialog is rendered outside the page wrapper. */
+:root {
+  --midnight: #0a152e;
+  --navy: #162b54;
+  --champagne: #ffda8b;
+  --frost: #f5f7fc;
+  --action-red: #c8263d;
+  --action-hover: #a41931;
+  --fireworks: url('/new-year-sparks.svg');
+}
+
+.new-year-site { background: white; }
+.new-year-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .5rem 1rem;
+  min-height: 44px;
+  color: #fff;
+  background-color: var(--midnight);
+  background-image: var(--fireworks), var(--fireworks), linear-gradient(105deg, var(--midnight), #20396a 50%, var(--midnight));
+  background-repeat: no-repeat;
+  background-position: 13% 50%, 87% 35%, center;
+  background-size: 100px auto, 124px auto, cover;
+  font-size: .9rem;
+  line-height: 1.3;
+}
+.new-year-ribbon :is(svg, span, strong) { color: var(--champagne); flex-shrink: 0; }
+.new-year-ribbon:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.new-year-site > header { border-bottom: 1px solid #e7c783; }
+.new-year-site header button[aria-expanded] { min-width: 44px; min-height: 44px; }
+.new-year-site .header-nav-link-programs { animation: none; box-shadow: none; }
+.new-year-site > footer {
+  background-color: var(--midnight);
+  background-image: var(--fireworks), linear-gradient(120deg, var(--midnight), #14274c);
+  background-repeat: no-repeat;
+  background-position: right -55px top -36px, center;
+  background-size: 170px auto, cover;
+  border-top: 2px solid #e7c783;
+}
+.new-year-greeting { display: flex; align-items: center; gap: .6rem; }
+.new-year-greeting, .new-year-site > footer .text-knox-red,
+.new-year-site > footer a:hover { color: var(--champagne); }
+
+/* Repeat the offer colours across the catalogue, coaching pages and content sections. */
+.new-year-site .coaching-catalog {
+  --catalog-ink: var(--midnight);
+  --catalog-bright: var(--champagne);
+  --catalog-red: var(--action-red);
+  background: var(--frost);
+}
+.new-year-site :is(.catalog-hero, .catalog-proof, .catalog-elite, .catalog-enquire) {
+  background-color: var(--midnight);
+}
+.new-year-site .catalog-hero::before {
+  background: linear-gradient(90deg, var(--midnight) 9%, #0a152efa 28%, #0a152ecc 46%, #0a152e22 76%);
+}
+.new-year-site .catalog-kicker, .new-year-site .catalog-elite .catalog-price span { color: var(--champagne); }
+.new-year-site .catalog-elite { border-color: #b08740; }
+.new-year-site .catalog-elite .catalog-featured { background: var(--champagne); color: var(--midnight); }
+.new-year-site .catalog-elite .catalog-enquire { background: var(--action-red); }
+.new-year-site .catalog-heading p a { display: flex; width: fit-content; }
+.new-year-site .catalog-enquire:hover, .new-year-site .catalog-elite .catalog-enquire:hover { background: var(--action-hover); }
+.new-year-site .from-knox-black { --tw-gradient-from: var(--midnight) var(--tw-gradient-from-position); }
+.new-year-site :is(section, div).bg-knox-black { background-color: var(--midnight); }
+.new-year-site .bg-knox-black > .animate-blink { color: var(--champagne); animation: none; }
+.new-year-site section.bg-gray-50 { background-color: var(--frost); }
+.new-year-site :is(.program-hero, .catalog-hero)::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: 0 0 auto auto;
+  width: min(18%, 15rem);
+  aspect-ratio: 10 / 7;
+  background: var(--fireworks) center / contain no-repeat;
+  opacity: .53;
+}
+
+/* Blend the training photo into the text panel without obscuring either athlete. */
+.new-year-hero {
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  background: var(--midnight);
+}
+.new-year-copy {
+  width: 46%;
+  padding: clamp(3rem, 4vw, 5rem) 0 clamp(3rem, 4vw, 5rem) max(5vw, (100vw - 1380px) / 2);
+}
+.new-year-kicker {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  color: var(--champagne);
+  font-size: .8rem;
+  font-weight: 750;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.new-year-hero h1 {
+  font: 700 clamp(4rem, 7.6vw, 8rem)/.89 Teko, Impact, 'Arial Narrow', sans-serif;
+  letter-spacing: -.015em;
+  text-transform: uppercase;
+  margin: 1.35rem 0 1rem;
+  text-wrap: balance;
+}
+.new-year-hero h1 em { color: var(--champagne); }
+.new-year-intro { max-width: 28rem; line-height: 1.55; font-size: 1.07rem; color: #dce5f6; }
+.new-year-intro strong { color: #fff; }
+.new-year-price {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin: 1.3rem 0 .2rem;
+  line-height: 1.2;
+}
+.new-year-price strong { font-size: 1.65rem; }
+.new-year-price del, .new-year-term { color: #cad5ed; font-size: .92rem; }
+.new-year-price span {
+  font-size: .82rem;
+  font-weight: 800;
+  color: var(--midnight);
+  background: var(--champagne);
+  border-radius: .25rem;
+  padding: .25rem .55rem;
+  text-transform: uppercase;
+}
+.new-year-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.3rem; margin-top: 1.5rem; }
+.new-year-actions a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  font-weight: 700;
+  font-size: .95rem;
+}
+.new-year-primary { padding: .85rem 1.2rem; background: var(--action-red); border-radius: .45rem; }
+.new-year-primary:hover { background: var(--action-hover); }
+.new-year-secondary { text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--champagne); }
+.new-year-secondary:hover { color: var(--champagne); }
+.new-year-site :is(.new-year-ribbon, .new-year-actions a):focus-visible {
+  outline: 3px solid var(--champagne);
+  outline-offset: -3px;
+}
+.new-year-picture {
+  position: absolute;
+  inset: 0 0 0 39%;
+  z-index: -1;
+}
+.new-year-picture img { width: 100%; height: 100%; object-fit: cover; object-position: 45% 45%; }
+.new-year-picture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--midnight), #0a152ecc 8%, transparent 25%),
+              linear-gradient(0deg, #0a152eab, #0a152e12 45%, #0a152e66);
+}
+.new-year-picture::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--fireworks) 46% 4% / 30% auto no-repeat,
+              var(--fireworks) 99% 21% / 17% auto no-repeat;
+}
+@media (min-width: 1041px) and (max-width: 1200px) {
+  .new-year-picture img { object-position: 30% 45%; }
+  .new-year-picture::after { background-position: 49% 4%, 100% 1%; }
+}
+@media (max-width: 1040px) {
+  .new-year-hero { display: flex; flex-direction: column-reverse; }
+  .new-year-copy { width: min(90%, 40rem); margin: 0 auto; padding: 0 0 2.2rem; }
+  .new-year-hero h1 { font-size: clamp(3.9rem, 14vw, 6rem); margin: .95rem 0 .7rem; }
+  .new-year-intro { max-width: 34rem; }
+  .new-year-price { margin-top: 1rem; }
+  .new-year-actions { margin-top: 1rem; }
+  .new-year-picture { position: relative; inset: auto; height: clamp(11rem, 51vw, 22rem); }
+  .new-year-picture img { object-position: 50% 36%; }
+  .new-year-picture::before {
+    background: linear-gradient(0deg, var(--midnight), transparent 44%, #0a152e44);
+  }
+  .new-year-picture::after { background-position: 46% 0, 98% 20%; background-size: auto 44%, auto 27%; }
+}
+@media (max-width: 700px) {
+  .new-year-ribbon { font-size: clamp(.82rem, 3.55vw, .95rem); gap: .38rem; padding-inline: .4rem; background-image: linear-gradient(105deg, var(--midnight), #20396a 50%, var(--midnight)); background-size: cover; }
+  .new-year-site .catalog-hero::before { background: linear-gradient(0deg, var(--midnight) 37%, #0a152eeb 48%, #0a152e52 68%, transparent); }
+  .new-year-site .program-hero::after { width: 5rem; top: -.5rem; right: -.7rem; opacity: .32; }
+  .new-year-site > footer { background-size: 128px auto, cover; }
+}
+@media (max-width: 540px) {
+  .new-year-actions a { width: 100%; font-size: 1.05rem; }
+  .new-year-primary { min-height: 48px; }
+}
+@media (max-width: 355px) {
+  .new-year-ribbon svg:last-child { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .new-year-picture::after { animation: new-year-sparks 1.25s ease-out both; }
+  .new-year-primary svg { transition: transform .2s ease; }
+  .new-year-primary:hover svg { transform: translateX(4px); }
+}
+@keyframes new-year-sparks {
+  from { opacity: 0; transform: scale(.85); transform-origin: 50% 12%; }
+  to { opacity: .95; transform: scale(1); transform-origin: 50% 12%; }
+}
+@media (forced-colors: active) {
+  .new-year-picture::after, .new-year-site :is(.program-hero, .catalog-hero)::after { display: none; }
+}

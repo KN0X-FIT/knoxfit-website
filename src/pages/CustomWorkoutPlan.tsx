@@ -1,5 +1,5 @@
 import { ProgramHero } from '../components/ProgramHero';
-import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { PlanPrice } from '../components/PlanPrice';
 import { workoutPlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
@@ -34,7 +34,7 @@ export function CustomWorkoutPlan() {
               Get a personalized workout plan designed specifically for your fitness level, goals, and lifestyle. 
               No generic routines - just science-backed exercises that deliver real results.
             </p>
-            <ChristmasPlanPrice plan={workoutPlan} />
+            <PlanPrice plan={workoutPlan} />
             <a 
               href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B96%2C999%203-month%20custom%20workout%20plan.%20What%27s%20included%20and%20how%20does%20it%20work%3F"
               target="_blank"

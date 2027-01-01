@@ -1,5 +1,5 @@
 import { ProgramHero } from '../components/ProgramHero';
-import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { PlanPrice } from '../components/PlanPrice';
 import { dietPlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
 import { Button } from '../components/ui/button';
@@ -34,7 +34,7 @@ export function DietGuide() {
               Transform your eating habits with our personalized diet plans. No expensive supplements, 
               no crash diets - just sustainable nutrition that fits your lifestyle and delivers real results.
             </p>
-            <ChristmasPlanPrice plan={dietPlan} />
+            <PlanPrice plan={dietPlan} />
             <a 
               href="https://wa.me/919380422603?text=Hi%21%20I%27m%20interested%20in%20the%20%E2%82%B96%2C999%20sustainable%203-month%20diet%20plan.%20How%20does%20it%20work%20without%20supplements%3F"
               target="_blank"

@@ -114,7 +114,7 @@ export function Navbar() {
         <a href="/" className="coach-mobile-logo">
           <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT home" />
         </a>
-        <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="py-3 px-1 text-base font-semibold text-[#123e34] aria-[current=page]:underline underline-offset-4">Tools</a>
+        <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="py-3 px-1 text-base font-semibold text-[var(--navy)] aria-[current=page]:underline underline-offset-4">Tools</a>
         <CoachContact topic={topic} />
         <div>
           <button

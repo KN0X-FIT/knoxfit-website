@@ -221,7 +221,7 @@ export function FreePlan() {
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full h-12 bg-[#a9233d] hover:bg-[#861b31] text-white font-bold text-base rounded-lg disabled:opacity-60 disabled:cursor-not-allowed"
+                      className="w-full h-12 bg-[var(--action-red)] hover:bg-[var(--action-hover)] text-white font-bold text-base rounded-lg disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       {isSubmitting ? (
                         <div className="flex items-center justify-center">

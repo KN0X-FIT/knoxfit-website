@@ -1,5 +1,5 @@
 import { ProgramHero } from '../components/ProgramHero';
-import { ChristmasPlanPrice } from '../components/ChristmasPlanPrice';
+import { PlanPrice } from '../components/PlanPrice';
 import { TrainingWeek } from '../components/TrainingWeek';
 import { elitePlan } from '../data/programs';
 import { SEOHead } from '../components/SEOHead';
@@ -54,7 +54,7 @@ export function EliteProgram() {
                 Get workouts and meals built around your week. Your coach checks in daily
                 and reviews your progress with you every week.
               </p>
-              <ChristmasPlanPrice plan={elitePlan} />
+              <PlanPrice plan={elitePlan} />
               <TrainingWeek source="elite" />
               <a className="mt-2 mb-4 inline-flex min-h-11 items-center text-sm font-semibold text-amber-100 underline underline-offset-4" href="/programs/#compare-plans">
                 Compare all 3-month plans

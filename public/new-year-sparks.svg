@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" fill="none">
+  <defs>
+    <g id="rays" stroke-linecap="round">
+      <path d="M0 -16V-59 M0 -70v-4 M16 -29l10 -16 M29 -50l2 -3 M11 -42l6 -22" stroke="#ffe2a1" stroke-width="1.5"/>
+      <path d="M6 -27l2 -7 M20 -52l8 -19 M8 -66l1 -9" stroke="#ffac59" stroke-width="1.3"/>
+      <circle cx="23" cy="-78" r="1.9" fill="#ffda87"/>
+      <circle cx="14" cy="-75" r="1.1" fill="#fff"/>
+    </g>
+    <g id="burst">
+      <use href="#rays"/><use href="#rays" transform="rotate(30)"/>
+      <use href="#rays" transform="rotate(60)"/><use href="#rays" transform="rotate(90)"/>
+      <use href="#rays" transform="rotate(120)"/><use href="#rays" transform="rotate(150)"/>
+      <use href="#rays" transform="rotate(180)"/><use href="#rays" transform="rotate(210)"/>
+      <use href="#rays" transform="rotate(240)"/><use href="#rays" transform="rotate(270)"/>
+      <use href="#rays" transform="rotate(300)"/><use href="#rays" transform="rotate(330)"/>
+    </g>
+    <path id="glint" fill="#ffedb5" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/>
+  </defs>
+  <use href="#burst" transform="translate(205 90) rotate(8)"/>
+  <use href="#burst" transform="translate(76 143) scale(.6)" opacity=".8"/>
+  <use href="#glint" x="85" y="46"/>
+  <use href="#glint" x="264" y="169"/>
+  <use href="#glint" x="148" y="180"/>
+  <path d="M114 75l4-7 M201 198l-4-9 M29 83l-6-4 M281 23l7-9 M279 138l6 2 M15 170l-8 2" stroke="#ffc968" stroke-width="2.5"/>
+</svg>
