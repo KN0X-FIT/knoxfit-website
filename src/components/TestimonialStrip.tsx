@@ -5,55 +5,55 @@ const testimonialImages = [
   {
     id: 1,
     name: "Kartik Hegde",
-    image: "/testimonials/profile/kartik-hegde.jpg",
+    image: "/media/profile-kartik-hegde.webp",
     type: "Muscle Gain"
   },
   {
     id: 2,
     name: "Rohit S Shet",
-    image: "/testimonials/profile/rohit-s-shet.jpg",
+    image: "/media/profile-rohit-s-shet.webp",
     type: "Muscle Gain"
   },
   {
     id: 3,
     name: "Rohit R Parser",
-    image: "/testimonials/profile/rohit-r-parser.jpg",
+    image: "/media/profile-rohit-r-parser.webp",
     type: "Muscle Gain"
   },
   {
     id: 4,
     name: "Prajwal Kakandaki",
-    image: "/testimonials/profile/prajwal-kakandaki.jpg",
+    image: "/media/profile-prajwal-kakandaki.webp",
     type: "Fat Loss"
   },
   {
     id: 5,
     name: "Vignesh Hulekal",
-    image: "/testimonials/profile/vignesh-hulekal.jpg",
+    image: "/media/profile-vignesh-hulekal.webp",
     type: "Fat Loss"
   },
   {
     id: 6,
     name: "Arya",
-    image: "/testimonials/profile/arya.jpg",
+    image: "/media/profile-arya.webp",
     type: "Body Recomp"
   },
   {
     id: 7,
     name: "Pavan Kumar Shetty",
-    image: "/testimonials/profile/pavan-kumar-shetty.jpg",
+    image: "/media/profile-pavan-kumar-shetty.webp",
     type: "Body Recomp"
   },
   {
     id: 8,
     name: "Nikhil H S",
-    image: "/testimonials/profile/nikhil-h-s.jpg",
+    image: "/media/profile-nikhil-h-s.webp",
     type: "Muscle Gain"
   },
   {
     id: 9,
     name: "Anush Suresh Jingade",
-    image: "/testimonials/profile/anush-suresh-jingade.jpg",
+    image: "/media/profile-anush-suresh-jingade.webp",
     type: "Muscle Gain"
   }
 ];
@@ -82,7 +82,7 @@ export function TestimonialStrip() {
       <div className="container mx-auto px-4">
         {/* Header - Mobile optimized */}
         <div className="text-center mb-4 sm:mb-6 px-4">
-          <h3 className="text-lg sm:text-xl font-bold text-knox-black mb-2">
+          <h3 id="real-transformations-from-our-clients" className="text-lg sm:text-xl font-bold text-knox-black mb-2">
             Real Transformations from Our Clients
           </h3>
           <p className="text-xs sm:text-sm text-gray-600">
@@ -113,8 +113,8 @@ export function TestimonialStrip() {
                     {/* Image or Placeholder */}
                     {testimonial.image ? (
                       <img 
-                        src={testimonial.image} 
-                        alt={`${testimonial.name} transformation`}
+                        src={testimonial.image} width="192" height="192" loading="lazy" decoding="async" 
+                        alt={`${testimonial.name}`}
                         className="w-12 h-12 sm:w-16 sm:h-16 rounded-full object-cover"
                       />
                     ) : (

@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 sm:gap-8">
           <div className="md:col-span-2 space-y-3 sm:space-y-4">
-            <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT" className="h-10 sm:h-12 w-auto brightness-0 invert" />
+            <img src="/media/kn0x-fit-logo.webp" alt="KN0X-FIT" width="500" height="282" loading="lazy" decoding="async" className="h-10 sm:h-12 w-auto brightness-0 invert" />
             
             {/* Brand Slogan */}
             <div className="new-year-greeting font-knockout text-xl tracking-wide uppercase">
@@ -20,7 +20,7 @@ export function Footer() {
               and diet plans that are result-oriented and sustainable.
             </p>
             <div className="flex space-x-3 sm:space-x-4 mt-4 sm:mt-6">
-              <a href="https://www.facebook.com/share/15qEQspHDS/" className="text-gray-300 hover:text-knox-red" aria-label="Facebook">
+              <a href="https://www.facebook.com/people/Knox-Fit/61575644117079/" className="text-gray-300 hover:text-knox-red" aria-label="Facebook">
                 <svg className="h-5 w-5 sm:h-6 sm:w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path fillRule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clipRule="evenodd" />
                 </svg>
@@ -43,7 +43,7 @@ export function Footer() {
     />
   </svg>
 </a>
-              <a href="https://x.com/KN0X_FIT?t=_QbuKou5leooKjU6snZTGA&s=09" className="text-gray-300 hover:text-knox-red" aria-label="Twitter">
+              <a href="https://x.com/KN0X_FIT" className="text-gray-300 hover:text-knox-red" aria-label="Twitter">
                 <svg className="h-5 w-5 sm:h-6 sm:w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
                 </svg>
@@ -52,7 +52,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Contact Us</h3>
+            <h2 id="contact-us" className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Contact Us</h2>
             <div className="space-y-2 sm:space-y-3">
               <p className="flex items-start text-gray-300 text-sm sm:text-base">
                 <svg className="h-5 w-5 sm:h-6 sm:w-6 mr-2 text-knox-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -71,9 +71,11 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Quick Links</h3>
+            <h2 id="quick-links" className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Quick Links</h2>
             <ul className="space-y-1.5 sm:space-y-2">
               <li><a href="/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Home</a></li>
+              <li><a href="/#about" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">About KN0X-FIT</a></li>
+              <li><a href="/contact/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Contact a coach</a></li>
               <li><a href="/tools/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Free fitness tools</a></li>
               <li><a href="/plan-finder/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Fitness plan finder</a></li>
               <li><a href="/elite-program/" className="text-gray-300 hover:text-knox-red text-sm sm:text-base">Elite Program</a></li>
@@ -87,7 +89,7 @@ export function Footer() {
         {/* Legal Section */}
         <div className="border-t border-gray-800 mt-6 sm:mt-8 pt-6 sm:pt-8">
           <div className="text-center mb-4 sm:mb-6">
-            <h3 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Legal</h3>
+            <h2 id="legal" className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Legal</h2>
             <div className="flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-6">
               <a href="/privacy-policy/" className="text-gray-300 hover:text-knox-red transition-colors duration-200 text-sm sm:text-base">
                 Privacy Policy

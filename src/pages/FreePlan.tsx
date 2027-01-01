@@ -106,19 +106,19 @@ export function FreePlan() {
   return (
     <>
       <SEOHead
-        title="Free 5-Day Fitness Plan PDF | Indian Meals & Workouts"
-        description="Preview Indian meals and workout schedules for fat loss, muscle gain or body recomposition. Sign up to download the free 10-page KN0X-FIT fitness plan PDF."
+        title="Free 5-Day Fitness Plan PDF | KN0X-FIT"
+        description="Download a free five-day fitness plan with sample workouts, Indian meal ideas and a guide to building a balanced plate."
         keywords="free fitness plan, 5-day workout plan, free exercise program, beginner fitness guide, KN0X-FIT free plan"
         canonical="https://kn0x.fit/free-plan/"
       />
       
-      <div className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-6 sm:py-12">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gradient-to-br from-knox-black via-gray-900 to-knox-red/20 py-6 sm:py-12">
         <div className="container mx-auto px-4">
           <div className="max-w-[500px] mx-auto">
             
             {/* Header Section */}
             <div className="text-center mb-5">
-              <h1 className="text-4xl md:text-5xl font-bold font-knockout text-white mb-2">
+              <h1 id="free-5-day-fitness-plan" className="text-4xl md:text-5xl font-bold font-knockout text-white mb-2">
                 <span className="text-amber-200">Free</span> 5-Day Fitness Plan
               </h1>
               {!isSubmitted && <p className="text-base leading-6 text-gray-200">
@@ -253,7 +253,7 @@ export function FreePlan() {
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
                     </div>
-                    <h2 ref={readyHeading} tabIndex={-1} className="text-2xl font-bold text-gray-800">
+                    <h2 id="your-free-plan-is-ready" ref={readyHeading} tabIndex={-1} className="text-2xl font-bold text-gray-800">
                       Your free plan is ready
                     </h2>
                   </div>
@@ -269,7 +269,7 @@ export function FreePlan() {
                   </Button>
 
                   <div className="mt-8 border-t border-gray-200 pt-6">
-                    <h3 className="text-xl font-bold text-gray-800">Ready for day six?</h3>
+                    <h3 id="ready-for-day-six" className="text-xl font-bold text-gray-800">Ready for day six?</h3>
                     <p className="mt-2 text-gray-600">
                       Get a personalised workout or diet plan built around your goals, starting at just{' '}
                       <strong className="text-gray-800">₹{formatINR(dietPlan.price)} for the full 3 months.</strong>
@@ -288,6 +288,15 @@ export function FreePlan() {
               </Card>
             )}
 
+            {!isSubmitted && (
+              <section className="mt-7 space-y-3 text-gray-100" aria-labelledby="preview-guide">
+                <h2 id="preview-guide" className="text-xl font-bold text-white">How to use the five-day preview</h2>
+                <p>Start by picking two times you can set aside for a workout. Check the sample exercises against the space and equipment you have. If your week changes, move a session to a day you can manage.</p>
+                <p>Choose one breakfast and one lunch from the PDF that use foods you already buy. Use the plate guide to put your next meal together. The portions are examples. Your own needs depend on your size, activity and goals.</p>
+                <p>At the end of day five, write down one meal you would repeat and one exercise you found difficult. If you ask a coach for help, share how much time you had and what got in the way. That gives you a practical starting point for the next week.</p>
+                <a className="inline-block text-amber-200 underline" href="/tools/protein-calculator/">Estimate your daily protein needs</a>
+              </section>
+            )}
             <div className="mt-8 text-center">
               <a className="inline-flex min-h-[44px] items-center px-2 text-sm text-gray-200 underline"
                 href={`https://wa.me/?text=${encodeURIComponent('Here’s the free KN0X-FIT fitness plan preview with Indian meals and sample workouts: https://kn0x.fit/free-plan/?utm_source=whatsapp&utm_medium=referral&utm_campaign=free_preview')}`}>
@@ -296,7 +305,7 @@ export function FreePlan() {
             </div>
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

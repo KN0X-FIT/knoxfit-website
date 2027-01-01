@@ -142,7 +142,7 @@ export function CoachPrompt({ topic }: { topic: CoachTopic }) {
   return (
     <aside className={directory ? 'coach-prompt coach-directory' : 'coach-prompt coach-result'}>
       <div>
-        <h2>{coachTopics[topic].title}</h2>
+        <h2 id={"ask-about-" + topic}>{coachTopics[topic].title}</h2>
         <p>{directory ? 'Ask a coach which tool fits your goal.' : 'Your numbers stay private. You can edit the message before sending.'}</p>
       </div>
       <div className="coach-options">

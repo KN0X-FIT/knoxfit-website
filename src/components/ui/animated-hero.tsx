@@ -29,14 +29,14 @@ function AnimatedHero() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex gap-6 py-12 lg:py-20 items-center justify-center flex-col">
           <div className="flex gap-4 flex-col">
-            <h1 className="text-5xl md:text-7xl max-w-4xl tracking-tighter text-center font-regular text-white">
-              <span className="text-white">General Fitness –</span>
-              <span className="relative flex w-full justify-center overflow-hidden text-center md:pb-4 md:pt-1 min-h-[4rem] md:min-h-[5rem]">
-                &nbsp;
+            <h1 id="general-fitness-plan" className="text-5xl md:text-7xl max-w-4xl tracking-tighter text-center font-regular text-white">
+              <span className="text-white">General Fitness Plan</span>
+              </h1>
+              <div aria-hidden="true" className="relative flex w-full justify-center overflow-hidden text-center text-4xl md:text-5xl min-h-[3.5rem]">
                 {titles.map((title, index) => (
                   <motion.span
                     key={index}
-                    className="absolute font-semibold text-knox-red"
+                    className="absolute font-semibold text-amber-200"
                     initial={{ opacity: 0, y: "-100" }}
                     transition={{ type: "spring", stiffness: 50 }}
                     animate={
@@ -54,14 +54,10 @@ function AnimatedHero() {
                     {title}
                   </motion.span>
                 ))}
-              </span>
-              <span className="text-white"> Approach</span>
-            </h1>
+              </div>
 
             <p className="text-lg md:text-xl leading-relaxed tracking-tight text-gray-300 max-w-3xl text-center">
-              Kickstart your fitness journey with a sustainable approach designed for beginners. 
-              Get a balanced diet plan, basic workout routine, and one expert trainer consultation – 
-              all without supplements. Perfect for home or gym workouts.
+              Get a balanced meal plan, home or gym workouts and a consultation with a trainer. Together you’ll set a routine that works with your schedule and the equipment you have.
             </p>
           </div>
           <div className="text-center">

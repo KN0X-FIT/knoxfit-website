@@ -12,29 +12,13 @@ export function EliteProgram() {
   return (
     <>
       <SEOHead
-        title="KN0X Elite Program – Complete Personalized Fitness Plan for Total Transformation"
-        description="Join the KN0X Elite Program for a personalized diet & workout plan, weekly trainer support, daily follow-ups, and an extra month free. Complete 3-month transformation for ₹17,999. Transform your body today!"
+        title="Elite Fitness Coaching & Daily Check-ins | KN0X-FIT"
+        description="Get a personal diet and workout plan, daily check-ins and weekly reviews with a coach. One payment of ₹17,999 covers three months."
         keywords="elite fitness program, personalized workout plan, body recomposition, weekly trainer consultation, daily follow-ups, fitness transformation plan, premium fitness coaching"
         canonical="https://kn0x.fit/elite-program/"
       />
-      <StructuredData
-        type="service"
-        data={{
-          name: "KN0X Elite Program",
-          description: "Complete personalized fitness transformation program with weekly trainer consultation and daily follow-ups, delivered over 3 months",
-          provider: {
-            "@type": "Organization",
-            "name": "KN0X-FIT"
-          },
-          offers: {
-            "@type": "Offer",
-            "price": "17999",
-            "priceCurrency": "INR",
-            "description": "Elite fitness program with personalized diet & workout plan, weekly trainer sessions, and daily follow-up support. Covers a 3-month duration for a one-time payment of INR 17,999."
-          }
-        }}
-      />
-      <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
+      <StructuredData type="service" data={{ plan: elitePlan }} />
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
       {/* Slogan Section */}
       <div className="text-center py-1 bg-knox-black">
         <div className="text-knox-red font-knockout text-sm tracking-widest uppercase animate-blink px-2">
@@ -47,7 +31,7 @@ export function EliteProgram() {
           <div className="container relative z-10 px-4 sm:px-6">
             <div className="max-w-5xl mx-auto text-center">
               <p className="mb-2 text-sm font-bold uppercase tracking-widest text-amber-200">KN0X Elite · Online coaching</p>
-              <h1 className="mb-3 text-4xl sm:text-5xl lg:text-6xl font-bold font-knockout leading-tight">
+              <h1 id="complete-transformation" className="mb-3 text-4xl sm:text-5xl lg:text-6xl font-bold font-knockout leading-tight">
                 Complete Transformation
               </h1>
               <p className="mx-auto mb-4 max-w-xl text-base leading-relaxed text-gray-200">
@@ -76,7 +60,7 @@ export function EliteProgram() {
           <div className="container px-4 sm:px-6 elite-mobile-container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-6 sm:mb-8 md:mb-12">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">What Makes Elite Program <span className="text-knox-red">Different</span></h2>
+                <h2 id="what-makes-elite-program-different" className="text-2xl sm:text-3xl md:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">What Makes Elite Program <span className="text-knox-red">Different</span></h2>
                 <p className="text-sm sm:text-base text-gray-600 max-w-3xl mx-auto px-2 sm:px-4 elite-mobile-body-text">
                   Experience the most comprehensive fitness transformation with personalized coaching, 
                   daily support, and proven results that last.
@@ -176,7 +160,7 @@ export function EliteProgram() {
                       <span className="text-knox-red font-bold text-xs">EXCLUSIVE BONUS</span>
                     </div>
                     
-                    <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">
+                    <h3 id="get-an-extra-month-free" className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">
                       Get an <span className="text-knox-red">Extra Month FREE</span>
                     </h3>
                     
@@ -232,7 +216,7 @@ export function EliteProgram() {
           <div className="container px-4 sm:px-6 elite-mobile-container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-6 sm:mb-8 md:mb-12">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">How the <span className="text-knox-red">Elite Program</span> Works</h2>
+                <h2 id="how-the-elite-program-works" className="text-2xl sm:text-3xl md:text-4xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">How the <span className="text-knox-red">Elite Program</span> Works</h2>
                 <p className="text-sm sm:text-base text-gray-600 max-w-3xl mx-auto px-2 sm:px-4 elite-mobile-body-text">
                   A simple, proven process that delivers extraordinary results through consistency, 
                   expert guidance, and daily accountability.
@@ -245,7 +229,7 @@ export function EliteProgram() {
                     <span className="text-lg sm:text-xl font-bold text-white">1</span>
                   </div>
                   <div className="absolute top-6 sm:top-8 left-1/2 w-full h-0.5 bg-knox-red/20 hidden md:block transform translate-x-1/2 z-0"></div>
-                  <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Send Daily Updates</h3>
+                  <h3 id="send-daily-updates" className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Send Daily Updates</h3>
                   <p className="text-gray-600 text-xs sm:text-sm leading-relaxed px-2 elite-mobile-body-text">
                     Share your daily progress, meals, workouts, and photos with your dedicated trainer. 
                     Consistency is key - don't miss any day for maximum results.
@@ -257,7 +241,7 @@ export function EliteProgram() {
                     <span className="text-lg sm:text-xl font-bold text-white">2</span>
                   </div>
                   <div className="absolute top-6 sm:top-8 left-1/2 w-full h-0.5 bg-knox-red/20 hidden md:block transform translate-x-1/2 z-0"></div>
-                  <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Follow Your Plan</h3>
+                  <h3 id="follow-your-plan" className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Follow Your Plan</h3>
                   <p className="text-gray-600 text-xs sm:text-sm leading-relaxed px-2 elite-mobile-body-text">
                     Stick to your personalized diet and workout plan consistently. Your trainer will 
                     adjust and optimize based on your progress and feedback.
@@ -268,7 +252,7 @@ export function EliteProgram() {
                   <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-br from-knox-red to-knox-darkred rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
                     <span className="text-lg sm:text-xl font-bold text-white">3</span>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Get Rewarded</h3>
+                  <h3 id="get-rewarded" className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 elite-mobile-heading-4">Get Rewarded</h3>
                   <p className="text-gray-600 text-xs sm:text-sm leading-relaxed px-2 elite-mobile-body-text">
                     Complete 30 days of consistent daily check-ins and plan adherence to earn 
                     an additional month of elite coaching absolutely free.
@@ -286,7 +270,7 @@ export function EliteProgram() {
         <section className="py-8 sm:py-12 bg-gradient-to-br from-knox-black to-knox-gray text-white elite-mobile-section-padding">
           <div className="container px-4 sm:px-6 elite-mobile-container">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">
+              <h2 id="ready-to-start-your-elite-transformation" className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-knockout mb-3 sm:mb-4 elite-mobile-heading-2">
                 Ready to Start Your <span className="text-knox-red">Elite Transformation?</span>
               </h2>
               
@@ -329,7 +313,7 @@ export function EliteProgram() {
             </div>
           </div>
         </section>
-      </div>
+      </main>
     </>
   );
 }

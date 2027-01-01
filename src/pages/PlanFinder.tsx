@@ -46,19 +46,19 @@ export function PlanFinder() {
   return (
     <>
       <SEOHead
-        title="Fitness Plan Finder | Build a Sample Training Week | KN0X-FIT"
+        title="Fitness Plan Finder & Sample Week | KN0X-FIT"
         canonical="https://kn0x.fit/plan-finder/"
-        description="Answer five quick questions for a sample training week, a practical fix for your biggest obstacle and a matching KN0X-FIT coaching plan. No sign-up needed."
-        ogImage="https://kn0x.fit/total-transformation.webp"
+        description="Answer five questions to build a sample training week. See a plan that fits your schedule and a practical way around your biggest obstacle."
+        ogImage="https://kn0x.fit/media/total-transformation.webp"
         breadcrumb={[{ name: 'Home', url: 'https://kn0x.fit/' }, { name: 'Fitness plan finder', url: 'https://kn0x.fit/plan-finder/' }]}
       />
-      <main className="finder">
+      <main id="main-content" tabIndex={-1} className="finder">
         <div className="finder-grid">
           {question && (
             <>
               <div className="finder-copy">
                 <p className="finder-label"><CalendarDays size={18} aria-hidden="true" /> KN0X-FIT plan finder</p>
-                <h1>Keep starting <em>over?</em></h1>
+                <h1 id="find-your-fitness-plan">Find your <em>fitness plan.</em></h1>
                 <p>Build a week you can repeat. Get a sample schedule, a way around your biggest obstacle and a coaching plan that fits.</p>
               </div>
               <section className="finder-card" aria-labelledby="finder-question">
@@ -128,6 +128,16 @@ export function PlanFinder() {
             </>
           )}
         </div>
+        {question && (
+          <section className="finder-foot" aria-labelledby="sample-week">
+            <h2 id="sample-week" className="text-xl font-bold">What does a sample week look like?</h2>
+            <div className="space-y-3">
+              <p>Say you can train twice and work late on Thursdays. You might pick Monday and Saturday for full-body workouts. If you miss Monday, use Tuesday as a backup. A short session with a squat, a push and a row can still fit a busy day.</p>
+              <p>The five questions cover your goal, training days, biggest obstacle, preferred support and start date. You can change your answers to compare weeks before talking to a coach. Try a schedule you could keep even in a busy week, then add a training day if you have time to recover between sessions.</p>
+              <a className="inline-block underline" href="/blog/2-3-4-day-workout-split/">Compare two, three and four training days</a>
+            </div>
+          </section>
+        )}
         <div className="finder-foot">
           <span>KN0X-FIT matches you by the support you choose. Your coach personalises the full plan after enrolment.</span>
           <a href="/programs/#compare-plans">Compare all plans <ArrowRight size={16} aria-hidden="true" /></a>

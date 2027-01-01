@@ -6,11 +6,10 @@ export function Hero() {
   return (
     <section className="new-year-hero" id="home" aria-labelledby="new-year-title">
       <div className="new-year-copy">
-        <p className="new-year-kicker"><Sparkles size={18} aria-hidden="true" /> New Year coaching</p>
-        <h1 id="new-year-title">Start 2027<br /><em>strong.</em></h1>
-        <p className="new-year-intro">
-          With <strong>{elitePlan.title}</strong>, your coach plans your workouts and meals,
-          checks in daily and reviews your progress every week.
+        <div className="new-year-kicker"><Sparkles size={18} aria-hidden="true" /> Start 2027 strong</div>
+        <h1 id="new-year-title">Online fitness <br /><em>coaching</em></h1>
+        <p id="coaching-summary" className="new-year-intro">
+          Get a workout plan and meals that fit your week. With <strong>{elitePlan.title}</strong>, your coach checks in daily and reviews your progress with you every week.
         </p>
         <div className="new-year-price">
           <strong>₹{formatINR(elitePlan.price)}</strong>
@@ -26,7 +25,7 @@ export function Hero() {
         </div>
       </div>
       <div className="new-year-picture">
-        <img src="/total-transformation.webp" width="2258" height="1500" alt="Two athletes training with battle ropes" />
+        <img src="/media/total-transformation.webp" width="1440" height="956" loading="eager" alt="Two athletes training with battle ropes" />
       </div>
     </section>
   );

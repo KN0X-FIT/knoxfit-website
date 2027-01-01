@@ -7,12 +7,12 @@ export function PrivacyPolicy() {
   return (
     <>
       <SEOHead
-        title="KN0X-FIT Privacy Policy – Safe and Confidential Coaching"
-        description="Learn how KN0X-FIT keeps your data private and secure while delivering personalized fitness coaching."
+        title="Privacy Policy | KN0X-FIT"
+        description="Learn how KN0X-FIT handles coaching enquiries, calculator inputs, contact details and progress photos, and how to ask about your data."
         canonical="https://kn0x.fit/privacy-policy/"
       />
       <StructuredData
-        type="website"
+        type="page"
         data={{
           title: "Privacy Policy - KN0X-FIT",
           description: "Learn how KN0X-FIT keeps your data private and secure while delivering personalized fitness coaching.",
@@ -22,11 +22,11 @@ export function PrivacyPolicy() {
         }}
       />
       
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
         {/* Header */}
         <div className="bg-knox-black text-white">
           <div className="container py-16">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Privacy Policy</h1>
+            <h1 id="privacy-policy" className="text-4xl md:text-5xl font-bold mb-4">Privacy Policy</h1>
             <p className="text-xl text-gray-300 max-w-3xl">
               Your privacy and data security are our top priorities. Learn how we protect your personal information while delivering exceptional fitness coaching.
             </p>
@@ -49,7 +49,7 @@ export function PrivacyPolicy() {
             {/* Introduction */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Our Commitment to Your Privacy</h2>
+                <h2 id="our-commitment-to-your-privacy" className="text-3xl font-bold text-knox-black mb-6">Our Commitment to Your Privacy</h2>
                 <p className="text-lg text-gray-700 mb-4">
                   At KN0X-FIT, we understand that your personal health and fitness information is sensitive and private. 
                   This Privacy Policy explains how we collect, use, protect, and handle your personal data when you use our services.
@@ -64,9 +64,9 @@ export function PrivacyPolicy() {
             {/* Data Collection */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Information We Collect</h2>
+                <h2 id="information-we-collect" className="text-3xl font-bold text-knox-black mb-6">Information We Collect</h2>
                 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Personal Information</h3>
+                <h3 id="personal-information" className="text-2xl font-semibold text-gray-900 mb-4">Personal Information</h3>
                 <ul className="mb-6 text-gray-700 space-y-2">
                   <li>• <strong>Contact Details:</strong> Name, email address, phone number, and WhatsApp contact</li>
                   <li>• <strong>Health Information:</strong> Age, weight, height, medical conditions, allergies, and fitness goals</li>
@@ -74,7 +74,7 @@ export function PrivacyPolicy() {
                   <li>• <strong>Progress Photos:</strong> Before/after images for tracking transformation (with your consent)</li>
                 </ul>
 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Coaching Data</h3>
+                <h3 id="coaching-data" className="text-2xl font-semibold text-gray-900 mb-4">Coaching Data</h3>
                 <ul className="mb-6 text-gray-700 space-y-2">
                   <li>• <strong>Daily Updates:</strong> Meal photos, workout summaries, water intake, and step counts</li>
                   <li>• <strong>Communication Records:</strong> Messages, feedback, and consultation notes</li>
@@ -85,7 +85,7 @@ export function PrivacyPolicy() {
 
             <Card id="coach-requests" className="mb-8 scroll-mt-24">
               <CardContent className="p-8 space-y-4 text-gray-700">
-                <h2 className="text-3xl font-bold text-knox-black">Fitness tools and coaching requests</h2>
+                <h2 id="fitness-tools-and-coaching-requests" className="text-3xl font-bold text-knox-black">Fitness tools and coaching requests</h2>
                 <p>
                   The four calculators run in your browser. You can use them without signing up.
                   We don’t send your measurements or calculated values to our coach, Google Analytics or WhatsApp.
@@ -107,11 +107,11 @@ export function PrivacyPolicy() {
             {/* Data Usage */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">How We Use Your Information</h2>
+                <h2 id="how-we-use-your-information" className="text-3xl font-bold text-knox-black mb-6">How We Use Your Information</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="bg-green-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-green-800 mb-3">✅ We Use Your Data To:</h3>
+                    <h3 id="we-use-your-data-to" className="text-xl font-semibold text-green-800 mb-3">✅ We Use Your Data To:</h3>
                     <ul className="text-green-700 space-y-2">
                       <li>• Create personalized diet and workout plans</li>
                       <li>• Monitor your progress and adjust programs</li>
@@ -123,7 +123,7 @@ export function PrivacyPolicy() {
                   </div>
                   
                   <div className="bg-red-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-red-800 mb-3">❌ We Never Use Your Data To:</h3>
+                    <h3 id="we-never-use-your-data-to" className="text-xl font-semibold text-red-800 mb-3">❌ We Never Use Your Data To:</h3>
                     <ul className="text-red-700 space-y-2">
                       <li>• Share with third parties without consent</li>
                       <li>• Sell to marketing companies</li>
@@ -140,9 +140,9 @@ export function PrivacyPolicy() {
             {/* Data Security */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Data Security & Storage</h2>
+                <h2 id="data-security-storage" className="text-3xl font-bold text-knox-black mb-6">Data Security & Storage</h2>
                 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Security Measures</h3>
+                <h3 id="security-measures" className="text-2xl font-semibold text-gray-900 mb-4">Security Measures</h3>
                 <ul className="mb-6 text-gray-700 space-y-2">
                   <li>• <strong>Encrypted Communication:</strong> All data transmission is secured using industry-standard encryption</li>
                   <li>• <strong>Secure Storage:</strong> Personal data is stored on protected servers with restricted access</li>
@@ -150,7 +150,7 @@ export function PrivacyPolicy() {
                   <li>• <strong>Regular Backups:</strong> Data is backed up securely to prevent loss</li>
                 </ul>
 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Data Retention</h3>
+                <h3 id="data-retention" className="text-2xl font-semibold text-gray-900 mb-4">Data Retention</h3>
                 <p className="text-gray-700 mb-4">
                   We retain your personal data only for as long as necessary to provide our services and comply with legal obligations:
                 </p>
@@ -166,16 +166,16 @@ export function PrivacyPolicy() {
             {/* Image Usage */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Use of Images & Transformation Photos</h2>
+                <h2 id="use-of-images-transformation-photos" className="text-3xl font-bold text-knox-black mb-6">Use of Images & Transformation Photos</h2>
                 
                 <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-6">
-                  <h3 className="text-xl font-bold text-blue-800 mb-3">📸 Photo Usage Policy</h3>
+                  <h3 id="photo-usage-policy" className="text-xl font-bold text-blue-800 mb-3">📸 Photo Usage Policy</h3>
                   <p className="text-blue-700">
                     Your transformation photos are your property. We will never use them publicly without your explicit written consent.
                   </p>
                 </div>
 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Consent Requirements</h3>
+                <h3 id="consent-requirements" className="text-2xl font-semibold text-gray-900 mb-4">Consent Requirements</h3>
                 <ul className="mb-6 text-gray-700 space-y-2">
                   <li>• <strong>Progress Tracking:</strong> Photos used internally for coaching purposes only</li>
                   <li>• <strong>Marketing Usage:</strong> Requires separate written permission with specific terms</li>
@@ -188,9 +188,9 @@ export function PrivacyPolicy() {
             {/* Communication Channels */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Communication Channels & Data Protection</h2>
+                <h2 id="communication-channels-data-protection" className="text-3xl font-bold text-knox-black mb-6">Communication Channels & Data Protection</h2>
                 
-                <h3 className="text-2xl font-semibold text-gray-900 mb-4">Secure Communication</h3>
+                <h3 id="secure-communication" className="text-2xl font-semibold text-gray-900 mb-4">Secure Communication</h3>
                 <ul className="mb-6 text-gray-700 space-y-2">
                   <li>• <strong>WhatsApp:</strong> End-to-end encrypted messaging for daily updates</li>
                   <li>• <strong>Email:</strong> Secure email servers for formal communications</li>
@@ -199,7 +199,7 @@ export function PrivacyPolicy() {
                 </ul>
 
                 <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
-                  <h3 className="text-xl font-bold text-yellow-800 mb-3">⚠️ Important Note</h3>
+                  <h3 id="important-note" className="text-xl font-bold text-yellow-800 mb-3">⚠️ Important Note</h3>
                   <p className="text-yellow-700">
                     While we use secure communication channels, please be mindful of what you share. 
                     Avoid sending sensitive non-health related personal information through messaging platforms.
@@ -211,11 +211,11 @@ export function PrivacyPolicy() {
             {/* Your Rights */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Your Privacy Rights</h2>
+                <h2 id="your-privacy-rights" className="text-3xl font-bold text-knox-black mb-6">Your Privacy Rights</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">You Have the Right To:</h3>
+                    <h3 id="you-have-the-right-to" className="text-2xl font-semibold text-gray-900 mb-4">You Have the Right To:</h3>
                     <ul className="text-gray-700 space-y-2">
                       <li>• <strong>Access:</strong> Request copies of your personal data</li>
                       <li>• <strong>Correction:</strong> Update or correct inaccurate information</li>
@@ -226,7 +226,7 @@ export function PrivacyPolicy() {
                   </div>
                   
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">How to Exercise Your Rights:</h3>
+                    <h3 id="how-to-exercise-your-rights" className="text-2xl font-semibold text-gray-900 mb-4">How to Exercise Your Rights:</h3>
                     <p className="text-gray-700 mb-4">
                       Contact us through any of the methods below with your request. 
                       We will respond within 30 days and verify your identity for security purposes.
@@ -244,11 +244,11 @@ export function PrivacyPolicy() {
             {/* Contact Information */}
             <Card className="mb-8 bg-knox-black text-white">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold mb-6">Contact Us About Privacy</h2>
+                <h2 id="contact-us-about-privacy" className="text-3xl font-bold mb-6">Contact Us About Privacy</h2>
                 
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
-                    <h3 className="text-2xl font-semibold mb-4">For Privacy Concerns or Questions:</h3>
+                    <h3 id="for-privacy-concerns-or-questions" className="text-2xl font-semibold mb-4">For Privacy Concerns or Questions:</h3>
                     <div className="space-y-3">
                       <p className="flex items-center">
                         <span className="font-semibold mr-2">📧 Email:</span>
@@ -270,7 +270,7 @@ export function PrivacyPolicy() {
                   </div>
                   
                   <div>
-                    <h3 className="text-2xl font-semibold mb-4">Our Promise to You:</h3>
+                    <h3 id="our-promise-to-you" className="text-2xl font-semibold mb-4">Our Promise to You:</h3>
                     <ul className="space-y-2 text-gray-300">
                       <li>• Transparent communication about data usage</li>
                       <li>• Quick response to privacy concerns</li>
@@ -306,7 +306,7 @@ export function PrivacyPolicy() {
 
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

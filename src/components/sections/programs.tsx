@@ -1,4 +1,3 @@
-import React, { useEffect } from 'react';
 import { Button } from '../ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '../ui/card';
 import { LazyImage } from '../LazyImage';
@@ -6,14 +5,6 @@ import { LazyImage } from '../LazyImage';
 import { discountPercent, formatINR, programs } from '../../data/programs';
 
 export function Programs() {
-
-  
-  // Scroll to top when component mounts
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
-  
-  
   return (
     <section className="bg-white py-24" id="programs">
       <div className="container">
@@ -23,9 +14,9 @@ export function Programs() {
             New Year 2027 · 50% off
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Choose your three-month plan</h2>
+          <h2 id="which-three-month-plan-fits-your-week" className="text-4xl md:text-5xl font-bold text-knox-black mb-6">Which three-month plan fits your week?</h2>
           <p className="text-gray-600 text-lg">
-            Choose a workout plan, nutrition support or both. One payment covers all three months.
+            Choose a Diet Plan for help with food or a Workout Plan for training. General Fitness combines both and includes a consultation. If you want daily check-ins and weekly reviews, choose Complete Transformation. One payment covers all three months.
           </p>
           <a className="mt-2 inline-flex min-h-11 items-center font-semibold text-[#96213a] underline underline-offset-4" href="/plan-finder/">
             Not sure where to start? Build a sample week
@@ -56,14 +47,13 @@ export function Programs() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10" />
                 <LazyImage
                   src={program.image}
-                  alt={`${program.title} - Custom ${program.title.toLowerCase()} designed for sustainable fitness results without supplements - KN0X-FIT affordable fitness programs`}
+                  alt={program.title + " coaching"}
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
                   width={382}
                   height={255}
-                  priority={program.recommended}
                 />
                 <div className="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 z-10">
-                  <h3 className="text-white font-bold text-lg sm:text-xl">{program.title}</h3>
+                  <h3 id={program.id} className="text-white font-bold text-lg sm:text-xl">{program.title}</h3>
                 </div>
               </div>
               <CardContent className="pt-4 sm:pt-6">
@@ -118,7 +108,7 @@ export function Programs() {
               <div className="text-knox-red font-knockout text-xs tracking-widest uppercase mb-2 sm:mb-3">
                 BUILT FOR CHANGE - DESIGNED FOR YOU
               </div>
-              <h3 className="text-2xl sm:text-3xl font-bold mb-3 sm:mb-4">KN0X-ELITE PROGRAM</h3>
+              <h3 id="kn0x-elite-program" className="text-2xl sm:text-3xl font-bold mb-3 sm:mb-4">KN0X-ELITE PROGRAM</h3>
               <p className="text-sm sm:text-base mb-3 sm:mb-4">
                 Get an extra month FREE when you consistently follow your plan and share daily updates.
                 Only available with our Complete Transformation plan.

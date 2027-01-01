@@ -30,6 +30,10 @@ import './FitnessTools.css';
 const tools = [
   {
     slug: 'calorie-calculator',
+    inputs: "Calorie inputs",
+    question: "What does maintenance mean?",
+    example: "Maintenance calories are the energy you need to keep your weight roughly steady. A calculator can only estimate that number. If your daily target is 2,200 kcal, for example, an average of 2,200 across a week matters more than hitting that figure exactly every day.",
+    tip: "Check the activity level you chose. A desk job with two gym sessions a week looks different from a job spent walking all day. Compare your estimate with your usual intake and your weight trend over several weeks before adjusting it.",
     category: 'Nutrition',
     art: '0% 0%',
     action: 'Calculate calories',
@@ -42,6 +46,10 @@ const tools = [
   },
   {
     slug: 'protein-calculator',
+    inputs: "Protein inputs",
+    question: "How do I split protein across meals?",
+    example: "A daily protein target is a range based on your weight and activity. For example, a 70 kg adult who strength trains gets a range of 112 to 140 grams here. Across four meals, that works out to about 28 to 35 grams per meal.",
+    tip: "If breakfast is usually light, try adding curd, eggs or tofu. You can make up the rest at lunch and dinner. Count protein in the portion you eat, using the same cooked or raw weight listed on the label.",
     category: 'Nutrition',
     art: '50% 0%',
     action: 'Calculate protein',
@@ -53,6 +61,10 @@ const tools = [
   },
   {
     slug: 'body-recomposition',
+    inputs: "Training week",
+    question: "What is body recomposition?",
+    example: "Body recomposition means gaining muscle while losing body fat. Your weight may stay fairly steady even when your strength and waist measurement change. This tool divides estimated weekly calories between lifting days and rest days and gives you a protein range.",
+    tip: "For a three-day routine, use the training target on your three lifting days and the rest target on the other four. If you move a session, move its target too. Use your training log and recovery to judge how the week went.",
     category: 'Body metrics',
     art: '0% 100%',
     action: 'Build my week',
@@ -65,6 +77,10 @@ const tools = [
   },
   {
     slug: 'bmi-ffmi-calculator',
+    inputs: "Measurements",
+    question: "How are BMI and FFMI different?",
+    example: "BMI compares total body weight with height. FFMI compares fat-free mass with height, so it needs an estimate of body fat. Two people who are 170 cm tall and weigh 70 kg have the same BMI. Their FFMI can differ if their body composition differs.",
+    tip: "Leave the body fat field blank if you do not have a measurement. Entering a guess can make the result misleading. For comparisons over time, use the same measurement method under similar conditions. Neither number on its own tells you how healthy you are.",
     category: 'Body metrics',
     art: '50% 100%',
     action: 'Calculate indices',
@@ -94,7 +110,7 @@ function Grid() {
             <i />
             KN0X-FIT / Free calculators
           </p>
-          <h1>
+          <h1 id="fitness-tools">
             Fitness tools<span>.</span>
           </h1>
           <p>Find your calorie and protein targets and check your body metrics.</p>
@@ -118,7 +134,7 @@ function Grid() {
                     0{i + 1}
                     <i />
                   </span>
-                  <h2>{t.title}</h2>
+                  <h2 id={t.slug}>{t.title}</h2>
                   <p>{t.short}</p>
                   <span className="ft-open">
                     <ArrowUpRight size={22} aria-hidden="true" />
@@ -367,7 +383,7 @@ function Calculator({ i, values, update }: { i: number; values: Measures; update
       if (seekGuidance) {
         setResult(
           <>
-            <h2>Get a personal estimate</h2>
+            <h2 id="get-a-personal-estimate">Get a personal estimate</h2>
             <p>
               Check your height, weight and units. At these measurements a general calorie formula can be
               misleading. A registered dietitian can help set an appropriate target.
@@ -423,7 +439,7 @@ function Calculator({ i, values, update }: { i: number; values: Measures; update
     <div className="ft-layout">
       <form className="ft-form" onSubmit={calculate} onChange={() => setResult(null)}>
         <div className="ft-row">
-          <h2>Your details</h2>
+          <h2 id="calculator-inputs">{tools[i].inputs}</h2>
           <div className="ft-pills" role="group" aria-label="Units">
             {['Metric', 'US'].map((name, j) => (
               <button
@@ -619,12 +635,17 @@ export function FitnessTools() {
               }
         }
       />
-      <main className="ft" tabIndex={-1} ref={page}>
+      <main id="main-content" className="ft" tabIndex={-1} ref={page}>
         <div className="ft-shell">
           {!current ? (
             <>
               <Grid />
               <CoachPrompt topic="tools" />
+              <section className="ft-explainer" aria-labelledby="which-calculator">
+                <h2 id="which-calculator">Which calculator should I use first?</h2>
+                <p>For meal planning, start with daily calories and then use the protein calculator to split a target across meals. If you lift weights and want to plan food around training days, try body recomposition. For a quick height and weight check, use BMI.</p>
+                <p>Each calculator explains its method below the result. Choose metric or US units and check how you entered your height and weight. Treat each estimate as a starting point. You can return and change your inputs as your schedule changes.</p>
+              </section>
             </>
           ) : (
             <>
@@ -632,11 +653,16 @@ export function FitnessTools() {
               <div className={'ft-guide ft-tone-' + i}>
                 <Art i={i} />
                 <div>
-                  <h1>{current.name}</h1>
+                  <h1 id={current.slug}>{current.name}</h1>
                   <p>{current.description}</p>
                 </div>
               </div>
               <Calculator key={'calculator-' + i} i={i} values={values} update={update} />
+              <section className="ft-explainer" aria-labelledby="tool-example">
+                <h2 id="tool-example">{current.question}</h2>
+                <p>{current.example}</p>
+                <p>{current.tip}</p>
+              </section>
               <Method key={'method-' + i} i={i} />
               <p className="ft-safety">
                 For general information for adults. If you’re pregnant, breastfeeding, managing a medical

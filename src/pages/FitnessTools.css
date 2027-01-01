@@ -658,3 +658,12 @@
     transition: none !important;
   }
 }
+
+.ft-explainer {
+  max-width: 74ch;
+  margin-block: 2rem;
+  color: var(--body);
+  line-height: 1.65;
+}
+.ft-explainer h2 { font-size: 1.4rem; color: var(--ink); }
+.ft-explainer p { margin-top: .75rem; }

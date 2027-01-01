@@ -7,12 +7,12 @@ export function TermsOfService() {
   return (
     <>
       <SEOHead
-        title="KN0X-FIT Terms of Service – Clear Guidelines for Coaching Programs"
-        description="Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching."
+        title="Fitness Coaching Terms of Service | KN0X-FIT"
+        description="Read the terms for KN0X-FIT coaching, including plan delivery, check-ins, support, refunds, privacy and client responsibilities."
         canonical="https://kn0x.fit/terms-of-service/"
       />
       <StructuredData
-        type="website"
+        type="page"
         data={{
           title: "Terms of Service - KN0X-FIT",
           description: "Read KN0X-FIT's terms of service including program details, refund policy, and client responsibilities for our personalized fitness coaching.",
@@ -22,11 +22,11 @@ export function TermsOfService() {
         }}
       />
       
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
         {/* Header */}
         <div className="bg-knox-black text-white">
           <div className="container py-16">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Terms of Service</h1>
+            <h1 id="terms-of-service" className="text-4xl md:text-5xl font-bold mb-4">Terms of Service</h1>
             <p className="text-xl text-gray-300 max-w-3xl">
               Clear guidelines and terms for our personalized fitness coaching programs. 
               By enrolling, you agree to follow these terms to ensure smooth communication and progress tracking.
@@ -56,7 +56,7 @@ export function TermsOfService() {
             {/* Program Inclusions */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">1. Program Inclusions</h2>
+                <h2 id="1-program-inclusions" className="text-3xl font-bold text-knox-black mb-6">1. Program Inclusions</h2>
                 <p className="text-lg text-gray-700 mb-6">
                   Depending on the package you choose, the following services are provided:
                 </p>
@@ -64,14 +64,14 @@ export function TermsOfService() {
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-4">
                     <div className="bg-blue-50 p-6 rounded-lg">
-                      <h3 className="text-xl font-semibold text-blue-800 mb-3">🍽️ Diet Plan</h3>
+                      <h3 id="diet-plan" className="text-xl font-semibold text-blue-800 mb-3">🍽️ Diet Plan</h3>
                       <p className="text-blue-700">
                         Customized weekly diet plan based on your preferences, goals, and budget constraints.
                       </p>
                     </div>
                     
                     <div className="bg-green-50 p-6 rounded-lg">
-                      <h3 className="text-xl font-semibold text-green-800 mb-3">💪 Workout Plan</h3>
+                      <h3 id="workout-plan" className="text-xl font-semibold text-green-800 mb-3">💪 Workout Plan</h3>
                       <p className="text-green-700">
                         Progressive gym/home workout routines tailored to your fitness level and equipment availability.
                       </p>
@@ -80,14 +80,14 @@ export function TermsOfService() {
                   
                   <div className="space-y-4">
                     <div className="bg-purple-50 p-6 rounded-lg">
-                      <h3 className="text-xl font-semibold text-purple-800 mb-3">🔥 Combo Plan</h3>
+                      <h3 id="combo-plan" className="text-xl font-semibold text-purple-800 mb-3">🔥 Combo Plan</h3>
                       <p className="text-purple-700">
                         Complete package including both personalized diet and workout plans for comprehensive results.
                       </p>
                     </div>
                     
                     <div className="bg-knox-red/10 p-6 rounded-lg border border-knox-red/20">
-                      <h3 className="text-xl font-semibold text-knox-red mb-3">👑 Elite Program</h3>
+                      <h3 id="elite-program" className="text-xl font-semibold text-knox-red mb-3">👑 Elite Program</h3>
                       <p className="text-knox-red">
                         Premium coaching with daily follow-up and weekly trainer consultation for maximum results.
                       </p>
@@ -96,7 +96,7 @@ export function TermsOfService() {
                 </div>
                 
                 <div className="mt-6 bg-yellow-50 border border-yellow-200 rounded-lg p-6">
-                  <h3 className="text-xl font-bold text-yellow-800 mb-3">🎁 Elite Program Bonus</h3>
+                  <h3 id="elite-program-bonus" className="text-xl font-bold text-yellow-800 mb-3">🎁 Elite Program Bonus</h3>
                   <p className="text-yellow-700">
                     <strong>1 extra month FREE</strong> if all terms and daily update requirements are met throughout your program.
                   </p>
@@ -107,7 +107,7 @@ export function TermsOfService() {
             {/* Focus on Experience & Results */}
             <Card className="mb-8 bg-blue-50 border-blue-200">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">Focus on Experience & Results</h2>
+                <h2 id="focus-on-experience-results" className="text-3xl font-bold text-knox-black mb-6">Focus on Experience & Results</h2>
                 <p className="text-lg text-gray-700 mb-4">
                   Backed by years of practical experience and real client transformations, we specialize in proven training methods that deliver results.
                 </p>
@@ -120,7 +120,7 @@ export function TermsOfService() {
             {/* Duration */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">2. Duration</h2>
+                <h2 id="2-duration" className="text-3xl font-bold text-knox-black mb-6">2. Duration</h2>
                 <ul className="text-lg text-gray-700 space-y-3">
                   <li className="flex items-start">
                     <span className="text-knox-red font-bold mr-3">•</span>
@@ -141,10 +141,10 @@ export function TermsOfService() {
             {/* Daily Follow-up */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">3. Daily Follow-up & Check-in (Elite Clients Only)</h2>
+                <h2 id="3-daily-follow-up-check-in-elite-clients-only" className="text-3xl font-bold text-knox-black mb-6">3. Daily Follow-up & Check-in (Elite Clients Only)</h2>
                 
                 <div className="bg-knox-red/10 border border-knox-red/20 rounded-lg p-6 mb-6">
-                  <h3 className="text-xl font-bold text-knox-red mb-3">📱 Required Daily Updates</h3>
+                  <h3 id="required-daily-updates" className="text-xl font-bold text-knox-red mb-3">📱 Required Daily Updates</h3>
                   <p className="text-knox-red mb-4">
                     Elite clients are required to send daily updates including the following:
                   </p>
@@ -152,7 +152,7 @@ export function TermsOfService() {
                 
                 <div className="grid md:grid-cols-2 gap-6 mb-6">
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4">📸 Visual Updates:</h3>
+                    <h3 id="visual-updates" className="text-xl font-semibold text-gray-900 mb-4">📸 Visual Updates:</h3>
                     <ul className="text-gray-700 space-y-2">
                       <li>• <strong>Meal Photos:</strong> All major meals and snacks</li>
                       <li>• <strong>Workout Summary:</strong> Exercises completed and duration</li>
@@ -160,7 +160,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4">📊 Tracking Data:</h3>
+                    <h3 id="tracking-data" className="text-xl font-semibold text-gray-900 mb-4">📊 Tracking Data:</h3>
                     <ul className="text-gray-700 space-y-2">
                       <li>• <strong>Steps or Activity Level:</strong> Daily movement tracking</li>
                       <li>• <strong>Water Intake:</strong> Hydration monitoring</li>
@@ -170,7 +170,7 @@ export function TermsOfService() {
                 </div>
                 
                 <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
-                  <h3 className="text-xl font-bold text-blue-800 mb-3">⏰ Timing Requirements</h3>
+                  <h3 id="timing-requirements" className="text-xl font-bold text-blue-800 mb-3">⏰ Timing Requirements</h3>
                   <ul className="text-blue-700 space-y-2">
                     <li>• Updates must be sent <strong>once every 24 hours</strong></li>
                     <li>• Preferably submitted <strong>before 11 PM daily</strong></li>
@@ -183,10 +183,10 @@ export function TermsOfService() {
             {/* 3-Strike Policy */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">4. 3-Strike Policy</h2>
+                <h2 id="4-3-strike-policy" className="text-3xl font-bold text-knox-black mb-6">4. 3-Strike Policy</h2>
                 
                 <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
-                  <h3 className="text-xl font-bold text-red-800 mb-3">⚠️ Important Compliance Rule</h3>
+                  <h3 id="important-compliance-rule" className="text-xl font-bold text-red-800 mb-3">⚠️ Important Compliance Rule</h3>
                   <p className="text-red-700">
                     This policy ensures program effectiveness and qualifies you for the FREE Elite month bonus.
                   </p>
@@ -195,7 +195,7 @@ export function TermsOfService() {
                 <div className="grid md:grid-cols-3 gap-6">
                   <div className="text-center p-6 bg-yellow-50 rounded-lg">
                     <div className="text-4xl font-bold text-yellow-600 mb-2">3</div>
-                    <h3 className="text-lg font-semibold text-yellow-800 mb-2">Allowed Missed Days</h3>
+                    <h3 id="allowed-missed-days" className="text-lg font-semibold text-yellow-800 mb-2">Allowed Missed Days</h3>
                     <p className="text-yellow-700 text-sm">
                       You are allowed 3 days of missed updates during the entire program duration.
                     </p>
@@ -203,7 +203,7 @@ export function TermsOfService() {
                   
                   <div className="text-center p-6 bg-red-50 rounded-lg">
                     <div className="text-4xl font-bold text-red-600 mb-2">4th</div>
-                    <h3 className="text-lg font-semibold text-red-800 mb-2">Strike = Penalty</h3>
+                    <h3 id="strike-penalty" className="text-lg font-semibold text-red-800 mb-2">Strike = Penalty</h3>
                     <p className="text-red-700 text-sm">
                       Missing the 4th day revokes your eligibility for the 1-month FREE Elite Program.
                     </p>
@@ -211,7 +211,7 @@ export function TermsOfService() {
                   
                   <div className="text-center p-6 bg-gray-50 rounded-lg">
                     <div className="text-4xl font-bold text-gray-600 mb-2">0</div>
-                    <h3 className="text-lg font-semibold text-gray-800 mb-2">Warnings Sent</h3>
+                    <h3 id="warnings-sent" className="text-lg font-semibold text-gray-800 mb-2">Warnings Sent</h3>
                     <p className="text-gray-700 text-sm">
                       No warnings will be sent—this is tracked automatically by our system.
                     </p>
@@ -223,11 +223,11 @@ export function TermsOfService() {
             {/* Refund Policy */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">5. Refund Policy</h2>
+                <h2 id="5-refund-policy" className="text-3xl font-bold text-knox-black mb-6">5. Refund Policy</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="bg-red-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-red-800 mb-4">❌ No Refunds After:</h3>
+                    <h3 id="no-refunds-after" className="text-xl font-semibold text-red-800 mb-4">❌ No Refunds After:</h3>
                     <ul className="text-red-700 space-y-2">
                       <li>• Plan is purchased and payment is processed</li>
                       <li>• Personalized details and questionnaire are shared</li>
@@ -241,7 +241,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div className="bg-green-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-green-800 mb-4">✅ Exceptions & Extensions:</h3>
+                    <h3 id="exceptions-extensions" className="text-xl font-semibold text-green-800 mb-4">✅ Exceptions & Extensions:</h3>
                     <ul className="text-green-700 space-y-2">
                       <li>• Technical issues on our platform</li>
                       <li>• Significant delays in plan delivery</li>
@@ -260,11 +260,11 @@ export function TermsOfService() {
             {/* Plan Delivery */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">6. Plan Delivery</h2>
+                <h2 id="6-plan-delivery" className="text-3xl font-bold text-knox-black mb-6">6. Plan Delivery</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">📅 Timeline</h3>
+                    <h3 id="timeline" className="text-2xl font-semibold text-gray-900 mb-4">📅 Timeline</h3>
                     <ul className="text-gray-700 space-y-3">
                       <li className="flex items-start">
                         <span className="text-knox-red font-bold mr-3">•</span>
@@ -278,7 +278,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">💬 Communication</h3>
+                    <h3 id="communication" className="text-2xl font-semibold text-gray-900 mb-4">💬 Communication</h3>
                     <ul className="text-gray-700 space-y-3">
                       <li className="flex items-start">
                         <span className="text-knox-red font-bold mr-3">•</span>
@@ -297,11 +297,11 @@ export function TermsOfService() {
             {/* Support & Revisions */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">7. Support & Revisions</h2>
+                <h2 id="7-support-revisions" className="text-3xl font-bold text-knox-black mb-6">7. Support & Revisions</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="bg-blue-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-blue-800 mb-4">🔄 Regular Revisions</h3>
+                    <h3 id="regular-revisions" className="text-xl font-semibold text-blue-800 mb-4">🔄 Regular Revisions</h3>
                     <ul className="text-blue-700 space-y-2">
                       <li>• <strong>Weekly revision included</strong> (only one per week)</li>
                       <li>• Plan adjustments based on progress</li>
@@ -311,7 +311,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div className="bg-orange-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold text-orange-800 mb-4">🚨 Emergency Adjustments</h3>
+                    <h3 id="emergency-adjustments" className="text-xl font-semibold text-orange-800 mb-4">🚨 Emergency Adjustments</h3>
                     <ul className="text-orange-700 space-y-2">
                       <li>• Allergy discoveries or reactions</li>
                       <li>• Illness or injury modifications</li>
@@ -326,10 +326,10 @@ export function TermsOfService() {
             {/* Confidentiality & Data */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">8. Confidentiality & Data</h2>
+                <h2 id="8-confidentiality-data" className="text-3xl font-bold text-knox-black mb-6">8. Confidentiality & Data</h2>
                 
                 <div className="bg-green-50 border border-green-200 rounded-lg p-6 mb-6">
-                  <h3 className="text-xl font-bold text-green-800 mb-3">🔒 Your Data is Protected</h3>
+                  <h3 id="your-data-is-protected" className="text-xl font-bold text-green-800 mb-3">🔒 Your Data is Protected</h3>
                   <p className="text-green-700">
                     All client data is kept strictly confidential and only used for internal coaching purposes.
                   </p>
@@ -343,9 +343,9 @@ export function TermsOfService() {
                 </ul>
                 
                 <div className="mt-6">
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Data Retention Policy</h3>
+                  <h3 id="data-retention-policy" className="text-2xl font-semibold text-gray-900 mb-4">Data Retention Policy</h3>
                   <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
-                    <h4 className="text-lg font-bold text-blue-800 mb-3">📅 How Long We Keep Your Data:</h4>
+                    <h4 id="how-long-we-keep-your-data" className="text-lg font-bold text-blue-800 mb-3">📅 How Long We Keep Your Data:</h4>
                     <ul className="text-blue-700 space-y-2">
                       <li>• <strong>Active Clients:</strong> Data retained during program duration plus 2 weeks</li>
                       <li>• <strong>Communication Records:</strong> Retained for 5 months for quality and support purposes</li>
@@ -360,11 +360,11 @@ export function TermsOfService() {
             {/* Transformation Use */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">9. Transformation Use</h2>
+                <h2 id="9-transformation-use" className="text-3xl font-bold text-knox-black mb-6">9. Transformation Use</h2>
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">📸 Success Stories</h3>
+                    <h3 id="success-stories" className="text-2xl font-semibold text-gray-900 mb-4">📸 Success Stories</h3>
                     <p className="text-gray-700 mb-4">
                       If you complete the program successfully, you may be asked to share transformation photos for:
                     </p>
@@ -377,7 +377,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div>
-                    <h3 className="text-2xl font-semibold text-gray-900 mb-4">✋ Your Choice</h3>
+                    <h3 id="your-choice" className="text-2xl font-semibold text-gray-900 mb-4">✋ Your Choice</h3>
                     <div className="space-y-4">
                       <div className="bg-blue-50 p-4 rounded-lg">
                         <p className="text-blue-800 font-semibold">✅ You have the absolute right to decline</p>
@@ -397,10 +397,10 @@ export function TermsOfService() {
             {/* Results Disclaimer */}
             <Card className="mb-8">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold text-knox-black mb-6">10. Results Disclaimer</h2>
+                <h2 id="10-results-disclaimer" className="text-3xl font-bold text-knox-black mb-6">10. Results Disclaimer</h2>
                 
                 <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-6 mb-6">
-                  <h3 className="text-xl font-bold text-yellow-800 mb-3">⚖️ Important Understanding</h3>
+                  <h3 id="important-understanding" className="text-xl font-bold text-yellow-800 mb-3">⚖️ Important Understanding</h3>
                   <p className="text-yellow-700">
                     Results vary per individual based on commitment, lifestyle, and health conditions.
                   </p>
@@ -408,7 +408,7 @@ export function TermsOfService() {
                 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4">🛠️ We Provide:</h3>
+                    <h3 id="we-provide" className="text-xl font-semibold text-gray-900 mb-4">🛠️ We Provide:</h3>
                     <ul className="text-gray-700 space-y-2">
                       <li>• Scientifically-backed meal plans</li>
                       <li>• Progressive workout routines</li>
@@ -419,7 +419,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4">💪 Success Depends On:</h3>
+                    <h3 id="success-depends-on" className="text-xl font-semibold text-gray-900 mb-4">💪 Success Depends On:</h3>
                     <ul className="text-gray-700 space-y-2">
                       <li>• Your consistency and commitment</li>
                       <li>• Following the prescribed plans</li>
@@ -435,11 +435,11 @@ export function TermsOfService() {
             {/* Contact Information */}
             <Card className="mb-8 bg-knox-black text-white">
               <CardContent className="p-8">
-                <h2 className="text-3xl font-bold mb-6">Questions or Concerns?</h2>
+                <h2 id="questions-or-concerns" className="text-3xl font-bold mb-6">Questions or Concerns?</h2>
                 
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
-                    <h3 className="text-2xl font-semibold mb-4">📞 Get in Touch:</h3>
+                    <h3 id="get-in-touch" className="text-2xl font-semibold mb-4">📞 Get in Touch:</h3>
                     <div className="space-y-4">
                       <p className="flex items-center">
                         <span className="font-semibold mr-3">💬 WhatsApp:</span>
@@ -461,7 +461,7 @@ export function TermsOfService() {
                   </div>
                   
                   <div>
-                    <h3 className="text-2xl font-semibold mb-4">🤝 Our Commitment:</h3>
+                    <h3 id="our-commitment" className="text-2xl font-semibold mb-4">🤝 Our Commitment:</h3>
                     <ul className="space-y-2 text-gray-300">
                       <li>• Clear communication about all terms</li>
                       <li>• Fair and transparent policies</li>
@@ -494,7 +494,7 @@ export function TermsOfService() {
             {/* Agreement Confirmation */}
             <Card className="mb-8 bg-green-50 border-green-200">
               <CardContent className="p-8 text-center">
-                <h2 className="text-3xl font-bold text-green-800 mb-6">✅ Terms Agreement</h2>
+                <h2 id="terms-agreement" className="text-3xl font-bold text-green-800 mb-6">✅ Terms Agreement</h2>
                 <p className="text-lg text-green-700 mb-6">
                   By enrolling in any KN0X-FIT program, you confirm that you have read, understood, 
                   and agree to follow these terms fully.
@@ -518,7 +518,7 @@ export function TermsOfService() {
 
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

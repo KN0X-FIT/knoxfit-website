@@ -10,7 +10,7 @@
   inset: 0 0 66px;
   z-index: -1;
   background: linear-gradient(90deg, rgba(10,21,46,.94), rgba(10,21,46,.6) 55%, var(--midnight)),
-    linear-gradient(0deg, var(--midnight), transparent 80%), url('/total-transformation.webp') center 35%/cover;
+    linear-gradient(0deg, var(--midnight), transparent 80%), url('/media/total-transformation.webp') center 35%/cover;
 }
 .finder-grid, .finder-foot {
   width: min(1120px, 90%);

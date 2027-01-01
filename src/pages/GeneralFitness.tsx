@@ -11,37 +11,15 @@ export function GeneralFitness() {
   return (
     <>
       <SEOHead
-        title="General Fitness – Balanced Diet & Workout Plan | Beginner Fitness Program | KN0X-FIT"
-        description="Start your fitness journey with our beginner fitness plan featuring balanced diet for health, one trainer consultation, and sustainable workout plan. Perfect for home or gym workouts. Complete 3-month program for ₹8,999."
+        title="General Fitness Diet & Workout Plan | KN0X-FIT"
+        description="Get a balanced diet plan, home or gym workouts and a trainer consultation. The General Fitness plan costs ₹8,999 for three months."
         keywords="beginner fitness plan, balanced diet for health, one trainer consultation, sustainable workout plan, general fitness program, home workout plan, gym routine for beginners"
         canonical="https://kn0x.fit/general-fitness/"
-        ogImage="https://kn0x.fit/gen-fitness.webp"
+        ogImage="https://kn0x.fit/media/gen-fitness.webp"
       />
-      <StructuredData
-        type="service"
-        data={{
-          name: "General Fitness Program",
-          description: "Balanced diet and workout plan with one trainer session for beginners and anyone looking to build sustainable fitness habits",
-          provider: {
-            "@type": "Organization",
-            "name": "KN0X-FIT",
-            "url": "https://kn0x.fit"
-          },
-          offers: {
-            "@type": "Offer",
-            "price": "8999",
-            "priceCurrency": "INR",
-            "description": "General fitness program with balanced diet plan, basic workout routine, and one trainer consultation. Covers a 3-month duration for a one-time payment of INR 8,999."
-          },
-          category: "Fitness Program",
-          audience: {
-            "@type": "Audience",
-            "audienceType": "Beginners"
-          }
-        }}
-      />
+      <StructuredData type="service" data={{ plan: generalFitness }} />
 
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
       {/* Slogan Section */}
       <div className="text-center py-1 bg-knox-black">
         <div className="text-knox-red font-knockout text-sm tracking-widest uppercase animate-blink">
@@ -57,7 +35,7 @@ export function GeneralFitness() {
           <div className="container">
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-8">
-                <h2 className="h2 mb-4 text-knox-black">
+                <h2 id="your-complete-beginner-fitness-solution" className="h2 mb-4 text-knox-black">
                   Your Complete Beginner Fitness Solution
                 </h2>
                 <p className="text-lg text-gray-600 leading-relaxed">
@@ -69,13 +47,13 @@ export function GeneralFitness() {
               <div className="grid md:grid-cols-2 gap-8 items-center mb-8">
                 <div>
                   <img 
-                    src="/gen-fitness.webp" 
+                    src="/media/gen-fitness.webp" width="960" height="640" loading="lazy" decoding="async" 
                     alt="General fitness program overview showing balanced diet and workout plan for beginners" 
                     className="rounded-lg shadow-xl w-full"
                   />
                 </div>
                 <div>
-                  <h3 className="h3 mb-4 text-knox-red">Why Choose General Fitness?</h3>
+                  <h3 id="why-choose-general-fitness" className="h3 mb-4 text-knox-red">Why Choose General Fitness?</h3>
                   <ul className="space-y-3 text-gray-700">
                     <li className="flex items-start gap-3">
                       <svg className="w-6 h-6 text-knox-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -113,7 +91,7 @@ export function GeneralFitness() {
           <div className="container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-8">
-                <h2 className="h2 mb-4 text-knox-black">What's Included in Your Plan</h2>
+                <h2 id="whats-included-in-your-plan" className="h2 mb-4 text-knox-black">What's Included in Your Plan</h2>
                 <p className="text-lg text-gray-600">Everything you need to start your sustainable fitness journey</p>
               </div>
 
@@ -125,7 +103,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Balanced Diet Plan</h3>
+                  <h3 id="balanced-diet-plan" className="h4 mb-4 text-knox-black">Balanced Diet Plan</h3>
                   <p className="text-gray-600 mb-4">Tailored to your preferences and goals</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -150,7 +128,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Basic Workout Routine</h3>
+                  <h3 id="basic-workout-routine" className="h4 mb-4 text-knox-black">Basic Workout Routine</h3>
                   <p className="text-gray-600 mb-4">Suitable for home or gym</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -175,7 +153,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">One Trainer Consultation</h3>
+                  <h3 id="one-trainer-consultation" className="h4 mb-4 text-knox-black">One Trainer Consultation</h3>
                   <p className="text-gray-600 mb-4">Create your starting plan</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -200,7 +178,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">FFMI and BMI Report</h3>
+                  <h3 id="ffmi-and-bmi-report" className="h4 mb-4 text-knox-black">FFMI and BMI Report</h3>
                   <p className="text-gray-600 mb-4">Track your progress comprehensively</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -225,7 +203,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Sustainable Approach</h3>
+                  <h3 id="sustainable-approach" className="h4 mb-4 text-knox-black">Sustainable Approach</h3>
                   <p className="text-gray-600 mb-4">Promoting long-term fitness</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -250,7 +228,7 @@ export function GeneralFitness() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                     </svg>
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Natural Approach</h3>
+                  <h3 id="natural-approach" className="h4 mb-4 text-knox-black">Natural Approach</h3>
                   <p className="text-gray-600 mb-4">No supplements required</p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
@@ -276,7 +254,7 @@ export function GeneralFitness() {
         <section className="py-16 bg-white">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="h2 mb-6 text-knox-black">Simple, Affordable Pricing</h2>
+              <h2 id="simple-affordable-pricing" className="h2 mb-6 text-knox-black">Simple, Affordable Pricing</h2>
               <p className="text-lg text-gray-600 mb-8">
                 Get started with professional fitness guidance at an unbeatable price
               </p>
@@ -320,7 +298,7 @@ export function GeneralFitness() {
           <div className="container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-8">
-                <h2 className="h2 mb-4 text-knox-black">Explore Other Programs</h2>
+                <h2 id="explore-other-programs" className="h2 mb-4 text-knox-black">Explore Other Programs</h2>
                 <p className="text-lg text-gray-600">
                   Take your fitness journey to the next level with our specialized programs
                 </p>
@@ -330,12 +308,12 @@ export function GeneralFitness() {
                 <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow">
                   <div className="h-40 rounded-lg mb-6 overflow-hidden">
                     <img 
-                      src="/total-transformation.webp" 
+                      src="/media/total-transformation.webp" width="1440" height="956" loading="lazy" decoding="async" 
                       alt="Elite Program - Premium fitness coaching"
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                     />
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Elite Program</h3>
+                  <h3 id="elite-program" className="h4 mb-4 text-knox-black">Elite Program</h3>
                   <p className="text-gray-600 mb-4">Premium 1-on-1 coaching for advanced results</p>
                   <a href="/elite-program/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
@@ -345,12 +323,12 @@ export function GeneralFitness() {
                 <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow">
                   <div className="h-40 rounded-lg mb-6 overflow-hidden">
                     <img 
-                      src="/workout-plan.avif" 
+                      src="/media/workout-plan.webp" width="960" height="640" loading="lazy" decoding="async" 
                       alt="Custom Workout Plans - Tailored exercise routines"
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                     />
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Custom Workout Plans</h3>
+                  <h3 id="custom-workout-plans" className="h4 mb-4 text-knox-black">Custom Workout Plans</h3>
                   <p className="text-gray-600 mb-4">Tailored exercise routines for specific goals</p>
                   <a href="/custom-workout-plan/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
@@ -360,12 +338,12 @@ export function GeneralFitness() {
                 <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow">
                   <div className="h-40 rounded-lg mb-6 overflow-hidden">
                     <img 
-                      src="/diet-plan.jpeg" 
+                      src="/media/diet-plan.webp" width="960" height="1438" loading="lazy" decoding="async" 
                       alt="Personalized Diet Plans - Nutrition guidance"
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                     />
                   </div>
-                  <h3 className="h4 mb-4 text-knox-black">Personalized Diet Plans</h3>
+                  <h3 id="personalized-diet-plans" className="h4 mb-4 text-knox-black">Personalized Diet Plans</h3>
                   <p className="text-gray-600 mb-4">Nutrition guidance for optimal health</p>
                   <a href="/diet-guide/" className="text-knox-red hover:text-knox-darkred font-semibold">
                     Learn More →
@@ -380,7 +358,7 @@ export function GeneralFitness() {
         <section className="py-12 bg-knox-black text-white">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="h2 mb-4">Ready to Start Your Fitness Journey?</h2>
+              <h2 id="ready-to-start-your-fitness-journey" className="h2 mb-4">Ready to Start Your Fitness Journey?</h2>
               <p className="text-xl mb-6 text-gray-300">
                 Join thousands of satisfied members who've transformed their lives with our General Fitness program
               </p>
@@ -400,7 +378,7 @@ export function GeneralFitness() {
 
         {/* Testimonial Strip */}
         <TestimonialStrip />
-      </div>
+      </main>
     </>
   );
 }

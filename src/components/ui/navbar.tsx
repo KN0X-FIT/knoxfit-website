@@ -22,7 +22,7 @@ export function Navbar() {
       <div className="container hidden min-[930px]:flex h-14 sm:h-16 items-center justify-between">
         <div className="flex items-center">
           <a href="/" className="flex items-center">
-            <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT Logo - Custom Workout Plans and Diet Guides for Sustainable Fitness" className="h-16 sm:h-20 w-auto" />
+            <img src="/media/kn0x-fit-logo.webp" width="500" height="282" alt="KN0X-FIT home" className="h-16 sm:h-20 w-auto" />
           </a>
         </div>
 
@@ -112,7 +112,7 @@ export function Navbar() {
 
       <div className="coach-mobile-bar flex min-[930px]:hidden">
         <a href="/" className="coach-mobile-logo">
-          <img src="/final_logo-removebg-preview.png" alt="KN0X-FIT home" />
+          <img src="/media/kn0x-fit-logo.webp" width="500" height="282" alt="KN0X-FIT home" />
         </a>
         <a href="/tools/" aria-current={inTools ? 'page' : undefined} className="py-3 px-1 text-base font-semibold text-[var(--navy)] aria-[current=page]:underline underline-offset-4">Tools</a>
         <CoachContact topic={topic} />

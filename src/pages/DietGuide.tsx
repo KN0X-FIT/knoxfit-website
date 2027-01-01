@@ -1,3 +1,4 @@
+import { StructuredData } from '../components/StructuredData';
 import { ProgramHero } from '../components/ProgramHero';
 import { PlanPrice } from '../components/PlanPrice';
 import { dietPlan } from '../data/programs';
@@ -10,12 +11,13 @@ export function DietGuide() {
   return (
     <>
       <SEOHead
-        title="Sustainable Diet Guide Without Supplements | Weight Loss Diet Plan - KN0X-FIT"
-        description="Get a sustainable diet plan for weight loss without supplements. Personalized nutrition guide with FFMI and BMI analysis. Complete 3-month diet program for ₹6,999."
+        title="Custom Diet Plan Without Supplements | KN0X-FIT"
+        description="Build meals around foods you enjoy. Get a personalised diet plan with portion guidance and a trainer consultation for ₹6,999 for three months."
         keywords="sustainable diet without supplements, weight loss diet plan, personalized nutrition guide, FFMI BMI analysis, affordable diet coaching"
         canonical="https://kn0x.fit/diet-guide/"
       />
-      <div className="min-h-screen bg-white">
+      <StructuredData type="service" data={{ plan: dietPlan }} />
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-white">
       {/* Slogan Section */}
       <div className="text-center py-1 bg-knox-black">
         <div className="text-knox-red font-knockout text-sm tracking-widest uppercase animate-blink">
@@ -27,7 +29,7 @@ export function DietGuide() {
       <ProgramHero program="diet" className="py-12">
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-bold font-knockout mb-6">
+            <h1 id="sustainable-diet-guide-without-supplements" className="text-5xl md:text-6xl font-bold font-knockout mb-6">
               Sustainable Diet Guide <span className="text-knox-red">Without Supplements</span>
             </h1>
             <p className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
@@ -51,7 +53,7 @@ export function DietGuide() {
       <section className="py-24">
         <div className="container">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-center mb-16">What Makes Our Diet Plans Different</h2>
+            <h2 id="what-makes-our-diet-plans-different" className="text-4xl font-bold text-center mb-16">What Makes Our Diet Plans Different</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
               <Card className="p-6">
@@ -129,22 +131,22 @@ export function DietGuide() {
 
             {/* Diet Approaches */}
             <div className="mb-16">
-              <h3 className="text-3xl font-bold text-center mb-12">Our Proven Diet Approaches</h3>
+              <h3 id="our-proven-diet-approaches" className="text-3xl font-bold text-center mb-12">Our Proven Diet Approaches</h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Weight Loss Diet Plan</h4>
+                  <h4 id="weight-loss-diet-plan" className="text-xl font-bold mb-4">Weight Loss Diet Plan</h4>
                   <p className="text-gray-600">
                     Sustainable calorie deficit approach that helps you lose weight without feeling deprived.
                   </p>
                 </div>
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Muscle Building Nutrition</h4>
+                  <h4 id="muscle-building-nutrition" className="text-xl font-bold mb-4">Muscle Building Nutrition</h4>
                   <p className="text-gray-600">
                     High-protein meal plans designed to support muscle growth and recovery.
                   </p>
                 </div>
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Maintenance Diet</h4>
+                  <h4 id="maintenance-diet" className="text-xl font-bold mb-4">Maintenance Diet</h4>
                   <p className="text-gray-600">
                     Balanced nutrition plans to maintain your ideal weight and energy levels.
                   </p>
@@ -154,7 +156,7 @@ export function DietGuide() {
 
             {/* Success Stories */}
             <div className="mb-16">
-              <h3 className="text-3xl font-bold text-center mb-12">Real Results from Real People</h3>
+              <h3 id="real-results-from-real-people" className="text-3xl font-bold text-center mb-12">Real Results from Real People</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <Card className="p-6">
                   <CardContent>
@@ -179,7 +181,7 @@ export function DietGuide() {
 
             {/* CTA Section */}
             <div className="bg-gray-50 p-4 rounded-2xl text-center">
-              <h3 className="text-3xl font-bold mb-2">Start Your Transformation Today</h3>
+              <h3 id="start-your-transformation-today" className="text-3xl font-bold mb-2">Start Your Transformation Today</h3>
               <p className="text-gray-600 mb-4 max-w-2xl mx-auto">
                 Get your personalized diet plan and start seeing results in just 2-3 weeks. 
                 No supplements, no crash diets - just sustainable nutrition that works.
@@ -199,7 +201,7 @@ export function DietGuide() {
 
       {/* Testimonial Strip */}
       <TestimonialStrip />
-      </div>
+      </main>
     </>
   );
 }

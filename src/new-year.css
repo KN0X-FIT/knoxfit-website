@@ -101,7 +101,7 @@
   text-transform: uppercase;
 }
 .new-year-hero h1 {
-  font: 700 clamp(4rem, 7.6vw, 8rem)/.89 Teko, Impact, 'Arial Narrow', sans-serif;
+  font: 700 clamp(3.2rem, 6.35vw, 6.35rem)/.89 Teko, Impact, 'Arial Narrow', sans-serif;
   letter-spacing: -.015em;
   text-transform: uppercase;
   margin: 1.35rem 0 1rem;
@@ -173,7 +173,7 @@
 @media (max-width: 1040px) {
   .new-year-hero { display: flex; flex-direction: column-reverse; }
   .new-year-copy { width: min(90%, 40rem); margin: 0 auto; padding: 0 0 2.2rem; }
-  .new-year-hero h1 { font-size: clamp(3.9rem, 14vw, 6rem); margin: .95rem 0 .7rem; }
+  .new-year-hero h1 { font-size: clamp(2.6rem, 12.6vw, 5.7rem); margin: .95rem 0 .7rem; }
   .new-year-intro { max-width: 34rem; }
   .new-year-price { margin-top: 1rem; }
   .new-year-actions { margin-top: 1rem; }
@@ -209,3 +209,10 @@
 @media (forced-colors: active) {
   .new-year-picture::after, .new-year-site :is(.program-hero, .catalog-hero)::after { display: none; }
 }
+
+.skip-link { position: fixed; top: .75rem; left: .75rem; z-index: 9999; transform: translateY(-180%); background: white; color: #0a152e; padding: .8rem 1rem; border-radius: .5rem; font-weight: 700; }
+.skip-link:focus { transform: none; outline: 3px solid #d4ae63; }
+.new-year-site :is(section, h1, h2, h3, main, #about)[id] { scroll-margin-top: 7rem; }
+.new-year-site #main-content:focus { outline: none; }
+.new-year-site .catalog-intro h1 { font-size: clamp(2.4rem, 11vw, 5rem); }
+@media (min-width: 760px) { .new-year-site .catalog-intro h1 { font-size: clamp(3.5rem, 6.35vw, 6.5rem); } }

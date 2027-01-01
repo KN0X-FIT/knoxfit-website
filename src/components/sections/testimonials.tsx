@@ -18,21 +18,21 @@ const testimonials: Testimonial[] = [
     name: "Kartik Hegde",
     role: "",
     content: "KN0X-FIT helped me transform completely! In just 6 months, I went from 70 kg to 81 kg and built nearly 7 kg of solid lean muscle. The personalized workouts and diet plans gave me strength, size, and the confidence I always wanted!",
-    avatar: "/images/sucess stories/Kartik Hegde.jpg"
+    avatar: "/media/kartik-hegde.webp"
   },
   {
     id: 2,
     name: "Nikhil H S",
     role: "",
     content: "KN0X-FIT completely changed my fitness game! In just over 6 months I went from 57 to 64 kg, building nearly 5 kg of lean muscle and getting visibly stronger. The coaches made every session count with personalized plans. I feel more confident, energetic, and motivated to push for even bigger milestones!",
-    avatar: "/images/sucess stories/Nikhil H S.jpg"
+    avatar: "/media/nikhil-h-s.webp"
   },
   {
     id: 3,
     name: "Rohit R Parser",
     role: "",
     content: "I've always been skinny, but KN0X-FIT changed that fast! In 3 months I went from 51 to 56 kg and built muscle I never thought I could. The customized guidance and support were incredible. I finally feel confident in my own body and motivated to keep going!",
-    avatar: "/images/sucess stories/Rohit R Parser.jpg"
+    avatar: "/media/rohit-r-parser.webp"
   }
 ];
 
@@ -45,7 +45,7 @@ export function Testimonials() {
             SUCCESS STORIES
           </div>
           
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
+          <h2 id="real-people-real-results" className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
             Real People, Real Results
           </h2>
           <p className="text-gray-600 text-base sm:text-lg">
@@ -68,7 +68,7 @@ export function Testimonials() {
                     />
                   </div>
                   <div>
-                    <h3 className="font-bold text-lg">{testimonial.name}</h3>
+                    <h3 id={"client-" + testimonial.id} className="font-bold text-lg">{testimonial.name}</h3>
                     <p className="text-gray-600 text-sm">{testimonial.role}</p>
                   </div>
                 </div>

@@ -5,35 +5,35 @@ import { LazyImage } from '../LazyImage';
 const galleryImages = [
   {
     id: 1,
-    src: "/images/inside our programs/workout plan example.png",
+    src: "/media/workout-plan-example.webp",
     alt: "Example of custom workout plan with exercise routines and instructions - KN0X-FIT",
     title: "Workout Plan Example",
     description: "See exactly how your personalized workout routines will look with detailed exercise instructions"
   },
   {
     id: 2,
-    src: "/images/inside our programs/diet plan example 1.png",
+    src: "/media/diet-plan-example-1.webp",
     alt: "Example of personalized diet plan with meal suggestions and nutritional information - KN0X-FIT",
     title: "Diet Plan Example",
     description: "Preview your customized nutrition guide with meal suggestions and portion sizes"
   },
   {
     id: 3,
-    src: "/images/inside our programs/diet plan example 2.png",
+    src: "/media/diet-plan-example-2.webp",
     alt: "Weekly meal planning guide with prep schedules and shopping lists - KN0X-FIT",
     title: "Meal Planning Guide",
     description: "Learn how to structure your meals throughout the week with our comprehensive planning system"
   },
   {
     id: 4,
-    src: "/images/inside our programs/progess tracking.png",
+    src: "/media/progress-tracking.webp",
     alt: "Progress tracking dashboard showing fitness metrics and improvements over time - KN0X-FIT",
     title: "Progress Tracking",
     description: "Monitor your fitness journey with our comprehensive tracking system"
   },
   {
     id: 5,
-    src: "/images/inside our programs/nutrional tips.png",
+    src: "/media/nutrition-tips.webp",
     alt: "Nutritional tips and healthy eating guidance with food recommendations - KN0X-FIT",
     title: "Nutritional Tips",
     description: "Access our library of expert nutritional advice and sustainable eating strategies"
@@ -50,11 +50,11 @@ export function Gallery() {
             INSIDE OUR PROGRAMS
           </div>
           
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
+          <h2 id="inside-our-programs" className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
             Inside Our Programs
           </h2>
           <p className="text-gray-600 text-base sm:text-lg">
-            Take a peek at what your transformation journey will look like with our comprehensive fitness programs
+            Preview a workout schedule, sample meals and a progress tracker before choosing your plan.
           </p>
         </div>
 
@@ -73,15 +73,15 @@ export function Gallery() {
                     width={300}
                     height={200}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                  <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
                     <div>
-                      <h3 className="text-white font-bold text-lg">{image.title}</h3>
+                      <p className="text-white font-bold text-lg">{image.title}</p>
                       <p className="text-gray-200 text-sm">{image.description}</p>
                     </div>
                   </div>
                 </div>
                 <div className="p-4">
-                  <h3 className="font-bold text-lg mb-1">{image.title}</h3>
+                  <h3 id={"example-" + image.id} className="font-bold text-lg mb-1">{image.title}</h3>
                   <p className="text-gray-600 text-sm">{image.description}</p>
                 </div>
               </CardContent>

@@ -16,7 +16,7 @@
 }
 .program-hero-photo {
   z-index: -2;
-  object-fit: cover;
+  background-size: cover;
   opacity: .24;
   filter: saturate(.72) contrast(.9);
 }
@@ -26,10 +26,10 @@
   background: radial-gradient(ellipse at 50% 43%, #0813294d, transparent 79%),
               linear-gradient(0deg, #0813295c, transparent 45%);
 }
-.program-hero--diet .program-hero-photo { object-position: 50% 54%; }
-.program-hero--workout .program-hero-photo { object-position: 65% 58%; }
-.program-hero--elite .program-hero-photo { object-position: 50% 35%; }
-.program-hero--general .program-hero-photo { object-position: 45% 45%; }
+.program-hero--diet .program-hero-photo { background-position: 50% 54%; }
+.program-hero--workout .program-hero-photo { background-position: 65% 58%; }
+.program-hero--elite .program-hero-photo { background-position: 50% 35%; }
+.program-hero--general .program-hero-photo { background-position: 45% 45%; }
 
 .program-hero h1 .text-knox-red,
 .program-hero svg.text-knox-red { color: var(--champagne); }
@@ -40,13 +40,13 @@
 
 @media (max-width: 640px) {
   .program-hero-photo { opacity: .21; }
-  .program-hero--diet .program-hero-photo { object-position: 44% 50%; }
-  .program-hero--workout .program-hero-photo { object-position: 71% 50%; }
-  .program-hero--general .program-hero-photo { object-position: 44% 50%; }
+  .program-hero--diet .program-hero-photo { background-position: 44% 50%; }
+  .program-hero--workout .program-hero-photo { background-position: 71% 50%; }
+  .program-hero--general .program-hero-photo { background-position: 44% 50%; }
   /* Show the coach and client together even in a tall portrait crop. */
   .program-hero--elite .program-hero-photo {
     height: min(100%, 88vw);
-    object-position: 54% 30%;
+    background-position: 54% 30%;
     mask-image: linear-gradient(black 62%, transparent);
   }
   .program-hero--general h1 { font-size: min(3rem, 11vw); }

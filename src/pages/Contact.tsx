@@ -8,13 +8,13 @@ export function Contact() {
   return (
     <>
       <SEOHead
-        title="Contact KN0X-FIT – Get in Touch for Your Fitness Journey"
-        description="Connect with KN0X-FIT via WhatsApp, email, or Instagram. Get started now by filling out our fitness form!"
+        title="Contact a Fitness Coach | KN0X-FIT"
+        description="Ask a KN0X-FIT coach about workouts, diet plans or personal coaching. Reach us by WhatsApp, email, Instagram or the fitness enquiry form."
         keywords="contact knoxfit, fitness coaching contact, workout plan inquiry, diet plan consultation, personal trainer contact"
         canonical="https://kn0x.fit/contact/"
       />
       <StructuredData
-        type="website"
+        type="page"
         data={{
           title: "Contact KN0X-FIT",
           description: "Connect with KN0X-FIT via WhatsApp, email, or Instagram. Get started now by filling out our fitness form!",
@@ -24,7 +24,7 @@ export function Contact() {
         }}
       />
 
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
         {/* Animated Hero Section with Shutter Text Effect */}
         <section className="h-[80vh] md:h-[90vh] relative overflow-hidden bg-knox-black">
           <HeroShutterText text="CONNECT" />
@@ -35,7 +35,7 @@ export function Contact() {
           <div className="container">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-16">
-                <h1 className="text-4xl font-bold text-knox-black mb-6">Let's Connect</h1>
+                <h1 id="contact-a-fitness-coach" className="text-4xl font-bold text-knox-black mb-6">Contact a fitness coach</h1>
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                   Choose your preferred way to reach out. Our team is ready to help you achieve your fitness goals.
                 </p>
@@ -55,7 +55,7 @@ export function Contact() {
                       </svg>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-knox-black mb-4">WhatsApp</h3>
+                      <h2 id="whatsapp" className="text-2xl font-bold text-knox-black mb-4">WhatsApp</h2>
                       <p className="text-gray-600 mb-4">Quick responses and instant support</p>
                       <p className="text-knox-red font-bold text-lg mb-6">+91 9380422603</p>
                       <a
@@ -79,7 +79,7 @@ export function Contact() {
                       </svg>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-knox-black mb-4">Email</h3>
+                      <h2 id="email" className="text-2xl font-bold text-knox-black mb-4">Email</h2>
                       <p className="text-gray-600 mb-4">Send us detailed inquiries</p>
                       <p className="text-knox-red font-semibold mb-6">info@kn0x-fit.com</p>
                       <Button
@@ -101,7 +101,7 @@ export function Contact() {
                       </svg>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-knox-black mb-4">Instagram</h3>
+                      <h2 id="instagram" className="text-2xl font-bold text-knox-black mb-4">Instagram</h2>
                       <p className="text-gray-600 mb-6">Follow our fitness journey & tips</p>
                       <Button
                         onClick={() => window.open("https://www.instagram.com/kn0x.fit/", "_blank")}
@@ -122,7 +122,7 @@ export function Contact() {
           <div className="absolute inset-0 bg-black/20"></div>
           <div className="container relative z-10">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-4xl md:text-5xl font-bold font-knockout mb-6">
+              <h2 id="ready-to-transform-your-life" className="text-4xl md:text-5xl font-bold font-knockout mb-6">
                 Ready to Transform Your Life?
               </h2>
               <p className="text-xl md:text-2xl mb-12 text-gray-200 leading-relaxed">
@@ -195,26 +195,26 @@ export function Contact() {
             <div className="max-w-4xl mx-auto">
               <Card className="p-8">
                 <CardContent>
-                  <h3 className="text-3xl font-bold text-knox-black mb-6 text-center">Why Choose KN0X-FIT?</h3>
+                  <h2 id="why-choose-kn0x-fit" className="text-3xl font-bold text-knox-black mb-6 text-center">Why Choose KN0X-FIT?</h2>
                   <div className="grid md:grid-cols-2 gap-8">
                     <div>
-                      <h4 className="text-xl font-semibold text-knox-red mb-4">🎯 Personalized Approach</h4>
+                      <h3 id="personalized-approach" className="text-xl font-semibold text-knox-red mb-4">🎯 Personalized Approach</h3>
                       <p className="text-gray-600 mb-6">
                         Every fitness journey is unique. Our Expert Trainers create customized plans based on your goals, fitness level, and lifestyle.
                       </p>
                       
-                      <h4 className="text-xl font-semibold text-knox-red mb-4">💰 Affordable Programs</h4>
+                      <h3 id="affordable-programs" className="text-xl font-semibold text-knox-red mb-4">💰 Affordable Programs</h3>
                       <p className="text-gray-600">
                         Quality fitness coaching shouldn't break the bank. Our programs start at ₹6,999 for a complete 3-month plan, with proven results.
                       </p>
                     </div>
                     <div>
-                      <h4 className="text-xl font-semibold text-knox-red mb-4">🏆 Proven Results</h4>
+                      <h3 id="proven-results" className="text-xl font-semibold text-knox-red mb-4">🏆 Proven Results</h3>
                       <p className="text-gray-600 mb-6">
-                        Join thousands of satisfied clients who have transformed their lives with our science-backed fitness programs.
+                        Tell us where you train, what you eat and what you want to change. A coach can help you choose the level of support that fits your week.
                       </p>
                       
-                      <h4 className="text-xl font-semibold text-knox-red mb-4">🤝 Ongoing Support</h4>
+                      <h3 id="ongoing-support" className="text-xl font-semibold text-knox-red mb-4">🤝 Ongoing Support</h3>
                       <p className="text-gray-600">
                         We're with you every step of the way with regular check-ins, plan adjustments, and motivational support.
                       </p>
@@ -225,7 +225,7 @@ export function Contact() {
             </div>
           </div>
         </section>
-      </div>
+      </main>
     </>
   );
 }

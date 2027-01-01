@@ -6,38 +6,38 @@ interface FAQItem {
   answer: string;
 }
 
-const faqData: FAQItem[] = [
+export const faqData: FAQItem[] = [
   {
-    question: "What makes KN0X-FIT different from other fitness programs?",
-    answer: "KN0X-FIT focuses on sustainable, no-supplement fitness solutions tailored to your experience level. Our Expert Trainers create affordable custom workout plans and diet guides that deliver guaranteed results without expensive supplements or complicated routines."
+    "question": "How does KN0X-FIT personalise a fitness plan?",
+    "answer": "Your coach starts with your goals, training history and weekly schedule. For a workout plan, that includes the equipment you have and the days you can train. For a diet plan, it includes foods you like, your meal times and what you can cook."
   },
   {
-    question: "Do I need supplements to see results with your programs?",
-    answer: "No! All our programs are designed to deliver results using whole foods and proper nutrition. We believe in sustainable fitness that doesn't rely on expensive supplements. Our diet guides focus on balanced nutrition using easily available ingredients."
+    "question": "Do I need protein powder or supplements?",
+    "answer": "No. Your plan can use food you already buy. For example, a meal with rice, dal and curd can provide both protein and carbohydrates. Your coach can suggest portions and other protein sources based on your goals and food preferences."
   },
   {
-    question: "How quickly will I see results with your workout plans?",
-    answer: "Most clients start seeing initial changes within 2-3 weeks, with significant results visible after 6-8 weeks of consistent following. Results vary based on individual goals, starting fitness level, and adherence to the program."
+    "question": "How soon should I expect progress?",
+    "answer": "Progress depends on your starting point, training, food and sleep. Start by tracking one thing you can repeat each week, such as the number of sessions you complete or the weight you can lift with good form. Look for a trend over several weeks."
   },
   {
-    question: "Are your programs suitable for complete beginners?",
-    answer: "Absolutely! If you’re new to training, your plan starts with basic movements. If you already train, your coach builds on your current routine. Each program includes detailed instructions and modifications for different fitness levels."
+    "question": "Do I need to be a beginner?",
+    "answer": "No. If you already train, tell your coach about the exercises you do, the weights you use and where progress has slowed. If you are new to exercise, you can start with a short routine and learn a few movements at a time."
   },
   {
-    question: "What's included in the ₹6,999 3-month program packages?",
-    answer: "Each ₹6,999 package covers a full 3 months as a one-time payment and includes a customized diet plan or workout routine, consultation with Expert Trainers, FFMI and BMI reports, and ongoing support. Programs are designed to be sustainable and result-oriented without hidden costs."
+    "question": "What does ₹6,999 cover?",
+    "answer": "One payment of ₹6,999 covers three months of either the Diet Plan or the Workout Plan. Each includes a trainer consultation and support for questions. If you want both food and training guidance, compare the General Fitness and Complete Transformation plans."
   },
   {
-    question: "Can I follow the programs from home without gym equipment?",
-    answer: "Yes! Many of our workout plans can be done at home with minimal or no equipment. We focus on bodyweight exercises and movements that can be performed in any space, making fitness accessible regardless of your location or budget."
+    "question": "Can I switch between home and gym workouts?",
+    "answer": "Tell your trainer when and where you exercise. If you train in a gym during the week and at home on weekends, ask for alternatives that use your available equipment. A dumbbell row, for example, can replace a machine row in a home session."
   },
   {
-    question: "What is the KN0X-ELITE program and how do I qualify?",
-    answer: "The KN0X-ELITE program offers an additional month free for clients who consistently follow their Transformation plan and provide daily updates. It's our way of rewarding commitment and ensuring maximum results from your fitness journey. This program gets eligible on choosing the Complete Transformation plan"
+    "question": "How do I qualify for an extra month of coaching?",
+    "answer": "The extra month is part of the KN0X-ELITE programme for Complete Transformation clients. You need to follow the plan and send daily updates. Check the programme terms with your coach before enrolling so you know what to send and how missed updates affect eligibility."
   },
   {
-    question: "Do you provide ongoing support after purchasing a program?",
-    answer: "All programs include consultation and follow-up support. With Diet, Workout, or General Fitness plans, you'll get one consultation plus ongoing query support. Choose the Complete Transformation plan to unlock weekly trainer sessions, daily follow-ups, elite program access, and 1 month FREE with daily updates."
+    "question": "Which plans include daily check-ins?",
+    "answer": "Complete Transformation includes daily follow-ups and a weekly review with your trainer. The Diet Plan, Workout Plan and General Fitness each include a consultation and support for questions. Choose based on how often you want to discuss your training and meals with a coach."
   }
 ];
 
@@ -52,7 +52,7 @@ export function FAQ() {
     <section className="bg-gray-50 py-16 sm:py-24" id="faq">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4 sm:mb-6">
+          <h2 id="frequently-asked-questions" className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4 sm:mb-6">
             Frequently Asked Questions
           </h2>
           <p className="text-gray-600 text-base sm:text-lg">
@@ -65,36 +65,18 @@ export function FAQ() {
             {faqData.map((faq, index) => (
               <Card key={index} className="overflow-hidden transition-all duration-200 hover:shadow-lg">
                 <CardContent className="p-0">
-                  <button
-                    onClick={() => toggleFAQ(index)}
-                    className="w-full text-left p-5 sm:p-6 focus:outline-none focus:ring-2 focus:ring-knox-red/20"
-                    aria-expanded={openIndex === index}
-                  >
-                    <div className="flex items-center justify-between">
-                      <h3 className="text-base sm:text-lg font-semibold text-knox-black pr-4">
-                        {faq.question}
-                      </h3>
-                      <div className={`transform transition-transform duration-200 ${
-                        openIndex === index ? 'rotate-180' : ''
-                      } flex-shrink-0`}>
-                        <svg className="w-5 h-5 text-knox-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                        </svg>
-                      </div>
-                    </div>
-                  </button>
+                  <h3 id={"faq-question-" + index}>
+                    <button type="button" onClick={() => toggleFAQ(index)} aria-expanded={openIndex === index}
+                      aria-controls={"faq-answer-" + index}
+                      className="flex items-center justify-between w-full text-left p-5 sm:p-6 font-semibold text-knox-black text-base sm:text-lg focus-visible:ring-2 focus-visible:ring-knox-red">
+                      {faq.question}
+                      <span className="ml-3 text-knox-red text-xl" aria-hidden="true">{openIndex === index ? "−" : "+"}</span>
+                    </button>
+                  </h3>
                   
-                  <div className={`transition-all duration-200 ${
-                    openIndex === index 
-                      ? 'max-h-96 opacity-100' 
-                      : 'max-h-0 opacity-0'
-                  } overflow-hidden`}>
-                    <div className="px-5 sm:px-6 pb-5 sm:pb-6">
-                      <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-                        {faq.answer}
-                      </p>
-                    </div>
-                  </div>
+                  <p id={"faq-answer-" + index} hidden={openIndex !== index} className="px-5 sm:px-6 pb-5 sm:pb-6 text-gray-600 leading-relaxed text-sm sm:text-base">
+                    {faq.answer}
+                  </p>
                 </CardContent>
               </Card>
             ))}
@@ -104,7 +86,7 @@ export function FAQ() {
         {/* Call to Action */}
         <div className="text-center mt-12 sm:mt-16">
           <div className="bg-knox-black text-white p-6 sm:p-8 rounded-2xl max-w-2xl mx-auto">
-            <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Still Have Questions?</h3>
+            <h3 id="still-have-questions" className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Still Have Questions?</h3>
             <p className="text-gray-300 text-sm sm:text-base mb-5 sm:mb-6">
               Get personalized answers from our Expert Trainers. Contact us directly for specific questions about your fitness goals.
             </p>

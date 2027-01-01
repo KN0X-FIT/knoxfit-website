@@ -1,3 +1,4 @@
+import { StructuredData } from '../components/StructuredData';
 import { ProgramHero } from '../components/ProgramHero';
 import { PlanPrice } from '../components/PlanPrice';
 import { workoutPlan } from '../data/programs';
@@ -10,12 +11,13 @@ export function CustomWorkoutPlan() {
   return (
     <>
       <SEOHead
-        title="Personalized Workout Plans for All Levels | KN0X-FIT"
-        description="Get a personalized workout plan for your experience level. Science-backed exercise routines that maximize results in minimal time, tailored to your fitness level. Complete 3-month program for ₹6,999."
+        title="Custom Workout Plans for Home or Gym | KN0X-FIT"
+        description="Train at home or in the gym with a plan built around your goals, equipment and schedule. Pay ₹6,999 once for three months of workouts."
         keywords="custom workout plan, personalized fitness routine, home workouts, progressive strength training"
         canonical="https://kn0x.fit/custom-workout-plan/"
       />
-      <div className="min-h-screen bg-white">
+      <StructuredData type="service" data={{ plan: workoutPlan }} />
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-white">
       {/* Slogan Section */}
       <div className="text-center py-1 bg-knox-black">
         <div className="text-knox-red font-knockout text-sm tracking-widest uppercase animate-blink">
@@ -27,7 +29,7 @@ export function CustomWorkoutPlan() {
       <ProgramHero program="workout" className="py-12">
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-bold font-knockout mb-6">
+            <h1 id="custom-workout-plan-for-all-levels" className="text-5xl md:text-6xl font-bold font-knockout mb-6">
               Custom Workout Plan for <span className="text-knox-red">All Levels</span>
             </h1>
             <p className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
@@ -51,7 +53,7 @@ export function CustomWorkoutPlan() {
       <section className="py-24">
         <div className="container">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-center mb-16">What's Included in Your Custom Workout Plan</h2>
+            <h2 id="whats-included-in-your-custom-workout-plan" className="text-4xl font-bold text-center mb-16">What's Included in Your Custom Workout Plan</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
               <Card className="p-6">
@@ -129,22 +131,22 @@ export function CustomWorkoutPlan() {
 
             {/* Workout Types */}
             <div className="mb-16">
-              <h3 className="text-3xl font-bold text-center mb-12">Workout Types We Specialize In</h3>
+              <h3 id="workout-types-we-specialize-in" className="text-3xl font-bold text-center mb-12">Workout Types We Specialize In</h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Strength Training for Beginners</h4>
+                  <h4 id="strength-training-for-beginners" className="text-xl font-bold mb-4">Strength Training for Beginners</h4>
                   <p className="text-gray-600">
                     Build lean muscle mass with progressive resistance training designed for beginners.
                   </p>
                 </div>
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Home Workout Routines</h4>
+                  <h4 id="home-workout-routines" className="text-xl font-bold mb-4">Home Workout Routines</h4>
                   <p className="text-gray-600">
                     Effective bodyweight and minimal equipment workouts you can do from home.
                   </p>
                 </div>
                 <div className="text-center">
-                  <h4 className="text-xl font-bold mb-4">Fat Loss Workouts</h4>
+                  <h4 id="fat-loss-workouts" className="text-xl font-bold mb-4">Fat Loss Workouts</h4>
                   <p className="text-gray-600">
                     High-intensity interval training and cardio routines for maximum fat burn.
                   </p>
@@ -154,7 +156,7 @@ export function CustomWorkoutPlan() {
 
             {/* CTA Section */}
             <div className="bg-gray-50 p-4 rounded-2xl text-center">
-              <h3 className="text-3xl font-bold mb-2">Ready to Start Your Fitness Journey?</h3>
+              <h3 id="ready-to-start-your-fitness-journey" className="text-3xl font-bold mb-2">Ready to Start Your Fitness Journey?</h3>
               <p className="text-gray-600 mb-4 max-w-2xl mx-auto">
                 Get your personalized workout plan today and start seeing results in just 2-3 weeks. 
                 Our Expert Trainers will create a plan that's perfect for your fitness level and goals.
@@ -174,7 +176,7 @@ export function CustomWorkoutPlan() {
 
       {/* Testimonial Strip */}
       <TestimonialStrip />
-      </div>
+      </main>
     </>
   );
 }

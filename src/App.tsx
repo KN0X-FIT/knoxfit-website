@@ -1,5 +1,6 @@
 import { ArrowRight, Sparkles } from 'lucide-react';
 import './new-year.css';
+import { StructuredData } from './components/StructuredData';
 import { Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/ui/navbar';
 import { Footer } from './components/ui/footer';
@@ -26,6 +27,8 @@ import { Programs } from './pages/Programs';
 function App() {
   return (
     <div className="new-year-site flex flex-col min-h-screen">
+      <a className="skip-link" href="#main-content">Skip to main content</a>
+      <StructuredData type="organization" />
       <a className="new-year-ribbon" href="/programs/#compare-plans">
         <Sparkles size={17} aria-hidden="true" /> New Year 2027 <span aria-hidden="true">·</span>
         <strong>50% off all 3-month plans</strong> <ArrowRight size={16} aria-hidden="true" />
@@ -45,7 +48,7 @@ function App() {
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/terms-of-service" element={<TermsOfService />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/testimonials" element={<Testimonials />} />
+        <Route path="/testimonials" element={<div id="main-content" tabIndex={-1}><Testimonials /></div>} />
         <Route path="/free-plan" element={<FreePlan />} />
       </Routes>
       <Footer />

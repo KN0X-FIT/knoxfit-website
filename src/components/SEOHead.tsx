@@ -25,15 +25,15 @@ export const PrerenderHead = createContext<((head: SEOHeadProps) => void) | null
 
 export function SEOHead({
   title,
-  description,
+  description: pageDescription,
   keywords = "online fitness coaching, personalized workout plans, diet coaching, home workouts, strength training, body recomposition",
   canonical,
   ogImage = "https://kn0x.fit/hero-image.webp",
   ogType = "website",
   structuredData,
   twitterCard = "summary_large_image",
-  twitterSite = "@KnoxFit",
-  twitterCreator = "@KnoxFit",
+  twitterSite = "@KN0X_FIT",
+  twitterCreator = "@KN0X_FIT",
   ogSiteName = "KN0X-FIT - Expert Fitness Coaching",
   ogUrl,
   articleAuthor,
@@ -43,6 +43,9 @@ export function SEOHead({
   alternateLanguages = [],
   breadcrumb = []
 }: SEOHeadProps) {
+  const description = canonical === 'https://kn0x.fit/testimonials/'
+    ? 'Explore KN0X-FIT client stories and before-and-after photos. See how clients worked on strength, muscle gain and fat loss.'
+    : pageDescription;
   const collect = useContext(PrerenderHead);
   collect?.({ title, description, canonical, keywords, ogImage, ogType, robots, structuredData, breadcrumb });
   useEffect(() => {
@@ -136,20 +139,9 @@ export function SEOHead({
       }
     }
 
-    // Add Open Graph image dimensions for better display
-    const ogImageWidthMeta = document.querySelector('meta[property="og:image:width"]');
-    if (ogImageWidthMeta) {
-      ogImageWidthMeta.setAttribute('content', '1200');
-    }
-
-    const ogImageHeightMeta = document.querySelector('meta[property="og:image:height"]');
-    if (ogImageHeightMeta) {
-      ogImageHeightMeta.setAttribute('content', '630');
-    }
-
     const ogImageAltMeta = document.querySelector('meta[property="og:image:alt"]');
     if (ogImageAltMeta) {
-      ogImageAltMeta.setAttribute('content', `${title} - Professional fitness coaching and custom workout plans`);
+      ogImageAltMeta.setAttribute('content', title);
     }
 
     if (pageUrl) {
@@ -189,7 +181,7 @@ export function SEOHead({
 
     const twitterImageAltMeta = document.querySelector('meta[name="twitter:image:alt"]');
     if (twitterImageAltMeta) {
-      twitterImageAltMeta.setAttribute('content', `${title} - Expert fitness coaching and workout plans`);
+      twitterImageAltMeta.setAttribute('content', title);
     }
 
     // Add article-specific meta tags if provided
@@ -207,41 +199,25 @@ export function SEOHead({
       }
     }
 
-    // Add structured data if provided
-    if (structuredData) {
-      let structuredDataScript = document.querySelector('script[data-seo="structured-data"]');
-      if (!structuredDataScript) {
-        structuredDataScript = document.createElement('script');
-        structuredDataScript.setAttribute('type', 'application/ld+json');
-        structuredDataScript.setAttribute('data-seo', 'structured-data');
-        document.head.appendChild(structuredDataScript);
-      }
-      structuredDataScript.textContent = JSON.stringify(structuredData);
-    }
-
-    // Add breadcrumb structured data
-    if (breadcrumb.length > 0) {
-      const breadcrumbData = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": breadcrumb.map((item, index) => ({
-          "@type": "ListItem",
-          "position": index + 1,
-          "name": item.name,
-          "item": item.url
-        }))
-      };
-
-      let breadcrumbScript = document.querySelector('script[data-breadcrumb="structured-data"]');
-      if (!breadcrumbScript) {
-        breadcrumbScript = document.createElement('script');
-        breadcrumbScript.setAttribute('type', 'application/ld+json');
-        breadcrumbScript.setAttribute('data-breadcrumb', 'structured-data');
-        document.head.appendChild(breadcrumbScript);
-      }
-      breadcrumbScript.textContent = JSON.stringify(breadcrumbData);
-    }
   }, [title, description, keywords, canonical, ogImage, ogType, structuredData, twitterCard, twitterSite, twitterCreator, ogSiteName, ogUrl, articleAuthor, articleSection, robots, locale, alternateLanguages, breadcrumb]);
 
-  return null; // This component doesn't render anything
+  // Emit the same markup during prerender and client navigation. React removes it on unmount.
+  const trail = breadcrumb.length ? breadcrumb : canonical && canonical !== "https://kn0x.fit/" ? [
+    { name: "Home", url: "https://kn0x.fit/" },
+    ...(ogType === "article" ? [{ name: "Blog", url: "https://kn0x.fit/blog/" }] : []),
+    { name: title.split(" | ")[0], url: canonical }
+  ] : [];
+  const breadcrumbs = trail.length > 1 ? {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map(({ name, url }, index) => ({
+      "@type": "ListItem", position: index + 1, name, item: url
+    }))
+  } : null;
+  return <>
+    {structuredData && <script type="application/ld+json" data-seo="structured-data"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />}
+    {breadcrumbs && <script type="application/ld+json" data-breadcrumb="structured-data"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs).replace(/</g, '\\u003c') }} />}
+  </>;
 }

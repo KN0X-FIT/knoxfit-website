@@ -48,7 +48,7 @@ const features: Feature[] = [
   },
   {
     title: 'Loyalty Program',
-    description: 'Get rewarded for your consistency with an extra month free when you follow your plan and share daily updates.',
+    description: 'On Complete Transformation, following the plan and sending daily updates can earn you an extra month.',
     icon: (
       <svg className="h-10 w-10 text-knox-red" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M9 12L11 14L15 10M12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -56,8 +56,8 @@ const features: Feature[] = [
     )
   },
   {
-    title: 'Guaranteed Results',
-    description: "We're confident in our approach - our programs are designed to deliver visible and measurable results.",
+    title: 'Measurable Progress',
+    description: "Track the weights you lift, the sessions you finish and changes in your measurements.",
     icon: (
       <svg className="h-10 w-10 text-knox-red" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M8 7V3M16 7V3M7 11H17M5 21H19C20.1046 21 21 20.1046 21 19V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V19C3 20.1046 3.89543 21 5 21Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -113,7 +113,7 @@ const whatYouGet = [
     )
   },
   {
-    title: '24/7 Support',
+    title: 'Daily Check-ins',
     description: 'Access to our support team for questions and motivation',
     icon: (
       <svg className="h-6 w-6 text-knox-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -133,19 +133,18 @@ export function Features() {
             BUILT FOR CHANGE - DESIGNED FOR YOU
           </div>
           
-          <h2 className="h2 mb-4">Why Choose KN0X-FIT for Your Fitness Journey?</h2>
+          <h2 id="can-i-train-at-home-with-kn0x-fit" className="h2 mb-4">Can I train at home with KN0X-FIT?</h2>
           <p className="text-gray-600 text-lg">
-            We combine expert knowledge, personalized programs, and proven methods
-            to help you achieve your fitness goals with sustainable diet plans and custom workout routines.
+            Yes. Tell your coach how much space you have, what equipment you own and how long you can train. A home workout can start with bodyweight movements. If you have weights or resistance bands, your coach can use them to make each session more challenging.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {features.map((feature) => (
+          {features.map((feature, index) => (
             <Card key={`feature-${feature.title}`} className="card-3d">
               <CardContent className="p-5 sm:p-6 space-y-3 sm:space-y-4">
                 <div className="mb-3 sm:mb-4">{feature.icon}</div>
-                <h3 className="text-lg sm:text-xl font-bold">{feature.title}</h3>
+                <h3 id={"coaching-feature-" + index} className="text-lg sm:text-xl font-bold">{feature.title}</h3>
                 <p className="text-gray-600 text-sm sm:text-base">{feature.description}</p>
               </CardContent>
             </Card>
@@ -155,11 +154,11 @@ export function Features() {
         {/* What You Get Section */}
         <div className="mt-16 sm:mt-24">
           <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
-              What You Get With Our Programs
+            <h2 id="what-does-complete-transformation-include" className="text-3xl sm:text-4xl md:text-5xl font-bold text-knox-black mb-4">
+              What does Complete Transformation include?
             </h2>
             <p className="text-gray-600 text-base sm:text-lg">
-              Everything you need for a successful fitness transformation
+              Complete Transformation includes a personalised workout plan, a diet guide, daily check-ins and a weekly review with your trainer. You can ask about meal swaps, tell your coach when a session feels too hard and track changes in your strength and measurements over time.
             </p>
           </div>
 
@@ -172,7 +171,7 @@ export function Features() {
                       {item.icon}
                     </div>
                     <div>
-                      <h3 className="font-bold text-lg mb-1">{item.title}</h3>
+                      <h3 id={"elite-benefit-" + index} className="font-bold text-lg mb-1">{item.title}</h3>
                       <p className="text-gray-600 text-sm sm:text-base">{item.description}</p>
                     </div>
                   </div>

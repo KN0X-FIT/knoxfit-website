@@ -1,144 +1,72 @@
-interface StructuredDataProps {
-  type: 'organization' | 'website' | 'service' | 'article' | 'breadcrumb';
-  data: any;
+import { programs, type Program } from '../data/programs';
+
+const site = 'https://kn0x.fit/';
+const brand = {
+  '@type': 'Organization',
+  '@id': site + '#organization',
+  name: 'KN0X-FIT',
+  url: site,
+  logo: site + 'media/kn0x-fit-logo.webp',
+  description: 'Online fitness coaching with personalised workout and diet plans for home or gym training.',
+  contactPoint: {
+    '@type': 'ContactPoint', telephone: '+919380422603', contactType: 'customer service',
+    url: site + 'contact/', availableLanguage: 'en'
+  },
+  sameAs: ['https://www.facebook.com/people/Knox-Fit/61575644117079/', 'https://www.instagram.com/kn0x.fit/', 'https://x.com/KN0X_FIT']
+};
+
+function offer(plan: Program) {
+  return {
+    '@type': 'Offer', url: new URL(plan.href, site).href, price: plan.price, priceCurrency: 'INR',
+    itemOffered: { '@type': 'Service', name: plan.title, description: plan.description }
+  };
 }
 
-export function StructuredData({ type, data }: StructuredDataProps) {
-  const getStructuredData = () => {
-    switch (type) {
-      case 'organization':
-        return {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "name": "KN0X-FIT",
-          "url": "https://kn0x.fit",
-          "logo": "https://kn0x.fit/final_logo-removebg-preview.png",
-          "description": "Affordable custom workout plans and sustainable diet guides for every fitness level. Expert fitness coaching without supplements.",
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+919380422603",
-            "contactType": "customer service",
-            "areaServed": "IN",
-            "availableLanguage": "en"
-          },
-          "sameAs": [
-            "https://www.facebook.com/share/15qEQspHDS/",
-            "https://www.instagram.com/kn0x.fit/",
-            "https://x.com/KN0X_FIT"
-          ],
-          ...data
-        };
-      
-      case 'website':
-        return {
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          "name": "KN0X-FIT",
-          "url": "https://kn0x.fit",
-          "description": "Get affordable custom workout plans for every fitness level and sustainable diet guides without supplements.",
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://kn0x.fit/blog?search={search_term_string}",
-            "query-input": "required name=search_term_string"
-          },
-          ...data
-        };
-      
-      case 'service':
-        return {
-          "@context": "https://schema.org",
-          "@type": "Service",
-          "serviceType": "Fitness Coaching",
-          "provider": {
-            "@type": "Organization",
-            "name": "KN0X-FIT"
-          },
-          "areaServed": {
-            "@type": "Country",
-            "name": "India"
-          },
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Fitness Programs",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Custom Diet Plan",
-                  "description": "Personalized diet plan for sustainable weight loss without supplements. Covers a 3-month duration for a one-time payment of INR 6,999."
-                },
-                "price": "6999",
-                "priceCurrency": "INR"
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Custom Workout Plan",
-                  "description": "Personalized workout routine for beginners and advanced fitness levels. Covers a 3-month duration for a one-time payment of INR 6,999."
-                },
-                "price": "6999",
-                "priceCurrency": "INR"
-              }
-            ]
-          },
-          ...data
-        };
-      
-      case 'article':
-        return {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": data.title,
-          "description": data.description,
-          "author": {
-            "@type": "Person",
-            "name": data.author || "KN0X-FIT Team"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "KN0X-FIT",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://kn0x.fit/final_logo-removebg-preview.png"
-            }
-          },
-          "datePublished": data.datePublished,
-          "dateModified": data.dateModified || data.datePublished,
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": data.url
-          },
-          "image": data.image,
-          ...data
-        };
-      
-      case 'breadcrumb':
-        return {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": data.map((item: any, index: number) => ({
-            "@type": "ListItem",
-            "position": index + 1,
-            "name": item.name,
-            "item": item.url
-          }))
-        };
-      
-      default:
-        return data;
+type PageData = { title: string; description: string; url: string; datePublished: string; dateModified?: string };
+type Props =
+  | { type: 'organization' | 'website'; data?: object }
+  | { type: 'page'; data: PageData }
+  | { type: 'service'; data?: { plan?: Program } }
+  | { type: 'article'; data: PageData & { author: string; image: string } };
+
+function entity(props: Props) {
+  switch (props.type) {
+    case 'organization': return brand;
+    case 'website': return {
+      '@type': 'WebSite', '@id': site + '#website', name: brand.name, url: site,
+      description: brand.description, publisher: { '@id': brand['@id'] }
+    };
+    case 'page': {
+      const { title, ...rest } = props.data;
+      return { '@type': rest.url === site + 'contact/' ? 'ContactPage' : 'WebPage', name: title, ...rest };
     }
-  };
+    case 'service': {
+      const plan = props.data?.plan;
+      return {
+        '@type': 'Service', provider: { '@id': brand['@id'] }, serviceType: 'Online fitness coaching',
+        name: plan?.title ?? 'Online fitness coaching plans',
+        url: plan ? new URL(plan.href, site).href : site + 'programs/',
+        description: plan?.description ?? brand.description,
+        ...(plan ? { offers: offer(plan) } : {
+          hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Three-month coaching plans', itemListElement: programs.map(offer) }
+        })
+      };
+    }
+    case 'article': {
+      const { title, author, url, image, description, datePublished, dateModified } = props.data;
+      return {
+        '@type': 'Article', headline: title, url, description, image, datePublished,
+        ...(dateModified && { dateModified }),
+        author: author === 'KN0X-FIT Team' ? { '@id': brand['@id'] } : { '@type': 'Person', name: author },
+        publisher: { '@id': brand['@id'] }, mainEntityOfPage: { '@type': 'WebPage', '@id': url }
+      };
+    }
+  }
+}
 
-  const structuredData = getStructuredData();
-
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(structuredData)
-      }}
-    />
-  );
+export function StructuredData(props: Props) {
+  const data = { '@context': 'https://schema.org', ...entity(props) };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{
+    __html: JSON.stringify(data).replace(/</g, '\\u003c')
+  }} />;
 }

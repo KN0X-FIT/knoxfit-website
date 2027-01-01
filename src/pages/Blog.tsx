@@ -1,5 +1,5 @@
 import { SEOHead } from '../components/SEOHead';
-import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Card, CardContent, CardHeader } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 
 import { blogPosts } from '../data/blogPosts';
@@ -8,13 +8,13 @@ export function Blog() {
   return (
     <>
       <SEOHead
-        title="KN0X-FIT Blog: Workout Tips, Diet Advice & Fitness Motivation"
-        description="Get expert workout tips for beginners, sustainable diet advice without supplements, and fitness motivation. Transform your body with proven strategies from KN0X-FIT Expert Trainers."
+        title="Workout Guides & Nutrition Tips | KN0X-FIT"
+        description="Explore home workouts, training splits and meal ideas. Learn how to build strength, eat well on a budget and fit training into your week."
         keywords="workout tips for beginners, sustainable diet advice, fitness motivation, body transformation, home workouts, healthy eating, fitness blog, exercise routines"
         canonical="https://kn0x.fit/blog/"
-        ogImage="https://kn0x.fit/blog-home-workout-hero.jpg"
+        ogImage="https://kn0x.fit/media/blog-home-workout-hero.webp"
       />
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="bg-knox-black text-white py-24">
         <div className="container">
@@ -24,12 +24,11 @@ export function Blog() {
               BUILT FOR CHANGE - DESIGNED FOR YOU
             </div>
             
-            <h1 className="text-5xl md:text-6xl font-bold font-knockout mb-6">
+            <h1 id="fitness-knowledge-hub" className="text-5xl md:text-6xl font-bold font-knockout mb-6">
               Fitness <span className="text-knox-red">Knowledge Hub</span>
             </h1>
             <p className="text-xl text-gray-300 mb-8">
-              Expert insights, proven strategies, and practical tips to help you achieve your fitness goals. 
-              No fluff, just actionable advice from Expert Trainers and nutritionists.
+              Choose a workout split, plan meals on a budget or learn your first bodyweight exercises. Use these guides to build a week that fits your life.
             </p>
           </div>
         </div>
@@ -44,7 +43,7 @@ export function Blog() {
                 <Card key={post.id} className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
                   <div className="relative h-48 overflow-hidden">
                     <img 
-                      src={post.image} 
+                      src={post.image} width={post.width} height={post.height} 
                       alt={post.title}
                       className="w-full h-full object-cover"
                       loading="lazy"
@@ -57,13 +56,13 @@ export function Blog() {
                     <div className="flex items-center gap-4 text-sm text-gray-500 mb-2">
                       <span>{post.author}</span>
                       <span>•</span>
-                      <span>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</span>
+                      <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</time>
                       <span>•</span>
                       <span>{post.readTime}</span>
                     </div>
-                    <CardTitle className="text-xl font-bold line-clamp-2 hover:text-knox-red transition-colors">
+                    <h2 id={post.slug} className="text-xl font-bold line-clamp-2 hover:text-knox-red transition-colors">
                       {post.title}
-                    </CardTitle>
+                    </h2>
                   </CardHeader>
                   <CardContent>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
@@ -72,7 +71,7 @@ export function Blog() {
                       variant="outline" 
                       className="w-full"
                     >
-                      <a href={`/blog/${post.slug}/`} aria-label={`Read ${post.title}`}>Read article</a>
+                      <a href={`/blog/${post.slug}/`} aria-label={`Read ${post.title}`}>Read {post.category.toLowerCase()} guide</a>
                     </Button>
                   </CardContent>
                 </Card>
@@ -86,7 +85,7 @@ export function Blog() {
       <section className="bg-knox-black text-white py-16">
         <div className="container">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-4">Put your plan into practice</h2>
+            <h2 id="put-your-plan-into-practice" className="text-3xl font-bold mb-4">Put your plan into practice</h2>
             <p className="text-gray-300 mb-8">
               Get three months of personalised workouts and meals, daily check-ins and a weekly review with your coach.
             </p>
@@ -102,7 +101,7 @@ export function Blog() {
           </div>
         </div>
       </section>
-      </div>
+      </main>
     </>
   );
 }

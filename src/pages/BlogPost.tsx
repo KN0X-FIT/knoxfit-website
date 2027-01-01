@@ -13,7 +13,7 @@ export function BlogPost() {
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-4xl font-bold mb-4">Post Not Found</h1>
+          <h1 id="post-not-found" className="text-4xl font-bold mb-4">Post Not Found</h1>
           <Link to="/blog/" className="text-knox-red hover:underline">← Back to Blog</Link>
         </div>
       </div>
@@ -23,7 +23,7 @@ export function BlogPost() {
   return (
     <>
       <SEOHead
-        title={`${post.title} - KN0X-FIT Blog`}
+        title={`${post.title} | KN0X-FIT`}
         description={post.excerpt}
         ogImage={`https://kn0x.fit${post.image}`}
         ogType="article"
@@ -41,24 +41,24 @@ export function BlogPost() {
         }}
       />
       
-      <div className="min-h-screen bg-gray-50">
+      <main id="main-content" tabIndex={-1} className="min-h-screen bg-gray-50">
         {/* Header */}
         <div className="bg-white border-b">
           <div className="container py-8">
-            <Link to="/blog/" className="text-knox-red hover:underline mb-4 inline-block">
-              ← Back to Blog
-            </Link>
-            <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
+            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-gray-600">
+              <Link to="/" className="underline">Home</Link> / <Link to="/blog/" className="underline">Fitness blog</Link> / <span aria-current="page">{post.title}</span>
+            </nav>
+            <div className="flex flex-wrap items-center gap-3 text-sm text-gray-500 mb-4">
               <span className="bg-knox-red text-white px-3 py-1 rounded-full font-bold">
                 {post.category}
               </span>
               <span>{post.author}</span>
               <span>•</span>
-              <span>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</span>
+              <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</time>
               <span>•</span>
               <span>{post.readTime}</span>
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h1 id={post.slug} className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
               {post.title}
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl">
@@ -78,7 +78,7 @@ export function BlogPost() {
             {/* CTA Section */}
             <Card className="mt-12 bg-knox-black text-white">
               <CardContent className="p-8 text-center">
-                <h2 className="text-2xl font-bold mb-4">Work with a coach for three months</h2>
+                <h2 id="article-coaching" className="text-2xl font-bold mb-4">Get help with {post.category.toLowerCase()}</h2>
                 <p className="text-gray-300 mb-6">
                   Your coach plans workouts and meals around your routine, checks in daily and reviews your progress each week.
                 </p>
@@ -94,7 +94,7 @@ export function BlogPost() {
             </Card>
           </div>
         </div>
-      </div>
+      </main>
     </>
   );
 }

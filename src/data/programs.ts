@@ -56,7 +56,7 @@ export const dietPlan: Program = {
     'Sustainable eating patterns',
     'One session with Expert Nutritionist'
   ],
-  image: '/diet-plan.jpeg',
+  image: '/media/diet-plan.webp',
   imageWebp: '/diet-plan.webp'
 };
 
@@ -77,9 +77,9 @@ export const workoutPlan: Program = {
     'Tailored to fitness level',
     'One session with Expert Trainer'
   ],
-  image: '/workout-plan.avif',
+  image: '/media/workout-plan.webp',
   imageWebp: '/workout-plan.webp',
-  imageAvif: '/workout-plan.avif'
+  imageAvif: '/media/workout-plan.webp'
 };
 
 export const elitePlan: Program = {
@@ -102,8 +102,8 @@ export const elitePlan: Program = {
     'Get 1 month FREE with daily updates'
   ],
   recommended: true,
-  image: '/total-transformation.webp',
-  imageWebp: '/total-transformation.webp',
+  image: '/media/total-transformation.webp',
+  imageWebp: '/media/total-transformation.webp',
   imageAvif: '/total-transformation.avif'
 };
 
@@ -124,8 +124,8 @@ export const generalFitness: Program = {
     'FFMI and BMI report included',
     'Sustainable approach'
   ],
-  image: '/gen-fitness.webp',
-  imageWebp: '/gen-fitness.webp',
+  image: '/media/gen-fitness.webp',
+  imageWebp: '/media/gen-fitness.webp',
   imageAvif: '/gen-fitness.avif'
 };
 
