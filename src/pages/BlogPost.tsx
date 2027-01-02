@@ -3,7 +3,8 @@ import { SEOHead } from '../components/SEOHead';
 import { StructuredData } from '../components/StructuredData';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
-import { blogPosts } from '../data/blogPosts';
+import { blogPosts, isGuide } from '../data/guides';
+import './Guides.css';
 
 export function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
@@ -20,11 +21,14 @@ export function BlogPost() {
     );
   }
 
+  const related = blogPosts.filter(item => item !== post &&
+    (isGuide(item) || item.category === post.category)).slice(0, 3);
   return (
     <>
       <SEOHead
         title={`${post.title} | KN0X-FIT`}
         description={post.excerpt}
+        keywords={post.tags.join(', ')}
         ogImage={`https://kn0x.fit${post.image}`}
         ogType="article"
         canonical={`https://kn0x.fit/blog/${slug}/`}
@@ -70,10 +74,18 @@ export function BlogPost() {
         {/* Content */}
         <div className="container py-12">
           <div className="max-w-4xl mx-auto">
-            <div 
-              className="bg-white rounded-lg shadow-lg p-8"
+            <article
+              className={`bg-white rounded-lg shadow-lg p-5 sm:p-8${isGuide(post) ? ' fitness-guide' : ''}`}
               dangerouslySetInnerHTML={{ __html: post.content || '<p>Content coming soon...</p>' }}
             />
+            <nav className="mt-10" aria-labelledby="more-guides">
+              <h2 id="more-guides" className="text-2xl font-bold mb-3">More fitness guides</h2>
+              <ul className="space-y-2">
+                {related.map(item => (
+                  <li key={item.slug}><a className="inline-block py-1 text-emerald-900 underline underline-offset-4" href={`/blog/${item.slug}/`}>{item.title}</a></li>
+                ))}
+              </ul>
+            </nav>
             
             {/* CTA Section */}
             <Card className="mt-12 bg-knox-black text-white">

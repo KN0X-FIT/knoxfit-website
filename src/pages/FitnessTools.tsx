@@ -645,6 +645,7 @@ export function FitnessTools() {
                 <h2 id="which-calculator">Which calculator should I use first?</h2>
                 <p>For meal planning, start with daily calories and then use the protein calculator to split a target across meals. If you lift weights and want to plan food around training days, try body recomposition. For a quick height and weight check, use BMI.</p>
                 <p>Each calculator explains its method below the result. Choose metric or US units and check how you entered your height and weight. Treat each estimate as a starting point. You can return and change your inputs as your schedule changes.</p>
+                <p><a className="font-semibold underline" href="/blog/when-to-increase-weights/#workout-log">Get a free four-session workout log</a> to track your lifts alongside your nutrition.</p>
               </section>
             </>
           ) : (
@@ -662,6 +663,11 @@ export function FitnessTools() {
                 <h2 id="tool-example">{current.question}</h2>
                 <p>{current.example}</p>
                 <p>{current.tip}</p>
+                <p className="font-semibold underline">
+                  {current.slug === 'protein-calculator' || current.slug === 'calorie-calculator'
+                    ? <a href="/blog/100g-protein-without-powder/">See how 100 g of protein fits into four meals</a>
+                    : <a href="/blog/how-to-track-body-recomposition/">See a four-week example of tracking body recomposition</a>}
+                </p>
               </section>
               <Method key={'method-' + i} i={i} />
               <p className="ft-safety">

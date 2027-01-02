@@ -43,6 +43,29 @@ const server = await createServer({
 });
 try {
   const { renderPage } = await server.ssrLoadModule('/scripts/render-page.tsx');
+  const { blogPosts } = await server.ssrLoadModule('/src/data/guides.ts');
+  const items = blogPosts.map(post => {
+    const url = 'https://kn0x.fit/blog/' + post.slug + '/';
+    if (!urls.some(entry => entry.href === url)) throw new Error('Article missing from sitemap: ' + url);
+    return `<item>
+      <title>${escapeHtml(post.title)}</title>
+      <link>${url}</link>
+      <guid isPermaLink="true">${url}</guid>
+      <description>${escapeHtml(post.excerpt)}</description>
+      <pubDate>${new Date(post.date).toUTCString()}</pubDate>
+    </item>`;
+  });
+  await writeFile(join(dist, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KN0X-FIT fitness guides</title>
+    <link>https://kn0x.fit/blog/</link>
+    <atom:link href="https://kn0x.fit/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical strength training, nutrition and fitness guides.</description>
+    <language>en</language>
+    ${items.join('\n    ')}
+  </channel>
+</rss>\n`);
   for (const url of urls) {
     const { head, body } = renderPage(url.pathname);
     const html = pageHtml(url, head, body);

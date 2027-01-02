@@ -1,0 +1,47 @@
+.fitness-guide {
+  color: #233935;
+  line-height: 1.75;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+}
+.fitness-guide > * { max-width: 68ch; margin-inline: auto; }
+.fitness-guide > * + * { margin-top: 1.2em; }
+.fitness-guide h2 {
+  color: #0e3730;
+  margin: 1.5em auto .6em;
+  max-width: 100%;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  line-height: 1.22;
+  font-weight: 750;
+  scroll-margin-top: 10rem;
+  text-wrap: balance;
+}
+.fitness-guide a {
+  color: #0a584b;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.fitness-guide ol { list-style: decimal; padding-left: 1.4em; }
+.fitness-guide li + li { margin-top: .8em; }
+.fitness-guide table {
+  width: 100%;
+  max-width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: clamp(.85rem, 1.5vw, 1rem);
+  line-height: 1.45;
+}
+.fitness-guide caption { text-align: left; padding-bottom: .65rem; color: #4a605b; }
+.fitness-guide :is(th, td) {
+  padding: clamp(.35rem, 1.4vw, .9rem);
+  text-align: left;
+  border-bottom: 1px solid #d5e4de;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.fitness-guide thead { background-color: #103c34; color: white; }
+.fitness-guide tbody tr:nth-child(even) { background-color: #f0f6f2; }
+.fitness-guide tfoot { font-weight: bold; background-color: #faf2da; }
+@media (max-width: 425px) {
+  .fitness-guide table { width: calc(100% + 1rem); max-width: none; margin-inline: -.5rem; }
+}

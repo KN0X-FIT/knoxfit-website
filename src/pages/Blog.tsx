@@ -2,7 +2,7 @@ import { SEOHead } from '../components/SEOHead';
 import { Card, CardContent, CardHeader } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 
-import { blogPosts } from '../data/blogPosts';
+import { blogPosts } from '../data/guides';
 
 export function Blog() {
   return (
@@ -28,8 +28,9 @@ export function Blog() {
               Fitness <span className="text-knox-red">Knowledge Hub</span>
             </h1>
             <p className="text-xl text-gray-300 mb-8">
-              Choose a workout split, plan meals on a budget or learn your first bodyweight exercises. Use these guides to build a week that fits your life.
+              Plan your meals, progress your lifts and track what changes. Each guide gives you something to try this week.
             </p>
+            <a className="inline-block underline underline-offset-4" href="/feed.xml">Follow new guides via RSS</a>
           </div>
         </div>
       </section>
@@ -53,15 +54,15 @@ export function Blog() {
                     </div>
                   </div>
                   <CardHeader>
-                    <div className="flex items-center gap-4 text-sm text-gray-500 mb-2">
+                    <div className="flex flex-wrap items-center gap-2 text-sm text-gray-600 mb-2">
                       <span>{post.author}</span>
                       <span>•</span>
                       <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { timeZone: 'UTC' })}</time>
                       <span>•</span>
                       <span>{post.readTime}</span>
                     </div>
-                    <h2 id={post.slug} className="text-xl font-bold line-clamp-2 hover:text-knox-red transition-colors">
-                      {post.title}
+                    <h2 id={post.slug} className="text-xl font-bold hover:text-knox-red transition-colors">
+                      <a href={`/blog/${post.slug}/`}>{post.title}</a>
                     </h2>
                   </CardHeader>
                   <CardContent>

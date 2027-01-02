@@ -2,6 +2,12 @@
 
 A modern, responsive fitness website built with React, TypeScript, Vite, and Tailwind CSS. Fully optimized for Netlify deployment.
 
+## Public resources
+
+- [KN0X-FIT fitness tools](https://kn0x.fit/tools/) includes the calorie, protein, body recomposition and BMI/FFMI calculators.
+- [Training and nutrition guides](https://kn0x.fit/blog/) includes a [progression example and downloadable workout log](https://kn0x.fit/blog/when-to-increase-weights/#workout-log).
+- [RSS feed](https://kn0x.fit/feed.xml) lists the published articles. The build generates the feed from the blog data and checks every article against the sitemap.
+
 ## 🚀 Features
 
 - **Responsive Design**: Mobile-first design that works on all devices
